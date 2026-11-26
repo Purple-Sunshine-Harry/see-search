@@ -1,0 +1,245 @@
+{
+ "window": {
+  "tz": "Europe/Sofia",
+  "from": "2026-11-25T07:48",
+  "to": "2026-11-27T00:45"
+ },
+ "retrieved": "2026-11-27",
+ "stages": [
+  "规划",
+  "许可",
+  "融资",
+  "采购",
+  "合同",
+  "建设",
+  "验收",
+  "商用"
+ ],
+ "items": [
+  {
+   "id": "#1",
+   "title": "OTE / Telekom：ELKAK 军用 5G 网络招标，OTE 联合体暂定第一",
+   "entity": "OTE S.A.（联合 GLOBILED、ΕΛΚΕ ΠΑΠΕΛ）",
+   "country": "希腊",
+   "topic": "国防专网 / 5G O-RAN",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "行业媒体转述 ELKAK 评审结果，未读到决定原文",
+   "dates": {
+    "事件": "2026-11-24（宣布暂定中标人）",
+    "发表": "2026-11-26 08:53 UTC",
+    "检索": "2026-11-27"
+   },
+   "stage": 3,
+   "stageNote": "采购：只是暂定授标，报道明确说还不是已签合同",
+   "facts": [
+    "项目为希腊武装部队的模块化、自适应 5G 无线网络（研发项目），要求加密、抗干扰、平时与战时可用，必须具备 O-RAN 能力。",
+    "预算 €6.45M（不含增值税），含税 €8M。",
+    "评分：OTE–GLOBILED–ΕΛΚΕ ΠΑΠΕΛ 9,333.50 分第一；ACROMOVE–NOVA ICT–ES SYSTEMS–ΕΚΕΤΑ/ΙΠΤΗΛ 6,433.50 分第二；SPACE HELLAS 6,083.50 分第三；WINGS ICT 与 WINGS–ΑΡΓΩ 被拒。",
+    "意向征集 07/25 于 2025-06-30 发布，有约束力方案征集于 2026-07-30 发布。报道未写设备厂商和实施时间表。"
+   ],
+   "infer": [
+    "项目规模小、重点在 RAN 与 O-RAN 集成；是否含传输或光纤回传，报道未说明。",
+    "这是 OTE 进入国防垂直行业的样板，以后可能带出基地间加密专线和战术回传需求。"
+   ],
+   "opp": "低。直接光传送份额有限；如果项目含基地内或基地间回传，加密 OTN/WDM 专线和抗毁组网有切入点。需先确认国防准入资质要求。",
+   "verify": [
+    "ELKAK 暂定授标决定原文和最终合同签署时间",
+    "项目范围是否含传输或光纤回传",
+    "NOVA ICT 与 NOVA Greece 目前的股权关系"
+   ],
+   "src": [
+    [
+     "ΟΤΕ: Πήρε τον διαγωνισμό του ΕΛΚΑΚ στα 8 εκατ. ευρώ για τις στρατιωτικές επικοινωνίες 5G — ICTplus.gr",
+     "https://www.ictplus.gr/ote-pire-ton-diagonismo-tou-elkak-sta-8-ekat-evro-gia-tis-stratiotikes-epikoinonies-5g/"
+    ],
+    [
+     "ΟΤΕ και Nova στην επόμενη φάση για το “στρατιωτικό 5G”（背景）— PowerGame.gr",
+     "https://www.powergame.gr/start-ups-digital/1306297/ote-kai-nova-stin-epomeni-fasi-gia-to-stratiotiko-5g/"
+    ]
+   ]
+  },
+  {
+   "id": "#2",
+   "title": "Cyta：RRF 农村超高容量光纤项目宣布完成，2027 年初全覆盖",
+   "entity": "Cyta · 塞浦路斯研究、创新与数字政策副部",
+   "country": "塞浦路斯",
+   "topic": "农村 FTTH / 公共机构光纤接入",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "媒体报道政府与 Cyta 联合记者会，未读到新闻稿原文",
+   "dates": {
+    "事件": "2026-11-26（联合记者会）",
+    "发表": "2026-11-26 14:50",
+    "检索": "2026-11-27"
+   },
+   "stage": 5,
+   "stageNote": "建设：宣布完成，但工程仍在继续、2027 年初全覆盖；未见验收文件，不标为验收",
+   "facts": [
+    "项目：向服务不足地区扩展超高容量网络，€35M 来自欧盟 RRF；三个干预区全部由 Cyta 实施。",
+    "覆盖 282 个社区；目标至少 45,000 个场所，实际约 74,000 个；约 1,350 栋公共建筑（学校、医院等）接入光纤。",
+    "开挖约 700 km，敷设光缆约 4,000 km，接头超过 6,000 个；网络留有余量可升级。",
+    "背景：2024-04 启动，原定 2026 年完成，配套 €10M 用户补贴面向 82,000 户（Cyprus Mail 2024）。"
+   ],
+   "infer": [
+    "新增农村场所和公共机构点开通后，汇聚层和城域回传流量会逐步上升，2027 年可能出现农村局端上行和城域 WDM 扩容。",
+    "公共机构点接入光纤后，政府与医疗专线（SLA、加密）有升级空间。"
+   ],
+   "opp": "中。可与 Cyta 技术部门（Patsalides 团队）谈农村 OLT 上行和汇聚环扩容，以及公共机构专线的 OTN / 加密方案。",
+   "verify": [
+    "Cyta 或副部新闻稿原文与数字",
+    "€10M 用户补贴目前的执行状态",
+    "后续是否有汇聚或回传扩容采购"
+   ],
+   "src": [
+    [
+     "Γρήγορο ίντερνετ και στα πιο απομακρυσμένα χωριά της Κύπρου — INK.com.cy",
+     "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy"
+    ],
+    [
+     "Γρήγορο ίντερνετ και στα πιο απομακρυσμένα χωριά της Κύπρου — CyprusNews.eu（转载）",
+     "https://cyprusnews.eu/city-sigmalive/grigoro-internet-kai-sta-pio-apomakrysmena-choria-tis-kyprou/"
+    ],
+    [
+     "Rural areas to receive fibreoptic internet（背景，2024-04-16）— Cyprus Mail",
+     "https://www.cyprus-mail.com/2024/04/16/rural-areas-to-receive-fibreoptic-internet"
+    ]
+   ]
+  },
+  {
+   "id": "#3",
+   "title": "Moldtelecom：4G VoLTE PSTN 设备公开招标",
+   "entity": "S.A. \"Moldtelecom\"",
+   "country": "摩尔多瓦",
+   "topic": "固话迁移 / 接入网现代化",
+   "grade": [
+    "A"
+   ],
+   "gradeNote": "招标人公告",
+   "dates": {
+    "发表": "2026-11-26",
+    "投标截止": "2027-01-04 12:00",
+    "检索": "2026-11-27"
+   },
+   "stage": 3,
+   "stageNote": "采购：公开招标进行中",
+   "facts": [
+    "采购对象为“4G VoLTE PSTN”设备，公告未写数量和技术规格。",
+    "在基希讷乌 Bd. Ștefan cel Mare și Sfânt 10 递交，联系人为招标委员会秘书 Victor Gherasim；逾期不受理。",
+    "同页列出的近期招标还有：技术平台服务器（09-16）、FTTR 终端（11-09，本站上期 B2）；11-17 另有商业客户 Voice Gateway 招标。"
+   ],
+   "infer": [
+    "“4G VoLTE PSTN”很可能是用 LTE 固定无线终端模拟 PSTN 线路、替换偏远地区铜线固话，意味着在推进铜网退网（需规格书确认）。",
+    "结合 FTTR、Voice Gateway 和 XGS-PON 相关招标，MTC 在同时做光纤升级和语音迁移。"
+   ],
+   "opp": "低（非光传送采购）。可作为信号：铜网退网后会有局所整合和局间传输重组，可借机询问 MTC 骨干与汇聚扩容计划。",
+   "verify": [
+    "规格书中的设备类型和数量",
+    "是否与铜网退网计划挂钩",
+    "新任总经理姓名与到任时间"
+   ],
+   "src": [
+    [
+     "Licitaţie deschisă privind achiziția echipamentelor 4G VoLTE PSTN — Logos Press",
+     "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/"
+    ],
+    [
+     "Concursul pentru șefia Moldtelecom s-a încheiat（背景，11-22）— TV8",
+     "https://tv8.md/2026/11/22/video-concursul-pentru-sefia-moldtelecom-s-a-incheiat-directorul-app-ne-am-dorit-sa-fie-un-model/313099"
+    ]
+   ]
+  }
+ ],
+ "boundary": [
+  {
+   "id": "B1",
+   "title": "Data4 Greece：国家基金 HIIF 认购 23% 少数股权（帕伊亚尼亚 Athens Campus）",
+   "entity": "HIIF · Data4 Greece · Brookfield",
+   "country": "希腊",
+   "topic": "数据中心 / DCI",
+   "grade": [
+    "A",
+    "C"
+   ],
+   "gradeNote": "财政部新闻稿为 A；媒体为 C",
+   "dates": {
+    "事件": "2026-11-16",
+    "发表": "2026-11-16；Greek City Times 转载 11-25",
+    "检索": "2026-11-27"
+   },
+   "stage": 2,
+   "stageNote": "融资：本条是股权融资事件；园区 2024 年已奠基，但未核实施工进度，不据此标为建设",
+   "facts": [
+    "HIIF 是国家发展基金的投资平台，认购 Data4 Greece 23% 少数股权，参与 Paiania Athens Campus 首座数据中心开发。",
+    "合作方为 Data4 和 Brookfield；这是 HIIF 第一笔数字基础设施投资。",
+    "投资金额与 MW 均未披露。"
+   ],
+   "infer": [
+    "有国家资本参与后，园区进度和电力审批可能加快，园区外 DCI 与运营商接入需求会更明确。"
+   ],
+   "opp": "中。Paiania 园区需要多运营商中立接入，可向 OTE、Vodafone、NOVA、Grid Telecom 提雅典城域 DCI（400G/800G ZR+、开放线路）方案，或直接接触 Data4 网络团队。",
+   "verify": [
+    "投资金额与首期 MW",
+    "首座 DC 投运时间"
+   ],
+   "src": [
+    [
+     "Πιερρακάκης: Η επένδυση του HIIF στη Data4 Greece…（财政部新闻稿）— Forin.gr",
+     "https://www.forin.gr/articles/article/93222/pierrakakhs-h-ependush-tou-hiif-sth-data4-greece-enisxuei-th-thesh-ths-elladas-sthn-pshfiakh-oikonomia"
+    ],
+    [
+     "National investment fund takes 23% stake in Data4 Greece — Protothema English",
+     "https://en.protothema.gr/2026/11/16/national-investment-fund-takes-23-stake-in-data4-greece-to-enter-data-centre-market/"
+    ],
+    [
+     "Greek Fund Takes 23% Stake in Data4 Greece — Greek City Times",
+     "https://greekcitytimes.com/2026/11/25/greek-fund-23-percent-stake-data4-greece-athens-data-centre/"
+    ]
+   ]
+  },
+  {
+   "id": "B2",
+   "title": "雅典 Spata 数据中心集群：Microsoft、PPC 在建，第三座最高 80 MW，居民反对",
+   "entity": "Microsoft · PPC（ΔΕΗ）· Pimco 合作项目",
+   "country": "希腊",
+   "topic": "数据中心 / DCI",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "通讯社报道",
+   "dates": {
+    "发表": "AFP 2026-11-24；Neos Kosmos 转载 11-25",
+    "检索": "2026-11-27"
+   },
+   "stage": 5,
+   "stageNote": "Microsoft 与 PPC 两座为建设；Pimco 合作项目未见动工证据，按许可阶段看待",
+   "facts": [
+    "Microsoft 19.2 MW 在建，报道称原定今年完工，目前仍是混凝土框架。",
+    "PPC 12.5 MW 在建。",
+    "Pierce College 附近第三座由 Pimco 参与开发，最高 80 MW，报道称几个月后动工。",
+    "约 40 名居民在 2025 年就许可证提起申诉。"
+   ],
+   "infer": [
+    "雅典东部 Spata–Koropi–Paiania 正形成 DC 集群，会产生园区间 DCI 需求。",
+    "居民反对带来的许可风险可能拖慢第三座。"
+   ],
+   "opp": "中。可以把 Spata 与 Paiania 合在一起做雅典东部 DCI 环方案；PPC 自建 DC 可与 FiberGrid 回传一起看。",
+   "verify": [
+    "Pimco 项目开发方名称与许可状态",
+    "居民申诉进展"
+   ],
+   "src": [
+    [
+     "Greece's data centre boom angers locals near Athens（AFP）— Neos Kosmos",
+     "https://neoskosmos.com/en/2026/11/25/news/greece/greeces-data-centre-boom-angers-locals-near-athens/"
+    ],
+    [
+     "Greece’s data centre boom angers locals near Athens（AFP）— Digital Journal",
+     "https://www.digitaljournal.com/article/greeces-data-centre-boom-angers-locals-near-athens/"
+    ]
+   ]
+  }
+ ]
+}
