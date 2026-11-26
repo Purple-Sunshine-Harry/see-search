@@ -1,0 +1,927 @@
+{
+ "asof": "2026-11-27",
+ "title": "光传送供应商分析",
+ "market": {
+  "summary": "AI 数据中心互联（DCI）推动光传送市场在 2025–2026 年明显回升，北美云厂商是增量主力。系统设备份额集中在 Huawei、Ciena、Nokia、ZTE 四家；相干可插拔（ZR/ZR+）由 Cisco Acacia 和 Marvell 领先。",
+  "facts": [
+   {
+    "k": "2025 年市场",
+    "v": "光传送设备市场约 $16B，同比 +10%；云厂商直接采购 WDM 用于 DCI 增长近 40%",
+    "src": [
+     0
+    ]
+   },
+   {
+    "k": "2026 年预测",
+    "v": "预计 +16%，自 2000 年以来首次超过 $18B；供给可能是限制增速的最大因素",
+    "src": [
+     1
+    ]
+   },
+   {
+    "k": "2026 Q2",
+    "v": "同比 +15%；IPoDWDM ZR/ZR+ 与 WDM 系统的 DCI 收入 +45%；北美占当季收入 40% 以上",
+    "src": [
+     2
+    ]
+   },
+   {
+    "k": "系统厂商排名",
+    "v": "2025 年按收入份额前五：Huawei、Ciena、Nokia、ZTE、Cisco；DCI 前三：Ciena、Nokia、Cisco",
+    "src": [
+     3
+    ]
+   },
+   {
+    "k": "集中度",
+    "v": "截至 2026 Q1 的近四个季度，Huawei、Ciena、Nokia、ZTE 合计超过 80% 系统份额；ZR/ZR+ 领先者为 Marvell 和 Cisco Acacia",
+    "src": [
+     1
+    ]
+   },
+   {
+    "k": "开放线路系统",
+    "v": "解耦 WDM 光线路系统同比 +80%，领先厂商为 Ciena 和 Nokia（2026 Q2）",
+    "src": [
+     2
+    ]
+   }
+  ],
+  "notes": [
+   "推断：东南欧运营商需求以骨干扩容、城域汇聚、海缆回传和 DCI 为主，规模远小于北美云厂商；全球产能向云厂商倾斜，可能拉长交货期、抬高价格。"
+  ],
+  "sources": [
+   {
+    "title": "Optical Transport Market Grew to $16 Billion in 2025 — Dell'Oro Group",
+    "url": "https://www.delloro.com/newsroom/optical-transport-market-grew-to-16-billion-in-2025/"
+   },
+   {
+    "title": "Optical Transport Equipment Market Forecast to Grow 16 Percent in 2026 — Dell'Oro Group",
+    "url": "https://www.delloro.com/newsroom/optical-transport-equipment-market-forecast-to-grow-16-percent-in-2026/"
+   },
+   {
+    "title": "Optical transport equipment market up 15% in 2Q 2026 — TelecomTV / Dell'Oro",
+    "url": "https://www.telecomtv.com/content/next-gen-telco-infra/optical-transport-equipment-market-up-15-year-on-year-in-2q-2026-dell-oro-group-56113/"
+   },
+   {
+    "title": "Optical Transport Market Grew to $16 Billion in 2025（top five）— Dell'Oro Group",
+    "url": "https://www.delloro.com/newsroom/optical-transport-market-grew-to-16-billion-in-2025/?article_lang=ja"
+   }
+  ]
+ },
+ "regulation": {
+  "summary": "欧盟正在把“高风险供应商”从建议变为强制要求，直接影响 Huawei、ZTE 在东南欧的空间。七国中保加利亚、希腊尚未建立国家层面的高风险供应商框架，而罗马尼亚已立法禁止 Huawei 进入 5G。",
+  "facts": [
+   {
+    "k": "欧盟 CSA2 提案",
+    "v": "2026-01-20 欧委会提出修订《网络安全法》：被认定为高风险的供应商，其组件须在法律生效后不超过 36 个月内从通信网络中淘汰；提案未点名，但普遍被视为针对 Huawei、ZTE。目前仍是提案，需议会和理事会通过",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "各国框架",
+    "v": "截至 2026-03，除保加利亚、希腊、匈牙利和瑞士外，覆盖范围内各国都已建立高风险供应商国家框架",
+    "src": [
+     2
+    ]
+   },
+   {
+    "k": "罗马尼亚",
+    "v": "2021 年 5G 安全法通过后，政府驳回 Huawei 的 5G 供货申请；运营商须在规定期限内替换无许可厂商的 5G 设备（无线接入网为法律公布后 7 年）",
+    "src": [
+     3
+    ]
+   },
+   {
+    "k": "暴露度",
+    "v": "Strand Consult 估算 5G 无线网中高风险供应商占比：保加利亚 67%、希腊 49%",
+    "src": [
+     4
+    ]
+   },
+   {
+    "k": "传送网先例",
+    "v": "丹麦依法要求 TDC 在 2027 年前替换 Huawei 的旧 WDM 网络——说明限制不只针对 5G 无线",
+    "src": [
+     5
+    ]
+   }
+  ],
+  "notes": [
+   "推断：CSA2 若通过，且光传送被纳入“关键资产”，保加利亚、希腊运营商的 Huawei / ZTE 传送网可能面临替换或冻结扩容；这会是非中国厂商的窗口，也是中国厂商在东南欧的最大不确定性。具体范围要看最终法律文本和附件清单。"
+  ],
+  "sources": [
+   {
+    "title": "EU considers whether there's Huawei of axing Chinese kit within 3 years — The Register",
+    "url": "https://www.theregister.com/2026/01/21/eu_mulls_deadline_of_3_years/"
+   },
+   {
+    "title": "EC to crack down on high-risk suppliers — TelecomTV",
+    "url": "https://www.telecomtv.com/content/security/ec-to-crack-down-on-high-risk-suppliers-54691/amp/"
+   },
+   {
+    "title": "National frameworks for high risk suppliers in Europe — Cullen International",
+    "url": "https://www.cullen-international.com/news/2026/03/National-frameworks-for-high-risk-suppliers-in-Europe.html"
+   },
+   {
+    "title": "Vodafone, Orange face 5G rip-and-replace as Romania bans Huawei — Light Reading",
+    "url": "https://WWW.LIGHTREADING.COM/5g/vodafone-orange-face-5g-rip-and-replace-as-romania-bans-huawei"
+   },
+   {
+    "title": "Fact-checking impact of EC's Cybersecurity Act — Strand Consult / Communications Today",
+    "url": "https://www.communicationstoday.co.in/fact-checking-impact-of-ecs-cybersecurity-act-strand-consult/"
+   },
+   {
+    "title": "European Commission's proposal wants to secure telecom from high-risk suppliers — Communications Today",
+    "url": "https://www.communicationstoday.co.in/?p=393656"
+   }
+  ]
+ },
+ "vendors": [
+  {
+   "id": "huawei",
+   "name": "Huawei",
+   "hq": "中国深圳",
+   "type": "系统设备（全栈）",
+   "summary": "全球光传送系统份额第一。OSN 9800 系列主打大容量、海陆一体和 2T 单波；在保加利亚、希腊等未设高风险框架的市场仍有基础，但欧盟 CSA2 是最大变量。",
+   "kpis": [
+    [
+     "2025 收入",
+     "CNY 880.9B"
+    ],
+    [
+     "光传送排名",
+     "#1（Dell'Oro 2025）"
+    ],
+    [
+     "单波速率",
+     "2T（商用）"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "集团业绩",
+     "v": "2025 年收入 CNY 880.9B（+2.2%），净利润 CNY 68B，研发投入 CNY 192.3B（占收入 21.8%）",
+     "src": [
+      0
+     ]
+    },
+    {
+     "k": "ICT 基础设施",
+     "v": "2025 年 ICT 基础设施业务收入 CNY 375.0B（+2.6%）",
+     "src": [
+      1
+     ]
+    },
+    {
+     "k": "市场地位",
+     "v": "2025 年光传送系统收入份额第一（Dell'Oro）",
+     "src": [
+      7
+     ]
+    },
+    {
+     "k": "平台",
+     "v": "OSN 9800 K 系列：每槽 4T、单框 100T 以上；1.6T 海缆 SLTE 板卡，速率 300G–1.6T 可调，最远 11,000 km",
+     "src": [
+      2
+     ]
+    },
+    {
+     "k": "单波 2T",
+     "v": "单波 2T 城域方案已在 OSN 9800 系列商用，曾在西班牙、土耳其等国现网验证",
+     "src": [
+      3
+     ]
+    },
+    {
+     "k": "欧洲进展",
+     "v": "MWC 2026 展示六个 2T 级 muxponder 试验；称与一家欧洲大型运营商的首个商用部署正在进行",
+     "src": [
+      4
+     ]
+    }
+   ],
+   "see": [
+    {
+     "k": "希腊 Grid Telecom（背景）",
+     "v": "Grid Telecom 自有 DWDM 骨干网由 Space Hellas 承建、采用 Huawei OSN 9800，项目预算 €9M、周期六年（约 2022 年报道）",
+     "src": [
+      5
+     ]
+    },
+    {
+     "k": "监管环境",
+     "v": "保加利亚、希腊尚无国家高风险供应商框架；罗马尼亚已禁止 Huawei 进入 5G（见监管一节）",
+     "src": [
+      6
+     ]
+    }
+   ],
+   "notes": [
+    "推断：在 BG / GR 的存量传送网是 Huawei 的主要基础；CSA2 若把传送网纳入，存量扩容和新项目都会受限。",
+    "推断：对竞争对手而言，替换或“不再扩容”决策会形成集中的招标窗口。"
+   ],
+   "sources": [
+    {
+     "title": "Huawei Releases 2025 Annual Report — Huawei",
+     "url": "https://www.huawei.com/en/news/2026/3/annual-report-2025"
+    },
+    {
+     "title": "Huawei Annual Report 2025（segment table）— Huawei",
+     "url": "https://www.huawei.com/en/annual-report/2025"
+    },
+    {
+     "title": "Huawei targets subsea + terrestrial with 100T platform, 1.6T SLTE — Converge Digest",
+     "url": "https://convergedigest.com/huawei-targets-subsea-terrestrial-with-100t-platform-1-6t-slte/"
+    },
+    {
+     "title": "Huawei launches single-wavelength 2T metro solution — Developing Telecoms",
+     "url": "https://developingtelecoms.com/telecom-business/vendor-news/19929-huawei-launches-industrys-first-single-wavelength-2t-ultra-high-speed-solution-2.html"
+    },
+    {
+     "title": "Huawei shipping advanced 2 Tbps-capable coherent wavelengths — Dell'Oro Group",
+     "url": "https://www.delloro.com/huawei-shipping-advanced-2-tbps-capable-coherent-wavelengths/"
+    },
+    {
+     "title": "H Grid Telecom του ΑΔΜΗΕ αναπτύσσει το ιδιόκτητο οπτικό δίκτυο κορμού DWDM — Energypress",
+     "url": "https://energypress.gr/news/h-grid-telecom-toy-admie-anaptyssei-idioktito-optiko-diktyo-kormoy-dwdm"
+    },
+    {
+     "title": "National frameworks for high risk suppliers in Europe — Cullen International",
+     "url": "https://www.cullen-international.com/news/2026/03/National-frameworks-for-high-risk-suppliers-in-Europe.html"
+    },
+    {
+     "title": "Optical Transport Market Grew to $16 Billion in 2025 — Dell'Oro Group",
+     "url": "https://www.delloro.com/newsroom/optical-transport-market-grew-to-16-billion-in-2025/?article_lang=ja"
+    }
+   ]
+  },
+  {
+   "id": "nokia",
+   "name": "Nokia（含 Infinera）",
+   "hq": "芬兰埃斯波",
+   "type": "系统设备 + 相干 DSP",
+   "summary": "2025 年收购 Infinera 后光网络业务增长加速，AI / 云客户是主要动力。在东南欧有 OTE 现网 800G 试验、A1 Bulgaria 骨干网管等可查证的存在。",
+   "kpis": [
+    [
+     "光网络 Q3'26",
+     "€933M"
+    ],
+    [
+     "同比（固定汇率）",
+     "+18%"
+    ],
+    [
+     "Infinera 整合",
+     "2026 年底完成"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "集团 Q3 2026",
+     "v": "净销售额 €5,154M（报表 +10%，固定汇率 +9%）；可比营业利润率 11.7%",
+     "src": [
+      0
+     ]
+    },
+    {
+     "k": "光网络",
+     "v": "Q3 2026 光网络净销售额 €933M（报表 +19%，固定汇率 +18%）；前三季度 €2,622M",
+     "src": [
+      1
+     ]
+    },
+    {
+     "k": "AI 与云",
+     "v": "AI & Cloud 客户净销售额同比 +123%，占集团 12%；新增订单 €1.5B",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "k": "Infinera",
+     "v": "约 $2.3B 收购 Infinera；整合预计 2026 年底完成，比计划提前一年，净协同 €200M",
+     "src": [
+      3,
+      4
+     ]
+    },
+    {
+     "k": "展望",
+     "v": "光网络与 IP 合计 2027 年增长指引 25–30%（2026 年为 18–20%）",
+     "src": [
+      4
+     ]
+    },
+    {
+     "k": "开放线路",
+     "v": "与 Ciena 并列解耦光线路系统领先厂商（Dell'Oro 2026 Q2）",
+     "src": [
+      10
+     ]
+    }
+   ],
+   "see": [
+    {
+     "k": "希腊 OTE",
+     "v": "2024-09 与 OTE 在全国 DWDM 现网用 1830 PSI-M / PSE-6s 试验：单通道 800G 传输 2,580 km、900G 传输 1,290 km",
+     "src": [
+      5
+     ]
+    },
+    {
+     "k": "保加利亚 A1",
+     "v": "A1 Bulgaria 2025-12 DWDM 招标附件写明：全国骨干已有 Nokia WaveSuite-NOC 集中管理，新区域网须接入（研究库记录；附件含“或等效”条款）",
+     "src": [
+      6
+     ]
+    },
+    {
+     "k": "保加利亚 Neterra",
+     "v": "Neterra 投资 €12M 用 Infinera（Nokia）技术升级保加利亚骨干网（2026-02）",
+     "src": [
+      7
+     ]
+    },
+    {
+     "k": "希腊 OTEGLOBE（背景）",
+     "v": "2009 年 OTEGLOBE 为 7,000 km 跨巴尔干网选用 Infinera",
+     "src": [
+      8
+     ]
+    },
+    {
+     "k": "保加利亚 Vivacom（接入）",
+     "v": "2020 年与 Vivacom 签 GPON / XGS-PON 多年合同（接入网，非传送）",
+     "src": [
+      9
+     ]
+    }
+   ],
+   "notes": [
+    "推断：Nokia 在 OTE、A1 BG 的网管和现网基础，使其在两家扩容时有先发优势；Infinera 并入后在 Neterra 这类批发 / IXP 型客户也有覆盖。"
+   ],
+   "sources": [
+    {
+     "title": "Nokia Corporation Interim Report for Q3 2026 — Nokia（via Milled）",
+     "url": "https://milled.com/nokia-health-1/nokia-corporation-interim-report-for-q3-2026-awDUm4yfRSqhI02q"
+    },
+    {
+     "title": "Nokia Form 6-K Q3 2026 — SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000924613/000110465926117972/tm2628115d1_6k.htm"
+    },
+    {
+     "title": "Nokia touts its growth engines during Q3 2026 earnings — Fierce Network",
+     "url": "https://www.fierce-network.com/broadband/nokia-touts-its-growth-engines-ai-cloud-ip-and-optical-during-q3-2026-earnings"
+    },
+    {
+     "title": "Nokia Corporation Interim Report for Q3 2026 — Generation NT",
+     "url": "https://www.generation-nt.com/communiques-presse/nokia-corporation-interim-report-for-q3-2026-2083235"
+    },
+    {
+     "title": "Nokia thrives in AI boom, but its costs are mounting — Light Reading",
+     "url": "https://lightreading.com/optical-networking/nokia-thrives-in-ai-boom-but-its-costs-are-mounting"
+    },
+    {
+     "title": "Nokia and OTE Group set dual world-record optical transmission rates — Nokia",
+     "url": "https://nokia.com/customer-success/nokia-and-ote-group-set-dual-world-record-optical-transmission-rates-over-ultra-long-distances"
+    },
+    {
+     "title": "研究记录：A1 国内 DWDM 招标披露既有 Nokia WaveSuite-NOC — 本站研究记录（导入）",
+     "url": "https://purple-sunshine-harry.github.io/see-search/#view=library&account=a1-bg"
+    },
+    {
+     "title": "Neterra taps Infinera for €12m network upgrade in Bulgaria — Developing Telecoms",
+     "url": "https://www.developingtelecoms.com/telecom-technology/wireless-networks/19735-neterra-taps-infinera-for-eur12m-network-upgrade-in-bulgaria.html"
+    },
+    {
+     "title": "OTEGLOBE taps Infinera for Pan-European network — Lightwave",
+     "url": "https://www.lightwaveonline.com/network-design/article/16666700/oteglobe-taps-infinera-for-pan-european-network"
+    },
+    {
+     "title": "Nokia helps Vivacom Bulgaria deploy next generation fiber network — Nokia",
+     "url": "https://www.nokia.com/newsroom/nokia-helps-vivacom-bulgaria-deploy-next-generation-fiber-network/"
+    },
+    {
+     "title": "Optical transport equipment market up 15% in 2Q 2026 — TelecomTV",
+     "url": "https://www.telecomtv.com/content/next-gen-telco-infra/optical-transport-equipment-market-up-15-year-on-year-in-2q-2026-dell-oro-group-56113/amp/"
+    }
+   ]
+  },
+  {
+   "id": "ciena",
+   "name": "Ciena",
+   "hq": "美国马里兰",
+   "type": "纯光传送系统 + 相干模块",
+   "summary": "全球唯一的纯光系统厂商，增长最快，云厂商收入已过半；WaveLogic 6 Extreme 1.6T 在欧洲已商用。东南欧可查证的公开案例较少。",
+   "kpis": [
+    [
+     "FQ3'26 收入",
+     "$1.67B"
+    ],
+    [
+     "同比",
+     "+37%"
+    ],
+    [
+     "FY26 指引",
+     "$6.42B"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "FQ3 2026",
+     "v": "截至 2026-08-01 的财季收入 $1.67B（+37%），调整后 EPS $2.11",
+     "src": [
+      0
+     ]
+    },
+    {
+     "k": "结构",
+     "v": "光网络收入 $1.19B（约 71%）；云厂商相关收入占 53%，运营商占 37%",
+     "src": [
+      1
+     ]
+    },
+    {
+     "k": "区域",
+     "v": "美洲占 79%，EMEA 11%，亚太 10%",
+     "src": [
+      2
+     ]
+    },
+    {
+     "k": "指引",
+     "v": "FY2026 收入指引 $6.42B（±$50M，+35%）；FY2027 至少增长 30%、不低于 $8.3B",
+     "src": [
+      3,
+      4
+     ]
+    },
+    {
+     "k": "1.6T 商用",
+     "v": "WaveLogic 6 Extreme：euNetworks 2024 年在欧洲首个部署 1.6T；Openreach 2026-10 选用 Waveserver + WL6 承载 400G / 800G 客户业务",
+     "src": [
+      5,
+      6
+     ]
+    }
+   ],
+   "see": [
+    {
+     "k": "罗马尼亚 GTS（背景）",
+     "v": "GTS Telecom（DT 旗下）用 Ciena 6500 和灵活栅格 ROADM 把全国网从 10G 升级到 100G",
+     "src": [
+      7
+     ]
+    },
+    {
+     "k": "黑海 PoP",
+     "v": "Deutsche Telekom Global Carrier 新增黑海 PoP，基于 Ciena WaveLogic，容量最高 100G",
+     "src": [
+      8
+     ]
+    }
+   ],
+   "notes": [
+    "推断：Ciena 在东南欧主要通过 DT 体系（OTE 的母公司）和国际批发商切入；运营商直接项目的公开案例较少，需要实地核实。",
+    "推断：供给紧张时 Ciena 优先保证云厂商，东南欧运营商项目的交期和价格需要提前锁定。"
+   ],
+   "sources": [
+    {
+     "title": "Ciena Reports Fiscal Third Quarter 2026 Financial Results — SEC 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026060245/ex9912026q3earningspressre.htm"
+    },
+    {
+     "title": "Ciena sees $1.6B in earnings with supply chain optimism — SDxCentral",
+     "url": "https://www.sdxcentral.com/news/ciena-sees-16b-in-earnings-with-supply-chain-optimism/"
+    },
+    {
+     "title": "Ciena Q3 FY26 earnings — Zacks",
+     "url": "https://www.zacks.com/stock/news/2984428/{https:/www.zackstrade.com/2019-1-dollar}"
+    },
+    {
+     "title": "Ciena Reports Fiscal Third Quarter 2026 Financial Results — Finviz / Business Wire",
+     "url": "https://finviz.com/news/388508/ciena-reports-fiscal-third-quarter-2026-financial-results"
+    },
+    {
+     "title": "Ciena's biggest problem is keeping up with demand — Fierce Network",
+     "url": "https://www.fierce-network.com/broadband/cienas-biggest-problem-keeping-demand-its-optical-products"
+    },
+    {
+     "title": "euNetworks First to Deploy 1.6 Tb/s Coherent Solution in Europe — Ciena",
+     "url": "https://www.ciena.com/about/newsroom/press-releases/eunetworks-first-to-deploy-1.6-tbs-coherent-solution-in-europe-with-cienas-wavelogic-6-extreme"
+    },
+    {
+     "title": "Openreach selects Ciena's Waveserver and WaveLogic 6 modules — TelecomTV",
+     "url": "https://www.telecomtv.com/content/access-evolution/openreach-selects-ciena-s-waveserver-and-wavelogic-6-modules-56400/amp/"
+    },
+    {
+     "title": "Romania's GTS Telecom upgrades fiber network to 100G via Ciena — Lightwave",
+     "url": "https://www.lightwaveonline.com/network-design/dwdm-roadm/article/14276915/romanias-gts-telecom-upgrades-fiber-network-to-100g-via-ciena"
+    },
+    {
+     "title": "New Strategic Black Sea PoP — Deutsche Telekom Global Carrier",
+     "url": "https://globalcarrier.telekom.com/newsroom/news/news-pages/new-strategic-black-sea-point-of-presence-pop-from-deutsche-telekom-global-carrier"
+    }
+   ]
+  },
+  {
+   "id": "zte",
+   "name": "ZTE",
+   "hq": "中国深圳",
+   "type": "系统设备（全栈）",
+   "summary": "全球光传送系统前四。2026 年增长主要来自算力（服务器、数据中心）和海外市场，国内运营商投资放缓。与 Huawei 一样受欧盟高风险供应商政策影响。",
+   "kpis": [
+    [
+     "前三季度收入",
+     "RMB 116.84B"
+    ],
+    [
+     "Q3 同比",
+     "+34%"
+    ],
+    [
+     "光传送排名",
+     "#4（Dell'Oro 2025）"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "2026 前三季度",
+     "v": "收入 RMB 116.84B（+16.2%），归母净利润 RMB 4.06B（−23.7%）",
+     "src": [
+      0,
+      1
+     ]
+    },
+    {
+     "k": "2026 Q3",
+     "v": "收入 RMB 38.81B（+34.0%），归母净利润 RMB 1.31B（+394.5%）",
+     "src": [
+      0
+     ]
+    },
+    {
+     "k": "结构",
+     "v": "算力业务收入增长超过 70%，占总收入 38%",
+     "src": [
+      2
+     ]
+    },
+    {
+     "k": "海外",
+     "v": "国际市场收入同比增长超过 30%",
+     "src": [
+      3
+     ]
+    },
+    {
+     "k": "市场地位",
+     "v": "2025 年光传送系统收入份额第四（Dell'Oro）",
+     "src": [
+      4
+     ]
+    }
+   ],
+   "see": [
+    {
+     "k": "保加利亚（背景）",
+     "v": "2005 年为 Cabletel 建设保加利亚首个 DWDM 网，500 km，连接土耳其和罗马尼亚",
+     "src": [
+      5
+     ]
+    },
+    {
+     "k": "监管环境",
+     "v": "欧盟 CSA2 提案被普遍视为针对 Huawei 和 ZTE（见监管一节）",
+     "src": [
+      6
+     ]
+    }
+   ],
+   "notes": [
+    "推断：ZTE 在东南欧光传送的公开新案例很少；价格竞争力强，但高风险供应商政策下进入新项目难度上升。"
+   ],
+   "sources": [
+    {
+     "title": "ZTE's 'Connectivity + Computing' strategy drives growth — TelecomTV",
+     "url": "https://www.telecomtv.com/content/ai/zte-s-connectivity-computing-strategy-drives-growth-56532/"
+    },
+    {
+     "title": "ZTE Q3 2026 earnings summary — Quartr",
+     "url": "https://quartr.com/events/zte-corporation-000063-q3-2026_FYnIoiCA"
+    },
+    {
+     "title": "ZTE Q3 2026 results — Capacity",
+     "url": "https://capacityglobal.com/?p=10011497"
+    },
+    {
+     "title": "ZTE's 9-month revenue up 16% YoY — Fierce Network",
+     "url": "https://www.fierce-network.com/newswire/ztes-9-month-revenue-16-yoy"
+    },
+    {
+     "title": "Optical Transport Market Grew to $16 Billion in 2025 — Dell'Oro Group",
+     "url": "https://www.delloro.com/newsroom/optical-transport-market-grew-to-16-billion-in-2025/?article_lang=ja"
+    },
+    {
+     "title": "ZTE to install DWDM network in Bulgaria — Lightwave",
+     "url": "https://www.lightwaveonline.com/network-design/article/16650975/zte-to-install-dwdm-network-in-bulgaria"
+    },
+    {
+     "title": "EU unveils new plans to tackle Huawei, ZTE — The Record",
+     "url": "https://therecord.media/eu-unveils-new-plans-to-tackle-huawei-zte"
+    }
+   ]
+  },
+  {
+   "id": "cisco",
+   "name": "Cisco / Acacia",
+   "hq": "美国",
+   "type": "相干可插拔 + 路由光网络",
+   "summary": "相干可插拔模块的出货与收入领先者，推动 IPoDWDM（路由器直出彩光）。对运营商而言，这是传统 WDM 转发器的替代路线。",
+   "kpis": [
+    [
+     "Acacia FQ3 订单",
+     ">$1B"
+    ],
+    [
+     "FY26 增长",
+     ">200%"
+    ],
+    [
+     "800G 出货",
+     ">40,000"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "Acacia 订单",
+     "v": "Cisco FY26 第三财季 Acacia 订单超过 $1B，全年预计增长超过 200%",
+     "src": [
+      0
+     ]
+    },
+    {
+     "k": "出货",
+     "v": "累计出货超过 75 万个 400G、4 万个以上 800G 相干可插拔模块",
+     "src": [
+      0
+     ]
+    },
+    {
+     "k": "市场地位",
+     "v": "ZR/ZR+ 领先厂商为 Marvell 和 Cisco Acacia；近四季度（2025 Q3–2026 Q2）光传送前四为 Huawei、Ciena、Nokia、Cisco（Acacia）",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "k": "产品",
+     "v": "NCS 1014 单 1RU 线卡 12.8T，支持 OSFP 800ZR/ZR+；推出 QSFP-DD 可插拔保护倒换模块，扩展路由光网络",
+     "src": [
+      3
+     ]
+    },
+    {
+     "k": "技术路线",
+     "v": "Acacia 称 800G ZRx 将是主力，1.6T ZRx 随后",
+     "src": [
+      4
+     ]
+    }
+   ],
+   "see": [
+    {
+     "k": "Cyta Hellas（背景）",
+     "v": "Cyta 希腊子公司曾部署 Cisco DWDM（ONS 15454）新骨干",
+     "src": [
+      5
+     ]
+    }
+   ],
+   "notes": [
+    "推断：东南欧运营商若在 IP 骨干升级中采用 400G / 800G ZR+，会减少独立 WDM 转发器需求，但仍需开放光线路系统——这是系统厂商需要应对的替代风险。"
+   ],
+   "sources": [
+    {
+     "title": "Cisco's CEO says Acacia is set to grow 200% in fiscal 2026 — Lightwave",
+     "url": "https://www.lightwaveonline.com/home/article/55386065/ciscos-ceo-says-acacia-is-set-to-grow-200-in-fiscal-year-2026"
+    },
+    {
+     "title": "Optical Transport Equipment Market Forecast to Grow 16 Percent in 2026 — Dell'Oro Group",
+     "url": "https://www.delloro.com/newsroom/optical-transport-equipment-market-forecast-to-grow-16-percent-in-2026/"
+    },
+    {
+     "title": "Optical transport equipment market up 15% in 2Q 2026 — TelecomTV",
+     "url": "https://www.telecomtv.com/content/next-gen-telco-infra/optical-transport-equipment-market-up-15-year-on-year-in-2q-2026-dell-oro-group-56113/amp/"
+    },
+    {
+     "title": "Cisco introduces optical innovations to power the backbone for AI networking — TelecomTV",
+     "url": "https://www.telecomtv.com/content/access-evolution/cisco-introduces-optical-innovations-to-power-the-backbone-for-ai-networking-55088/amp/"
+    },
+    {
+     "title": "Acacia demonstrates coherent technology market leadership at OFC 2026 — OFC",
+     "url": "https://www.ofcconference.org/news-media/exhibitor-news/blog-acacia-demonstrates-coherent-technology-market-leadership-at-ofc-2026/"
+    },
+    {
+     "title": "Cyta Hellas deploys Cisco optical solution — Cisco Blogs",
+     "url": "https://blogs.cisco.com/sp/cyta-hellas-deploys-cisco-optical-solution-for-new-high-speed-optical-network"
+    }
+   ]
+  },
+  {
+   "id": "coherent",
+   "name": "Coherent Corp",
+   "hq": "美国宾夕法尼亚",
+   "type": "光器件与光模块",
+   "summary": "不直接卖传送系统，但是数据中心光模块和关键器件的主要供应商，正在量产 1.6T 收发器。它的产能和价格会传导到系统厂商的交期与报价。",
+   "kpis": [
+    [
+     "FQ1 FY27 收入",
+     "$2.37B"
+    ],
+    [
+     "同比",
+     "+50%"
+    ],
+    [
+     "数据中心与通信占比",
+     "82%"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "FQ1 FY27",
+     "v": "截至 2026-09-30 的财季收入 $2.37B（同比 +50%），非 GAAP 毛利率 40.6%",
+     "src": [
+      0,
+      1
+     ]
+    },
+    {
+     "k": "结构",
+     "v": "数据中心与通信收入 +79%，占总收入 82%",
+     "src": [
+      1
+     ]
+    },
+    {
+     "k": "产品",
+     "v": "1.6T 收发器已向多家客户放量，800G 模块继续增长",
+     "src": [
+      2
+     ]
+    },
+    {
+     "k": "指引",
+     "v": "FY2027 备考收入增长超过 60%；目标在 FY2027 末实现首个 $3B 季度",
+     "src": [
+      3
+     ]
+    }
+   ],
+   "see": [],
+   "notes": [
+    "推断：器件供给向云厂商倾斜（Ciena 也提到正与供应商和客户讨论元件成本与涨价），东南欧运营商项目可能面临更长交期和价格上调。"
+   ],
+   "sources": [
+    {
+     "title": "Coherent Corp. Reports First Quarter Fiscal 2027 Results — Finviz / GlobeNewswire",
+     "url": "https://finviz.com/news/415844/coherent-corp-reports-first-quarter-fiscal-2027-results"
+    },
+    {
+     "title": "Coherent Q1 FY27 earnings call — TradingKey",
+     "url": "https://www.tradingkey.com/news/transcripts/262279490-"
+    },
+    {
+     "title": "Coherent Q1 FY 2027: PhotonLink wins broaden AI infrastructure reach — Futurum",
+     "url": "https://futurumgroup.com/?p=97623"
+    },
+    {
+     "title": "Coherent (COHR) Q1 2027 earnings summary — Quartr",
+     "url": "https://quartr.com/events/coherent-corp-cohr-q1-2027_33bmnuGK"
+    }
+   ]
+  },
+  {
+   "id": "marvell",
+   "name": "Marvell",
+   "hq": "美国",
+   "type": "相干 DSP 与可插拔",
+   "summary": "相干 DSP 和 ZR/ZR+ 可插拔的另一家领先者，与 Cisco Acacia 并列（Dell'Oro）。主要卖给云厂商和设备商，在运营商侧通过模块间接出现。",
+   "kpis": [
+    [
+     "ZR/ZR+",
+     "领先厂商之一"
+    ],
+    [
+     "2026 相关收入",
+     "+42%（报道）"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "市场地位",
+     "v": "IPoDWDM ZR/ZR+ 领先厂商为 Marvell 和 Cisco Acacia（截至 2026 Q1 的近四季度）",
+     "src": [
+      0
+     ]
+    },
+    {
+     "k": "增长",
+     "v": "行业媒体报道 Marvell 2026 年相关收入增长 42%",
+     "src": [
+      1
+     ]
+    }
+   ],
+   "see": [],
+   "notes": [
+    "推断：对东南欧运营商影响间接，主要体现在可插拔模块的价格和供货。"
+   ],
+   "sources": [
+    {
+     "title": "Optical Transport Equipment Market Forecast to Grow 16 Percent in 2026 — Dell'Oro Group",
+     "url": "https://www.delloro.com/newsroom/optical-transport-equipment-market-forecast-to-grow-16-percent-in-2026/"
+    },
+    {
+     "title": "DCI pushes optical demand to grow 16% in 2026 — Lightwave",
+     "url": "https://www.lightwaveonline.com/home/article/55379859/dci-pushes-optical-demand-to-grow-16-in-2026"
+    }
+   ]
+  }
+ ],
+ "compare": {
+  "cols": [
+   "厂商",
+   "类型",
+   "最新财务",
+   "光业务增长",
+   "相干 / 单波",
+   "东南欧可查证存在",
+   "欧盟高风险政策"
+  ],
+  "rows": [
+   [
+    "huawei",
+    "系统（全栈）",
+    "2025 收入 CNY 880.9B",
+    "ICT 基础设施 +2.6%（2025）",
+    "2T 单波商用；1.6T SLTE",
+    "Grid Telecom（GR，背景）",
+    "高风险（CSA2 针对）"
+   ],
+   [
+    "nokia",
+    "系统 + DSP",
+    "Q3'26 €5.15B",
+    "光网络 +18%（Q3'26）",
+    "PSE-6s，800G / 2,580 km",
+    "OTE 试验、A1 BG 网管、Neterra",
+    "非高风险"
+   ],
+   [
+    "ciena",
+    "纯光系统",
+    "FQ3'26 $1.67B",
+    "公司整体 +37%",
+    "WL6e 1.6T 商用",
+    "GTS 罗马尼亚（背景）、DT 黑海 PoP",
+    "非高风险"
+   ],
+   [
+    "zte",
+    "系统（全栈）",
+    "9M'26 RMB 116.84B",
+    "未单独披露",
+    "未查到本期公开数据",
+    "保加利亚首个 DWDM（2005，背景）",
+    "高风险（CSA2 针对）"
+   ],
+   [
+    "cisco",
+    "可插拔 + 路由光网络",
+    "Acacia 订单 >$1B（FQ3 FY26）",
+    "Acacia FY26 >+200%",
+    "800G ZR+ 主力，1.6T 下一步",
+    "Cyta Hellas（背景）",
+    "非高风险"
+   ],
+   [
+    "coherent",
+    "器件 / 模块",
+    "FQ1 FY27 $2.37B",
+    "数据中心与通信 +79%",
+    "1.6T 收发器放量",
+    "—",
+    "非高风险"
+   ]
+  ]
+ }
+}

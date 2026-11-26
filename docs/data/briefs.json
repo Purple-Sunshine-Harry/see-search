@@ -1,7 +1,7 @@
 {
  "title": "东南欧波分 SEE DWDM",
  "maintainer": "Claude",
- "note": "每期变更建议包的结构化数据。与 /knowledge/（ChatGPT 维护的公开研究库）口径独立，不合并事实。",
+ "note": "东南欧波分的变更建议包与国家 / 客户档案（Claude 维护）。研究记录另见 data/library.json（原文导入自 /knowledge/，不改写）；供应商分析见 data/vendors.json。",
  "stages": [
   "规划",
   "许可",
