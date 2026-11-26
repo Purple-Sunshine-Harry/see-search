@@ -1,5 +1,5 @@
 {
- "title": "SEE7 变更追踪",
+ "title": "东南欧波分 SEE DWDM",
  "maintainer": "Claude",
  "note": "每期变更建议包的结构化数据。与 /knowledge/（ChatGPT 维护的公开研究库）口径独立，不合并事实。",
  "stages": [
@@ -31,43 +31,804 @@
    "id": "GR",
    "name": "希腊",
    "en": "Greece",
-   "watch": "FTTH 批发整合、海缆登陆与雅典–克里特 DC 互联"
+   "watch": "FTTH 批发整合、海缆登陆与雅典–克里特 DC 互联",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "东南欧最大的电信与数据中心市场之一。FTTH 由 OTE、PPC FiberGrid、United Fiber 和 Vodafone 四方同时在建，覆盖率仍低于欧盟平均，但增长最快；雅典正形成区域数据中心集群，海缆与岛屿光缆密集。",
+    "kpis": [
+     [
+      "人口",
+      "10.41M"
+     ],
+     [
+      "FTTP 覆盖",
+      "59.8%"
+     ],
+     [
+      "5G 覆盖",
+      "99.5%"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "人口",
+      "v": "10,409,500（2025-01-01，Eurostat）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "监管机构",
+      "v": "EETT（国家电信与邮政委员会）",
+      "src": []
+     },
+     {
+      "k": "FTTP 覆盖",
+      "v": "59.8%（2025，DESI 2026；2024 为 46.1%；欧盟平均 74.1%）",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "5G 覆盖",
+      "v": "99.5%（2025，DESI 2026）",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "主要运营商",
+      "v": "OTE / Telekom（Deutsche Telekom 控股）、Vodafone Greece、Nova（United Group）；PPC FiberGrid 为光纤批发新进入者",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "光纤进展",
+      "v": "PPC FiberGrid 已达 188 万 homes passed（2026-06）；United Fiber 超 85 万（2025）",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "IXP",
+      "v": "8 个活跃 IXP，共 120 个成员（2026-08）；主力为 GR-IX 雅典 / 塞萨洛尼基，另有 NetIX GR、SEECIX（DE-CIX）",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "数据中心",
+      "v": "约 16 座在运营、7,000+ 机架；规划项目全部在雅典，IT 容量合计超 300 MW；Digital Realty 与 Sparkle 为最大运营商（行业报告，C）",
+      "src": [
+       5
+      ]
+     },
+     {
+      "k": "海缆 / 岛屿光缆",
+      "v": "Grid Telecom ARTEMIS（克里特–本土，≥24 对纤、≥720 Tbps）；OTE SEA-SPINE 爱琴海 7 条新海缆（2026 年底完工）；Vodafone Thetis（克里特–本土）",
+      "src": [
+       6,
+       7
+      ]
+     }
+    ],
+    "notes": [
+     "推断：四张 FTTH 网同时扩张，加上 PPC–Vodafone 合资可能落地，城域汇聚和批发回传需求会持续释放。",
+     "推断：雅典东部（Paiania、Spata）DC 集群成形后，DCI 与运营商中立接入是主要光传送需求点。"
+    ],
+    "sources": [
+     {
+      "title": "List of EU member states by population（Eurostat 2025-01-01）— Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_European_Union_member_states_by_population"
+     },
+     {
+      "title": "Digital Decade 2026 Short Country Report – Greece — European Commission / Council",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-10476-2026-ADD-13/en/pdf"
+     },
+     {
+      "title": "Telekom-ΔΕΗ-Vodafone: Αυξάνεται ο ανταγωνισμός στις οπτικές ίνες — Mononews",
+      "url": "https://www.mononews.gr/business/telekom-dei-vodafone-afxanetai-o-antagonismos-stis-optikes-ines"
+     },
+     {
+      "title": "Vodafone Greece and PPC Group propose Greek fiber JV — DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/vodafone-greece-and-ppc-group-propose-greek-fiber-jv/"
+     },
+     {
+      "title": "IXP Tracker: Greece — Internet Society Pulse",
+      "url": "https://pulse.internetsociety.org/en/ixp-tracker/country/GR/"
+     },
+     {
+      "title": "Greece Colocation Data Center Portfolio Analysis Report 2026 — GlobeNewswire",
+      "url": "https://rss.globenewswire.com/news-release/2026/03/11/3253923/28124/en/Greece-Colocation-Data-Center-Portfolio-Analysis-Report-2026-Detailed-Coverage-of-12-Major-Operators-Investors-16-Existing-Data-Centers-and-7-Upcoming-Data-Centers.html"
+     },
+     {
+      "title": "ΑΔΜΗΕ: Η θυγατρική της Grid Telecom προχωρά τη σύνδεση Artemis — ot.gr",
+      "url": "https://www.ot.gr/2026/02/03/energeia/ilektrismos/admie-i-thygatriki-tis-grid-telecom-proxora-ti-syndesi-artemis/"
+     },
+     {
+      "title": "Η Λήμνος συνδέεται με υποβρύχιο καλώδιο οπτικών ινών（SEA-SPINE）— Limnos FM",
+      "url": "https://limnosfm100.gr/limnos/item/76266-i-limnos-syndeetai-me-ypovryxio-kalodio-optikon-inon.html"
+     }
+    ]
+   }
   },
   {
    "id": "BG",
    "name": "保加利亚",
    "en": "Bulgaria",
-   "watch": "GR–BG–RO 跨境骨干、索菲亚 Transit、RRP 农村网络收尾"
+   "watch": "GR–BG–RO 跨境骨干、索菲亚 Transit、RRP 农村网络收尾",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "FTTP 覆盖率在欧盟名列前茅，三家全业务运营商（A1、Vivacom、Yettel）加上基础设施公司 CETIN 竞争。位于希腊–罗马尼亚–土耳其之间，索菲亚是区域 Transit 与 IXP 节点；DC 规模小，但并网申请量很大。",
+    "kpis": [
+     [
+      "人口",
+      "6.44M"
+     ],
+     [
+      "FTTP 覆盖",
+      "90.4%"
+     ],
+     [
+      "电信市场",
+      "€2.16B"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "人口",
+      "v": "6,437,360（2025-01-01，Eurostat）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "监管机构",
+      "v": "CRC（通信监管委员会，КРС）",
+      "src": []
+     },
+     {
+      "k": "FTTP 覆盖",
+      "v": "90.4%（2024，DESI 2025）；5G 覆盖 81.3%",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "电信市场规模",
+      "v": "约 €2.16B（2025，据 CRC，United Group 引述）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "主要运营商",
+      "v": "A1 Bulgaria（A1 Group）、Vivacom（United Group）、Yettel（e& PPF）；CETIN Bulgaria 为 Yettel 的网络基础设施方",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "IXP",
+      "v": "索菲亚有 BIX、NetIX、B-IX、T-CIX、MegaIX，瓦尔纳有 Varna IX（RIPE NCC 2025）",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "数据中心",
+      "v": "现有 DC 总功率约 30 MW（Money.bg）；电网运营商 ESO 收到约 9,000 MW 的 DC 并网申请，约一半被认为是真实项目（Investor.bg）",
+      "src": [
+       8,
+       5
+      ]
+     },
+     {
+      "k": "跨境骨干",
+      "v": "获批的希腊–保加利亚新光纤路由：Burgas–Alexandroupoli、Ofrynio–Serres，并升级索菲亚–塞萨洛尼基，投资 €24M（一半为欧盟资金），工期 36 个月",
+      "src": [
+       6
+      ]
+     },
+     {
+      "k": "海缆",
+      "v": "黑海 Kardesa 海缆（>500 Tbps）计划 2027 年首先在保加利亚登陆",
+      "src": [
+       7
+      ]
+     }
+    ],
+    "notes": [
+     "推断：GR–BG–RO 走廊新路由和黑海海缆登陆，会带来索菲亚 / 瓦尔纳的 Transit 和 DCI 扩容需求。",
+     "推断：大量 DC 并网申请中只要有少数落地，就会产生园区接入和到索菲亚 IXP 的回传需求。"
+    ],
+    "sources": [
+     {
+      "title": "Bulgaria's population（Eurostat 2025-01-01）— BTA",
+      "url": "https://www.bta.bg/en/news/928495-eu-population-up-by-1-mln-y-y-bulgaria-s-down-by-8-000-eurostat-data"
+     },
+     {
+      "title": "Digital Decade 2025 Country Report – Bulgaria — European Commission / Council",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-10407-2025-ADD-35/en/pdf"
+     },
+     {
+      "title": "Vivacom 2025 update — United Group",
+      "url": "https://united.group/?p=4348"
+     },
+     {
+      "title": "CETIN Bulgaria — e& PPF Telecom Group",
+      "url": "https://www.eandppftelecom.eu/our-companies/cetin-bulgaria"
+     },
+     {
+      "title": "The role of IXPs in South East Europe 2025 — RIPE NCC",
+      "url": "https://labs.ripe.net/media/documents/ripe_ncc_ixp_see_report.pdf"
+     },
+     {
+      "title": "Никола Газдов: запитвания за центрове за данни за близо 9 хил. MW — Investor.bg",
+      "url": "https://www.investor.bg/a/566-novini-i-analizi/434293-nikola-gazdov-kam-balgariya-ima-zapitvaniya-za-tsentrove-za-danni-za-blizo-9-hil-megavata"
+     },
+     {
+      "title": "Одобрен проект за нови оптични трасета между България и Гърция — Ruse News",
+      "url": "https://ruse.news/index.php/2026/11/07/odobren-proekt-za-novi-optichni-traseta-mezhdu-balgariya-i-garcziya/"
+     },
+     {
+      "title": "Sparkle's BlueMed cable lands in Cyprus（提及 Kardesa）— Mobile Europe",
+      "url": "https://www.mobileeurope.co.uk/sparkles-bluemed-cable-lands-in-cyprus-as-the-med-sees-more-cables/"
+     },
+     {
+      "title": "Транспортът в България… центрове за данни（现有约 30 MW）— Money.bg",
+      "url": "https://money.bg/guests/transportat-v-balgariya-parvi-mozhe-da-postrada-ot-udarnoto-stroitelstvo-na-tsentrove-za-danni.html"
+     }
+    ]
+   }
   },
   {
    "id": "CY",
    "name": "塞浦路斯",
    "en": "Cyprus",
-   "watch": "东地中海海缆登陆与数据中心扩建"
+   "watch": "东地中海海缆登陆与数据中心扩建",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "人口不到 100 万，但光纤和 5G 覆盖都很高；地处东地中海，是欧洲–中东–亚洲海缆的中转点，Cyta 拥有三个海缆登陆站。",
+    "kpis": [
+     [
+      "人口",
+      "0.98M"
+     ],
+     [
+      "FTTP 覆盖",
+      "89.1%"
+     ],
+     [
+      "海缆登陆站",
+      "3 个（Cyta）"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "人口",
+      "v": "982,966（2025-01-01，Eurostat）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "监管机构",
+      "v": "电子通信与邮政监管专员办公室（OCECPR），专员 Marios Pieris",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "FTTP 覆盖",
+      "v": "89.1%（2024，DESI 2025）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "主要运营商",
+      "v": "Cyta（国有）为主导运营商；Primetel 自有海缆登陆站（HAWK、Tamares）",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "海缆",
+      "v": "Cyta 有 Ayia Napa、Pentaskhinos、Yeroskipos 三个登陆站；BlueMed（Sparkle，Blue & Raman 系统一部分）2025-10 在 Yeroskipos 登陆；ARSINOE 为 Cyta 自有的 PEACE 分支",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "农村光纤",
+      "v": "€35M RRF 项目覆盖 282 个社区、约 74,000 个场所，2027 年初全覆盖（见本站 2026-11-27 期 #2）",
+      "src": [
+       5
+      ]
+     }
+    ],
+    "notes": [
+     "推断：海缆过境容量增加，登陆站到尼科西亚 / 利马索尔 DC 的陆缆回传和波长业务是主要光传送需求。"
+    ],
+    "sources": [
+     {
+      "title": "Population growth in Cyprus exceeds 30% in 20 years（Eurostat）— CNA",
+      "url": "https://www.cna.org.cy/en/article/10328427/population-growth-in-cyprus-exceeds-30-in-20-years-according-to-eurostat"
+     },
+     {
+      "title": "Cyta workshop focuses on future of digital networks — Cyprus Mail",
+      "url": "https://cyprus-mail.com/2026/09/17/cyta-workshop-focuses-on-future-of-digital-networks-and-cybersecurity"
+     },
+     {
+      "title": "Short Country Reports 2025 – Cyprus — European Commission",
+      "url": "https://www.parlament.gv.at/dokument/XXVIII/EU/24931/imfname_11488143.pdf"
+     },
+     {
+      "title": "Primetel international network",
+      "url": "https://business.primetel.com.cy/international-network"
+     },
+     {
+      "title": "Cyprus cable landing stations — Submarine Networks",
+      "url": "https://www.submarinenetworks.com/en/stations/europe/cyprus"
+     },
+     {
+      "title": "Γρήγορο ίντερνετ και στα πιο απομακρυσμένα χωριά της Κύπρου — INK",
+      "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy"
+     }
+    ]
+   }
   },
   {
    "id": "RO",
    "name": "罗马尼亚",
    "en": "Romania",
-   "watch": "DIGI 批发开放义务、网络整合与 DC 接入"
+   "watch": "DIGI 批发开放义务、网络整合与 DC 接入",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "FTTP 覆盖率欧盟最高之一，DIGI 主导固网；Vodafone 已并入 Telekom Romania Mobile，市场形成 DIGI、Orange、Vodafone 三强。数据中心集中在布加勒斯特、蒂米什瓦拉、克卢日，大型 AI DC 已开始申请并网。",
+    "kpis": [
+     [
+      "人口",
+      "19.04M"
+     ],
+     [
+      "FTTP 覆盖",
+      "95.7%"
+     ],
+     [
+      "FTTH 连接",
+      "5.7M"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "人口",
+      "v": "19,043,200（2025-01-01，INS 终值）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "监管机构",
+      "v": "ANCOM",
+      "src": []
+     },
+     {
+      "k": "FTTP 覆盖",
+      "v": "95.7%（2024，DESI 2025）；5G 覆盖 46.8%",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "FTTH 连接",
+      "v": "5.7M（+7%），约 4 成固网连接为千兆（ANCOM 2025 年度数据）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "主要运营商",
+      "v": "DIGI（固网与移动携号转入均第一）、Orange Romania、Vodafone Romania（2026-07 起并入 Telekom Romania Mobile）",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "批发监管",
+      "v": "ANCOM 认定 DIGI 在 5,894 个地点有显著市场力，须开放物理光纤与 VULA；参考报价咨询至 2026-12-02",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "数据中心",
+      "v": "共 63 座 DC：布加勒斯特 28、蒂米什瓦拉 10、克卢日 8、布拉索夫 5（Cushman & Wakefield，经 Republica）；Transelectrica 已为大型 AI DC 发出首批并网技术许可（RO24TV）",
+      "src": [
+       5,
+       8
+      ]
+     },
+     {
+      "k": "IXP",
+      "v": "RoNIX、InterLAN、BALCAN-IX（布加勒斯特）",
+      "src": [
+       6
+      ]
+     },
+     {
+      "k": "黑海通道",
+      "v": "格鲁吉亚–罗马尼亚黑海海缆（BSSC，HVDC + 光纤），成本估算约 €3.5B，正准备海床勘测",
+      "src": [
+       7
+      ]
+     }
+    ],
+    "notes": [
+     "推断：DIGI 被要求开放光纤后，批发接入的回传和汇聚需求可能增加。",
+     "推断：BSSC 若推进，康斯坦察登陆点到布加勒斯特的陆缆和波长业务会是新的 Transit 机会。"
+    ],
+    "sources": [
+     {
+      "title": "INS: populația rezidentă 19,043 milioane — TVR Info",
+      "url": "https://tvrinfo.ro/ins-populatia-rezidenta-romaniei-a-scazut-la-19043-milioane-procesul-de-imbatranire-demografica-s-a-adancit/"
+     },
+     {
+      "title": "Digital Decade 2025 Country Report – Romania — European Commission / Council",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-10407-2025-ADD-24/en/pdf"
+     },
+     {
+      "title": "ANCOM: internetul fix… FTTH 5,7 milioane — Economedia",
+      "url": "https://economedia.ro/ancom-internetul-fix-a-crescut-de-6-ori-mai-rapid-in-mediul-rural-decat-in-orase-traficul-de-date-si-consumul-mobil-continua-sa-explodeze-in-romania.html"
+     },
+     {
+      "title": "Telekom Romania Mobile — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Telekom_Romania_Mobile"
+     },
+     {
+      "title": "DIGI trebuie să-și deschidă rețeaua în 5.894 de localități — Mobilissimo",
+      "url": "https://www.mobilissimo.ro/articole-diverse/digi-trebuie-sa-si-deschida-reteaua-de-internet-catre-concurenta-in-5-894-de-localitati-ancom-consulta-conditiile-de-acces"
+     },
+     {
+      "title": "Centrele de date… România are 63 de centre de date — Republica",
+      "url": "https://republica.ro/centrele-de-date-noua-sperietoare-a-erei-digitale-ce-se-intampla-de-fapt-cu-romania-si-cursa-pentru"
+     },
+     {
+      "title": "The role of IXPs in South East Europe 2025 — RIPE NCC",
+      "url": "https://labs.ripe.net/media/documents/ripe_ncc_ixp_see_report.pdf"
+     },
+     {
+      "title": "Georgia–Romania submarine cable moves towards seabed survey — oEnergetice",
+      "url": "https://oenergetice.cz/en/quick-news/georgia-romania-submarine-cable-moves-towards-seabed-survey-its-cost-has-risen-by-half-in-four-years"
+     },
+     {
+      "title": "România se pregătește pentru hiper-centre de date AI — RO24TV",
+      "url": "https://ro24tv.ro/romania-se-pregateste-pentru-hiper-centre-de-date-ai/"
+     }
+    ]
+   }
   },
   {
    "id": "MD",
    "name": "摩尔多瓦",
    "en": "Moldova",
-   "watch": "Moldtelecom XGS-PON 升级与对罗马尼亚的冗余互联"
+   "watch": "Moldtelecom XGS-PON 升级与对罗马尼亚的冗余互联",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "小型市场，固网以国有 Moldtelecom 为主，Orange、Moldcell、Starnet 竞争；光纤普及快。国际出口依赖经罗马尼亚、乌克兰的陆缆，Moldtelecom 自有国际光缆是重要批发收入来源。",
+    "kpis": [
+     [
+      "人口",
+      "2.37M"
+     ],
+     [
+      "固网宽带",
+      "962k"
+     ],
+     [
+      "MTC 固网份额",
+      "48.9%"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "人口",
+      "v": "约 2,365.6 千人（2026-01-01 初值，国家统计局常住人口）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "监管机构",
+      "v": "ANRCETI",
+      "src": []
+     },
+     {
+      "k": "固网宽带",
+      "v": "962k 连接（2025，+7%）；Moldtelecom 份额 48.9%",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "光纤渗透",
+      "v": "FTTx 渗透率 76.1 条 / 每百户（2025 Q1）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "行业收入",
+      "v": "电子通信行业总收入超 66 亿列伊（2025，+4.2%）",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "主要运营商",
+      "v": "Moldtelecom（国有）、Orange Moldova、Moldcell（2026-10 推出 5G）、Starnet 等",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "国际出口",
+      "v": "Moldtelecom 自有光缆，在德国、罗马尼亚、乌克兰设接入点，向其他运营商批发国际连接",
+      "src": [
+       4
+      ]
+     }
+    ],
+    "notes": [
+     "推断：国际出口集中在少数陆缆路由，对罗马尼亚方向的冗余和扩容是骨干侧主要需求。"
+    ],
+    "sources": [
+     {
+      "title": "Demographic situation in 2025 — National Bureau of Statistics of Moldova",
+      "url": "https://statistica.gov.md/en/demographic-situation-in-2025-9696_62504.html"
+     },
+     {
+      "title": "Moldtelecom, rezultate remarcabile în 2025 — Moldtelecom",
+      "url": "https://www.moldtelecom.md/ro/news/549/"
+     },
+     {
+      "title": "Penetrarea internetului de mare viteză este în creștere — Logos Press",
+      "url": "https://logos-pres.md/noutati/penetrarea-internetului-de-mare-viteza-este-in-crestere/"
+     },
+     {
+      "title": "Moldcell — site",
+      "url": "https://moldcell.md/rom/private"
+     },
+     {
+      "title": "Moldtelecom international fibre network — Logos Press",
+      "url": "https://logos-pres.md/?p=15968"
+     }
+    ]
+   }
   },
   {
    "id": "MK",
    "name": "北马其顿",
    "en": "North Macedonia",
-   "watch": "新进入者带来的承载与汇聚需求"
+   "watch": "新进入者带来的承载与汇聚需求",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "两强格局：Makedonski Telekom（DT）与 A1 Macedonia，2022 年 Mtel 作为第三家移动运营商进入。MakTel 光纤覆盖领先，人口规模小。",
+    "kpis": [
+     [
+      "人口",
+      "1.83M"
+     ],
+     [
+      "MakTel 光纤接入",
+      "393k"
+     ],
+     [
+      "ISP 份额",
+      "MakTel 47%"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "人口",
+      "v": "1.83M（2024，Eurostat）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "监管机构",
+      "v": "AEK（电子通信局）",
+      "src": []
+     },
+     {
+      "k": "主要运营商",
+      "v": "Makedonski Telekom（Deutsche Telekom 旗下，自 2001 年）、A1 Macedonia（A1 Group）；Mtel（Telekom Srbija）2022 年作为第三家移动运营商进入",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "ISP 份额",
+      "v": "MakTel 47%、A1 38%、Telekabel 6%（Internet Society Pulse）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "光纤",
+      "v": "MakTel 光纤覆盖约 39.3 万个接入点（2026 年前 9 个月），称约为其他运营商合计的两倍",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "固话份额",
+      "v": "MakTel 59.4%、A1 40.6%（2025 Q4，AEK）",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "IXP",
+      "v": "IXP.mk（斯科普里）",
+      "src": [
+       5
+      ]
+     }
+    ],
+    "notes": [
+     "推断：两家主力运营商分属 DT 和 A1 集团，采购常跟随集团框架，需通过集团层面切入。"
+    ],
+    "sources": [
+     {
+      "title": "Population in enlargement countries — Eurostat",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Population_in_enlargement_countries"
+     },
+     {
+      "title": "North Macedonia Telecoms Market Report — BuddeComm",
+      "url": "https://www.budde.com.au/Research/North-Macedonia-Telecoms-Mobile-and-Broadband-Statistics-and-Analyses?r=83"
+     },
+     {
+      "title": "North Macedonia — Internet Society Pulse",
+      "url": "https://pulse.internetsociety.org/en/reports/mk/"
+     },
+     {
+      "title": "Продолжува трендот на раст на Македонски Телеком (9M 2026) — Faktor",
+      "url": "https://faktor.mk/prodolzuva-trendot-na-rast-na-makedonski-telekom-na-krajot-na-prvite-devet-meseci-na-2026-godina-"
+     },
+     {
+      "title": "Информации за состојбата на пазарот Q4 2025 — AEK",
+      "url": "https://aek.mk/wp-content/uploads/2026/04/20260414-Информации-за-состојбата-на-пазарот-мобилна-и-фиксна-четвртиот-квартал-2025.pdf"
+     },
+     {
+      "title": "The role of IXPs in South East Europe 2025 — RIPE NCC",
+      "url": "https://labs.ripe.net/media/documents/ripe_ncc_ixp_see_report.pdf"
+     }
+    ]
+   }
   },
   {
    "id": "AL",
    "name": "阿尔巴尼亚",
    "en": "Albania",
-   "watch": "海陆互联与运营商光纤扩建"
+   "watch": "海陆互联与运营商光纤扩建",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "固网宽带普及率高、光纤为主，市场分散；移动为 One Albania（4iG）与 Vodafone Albania 双寡头。目前只有两条海缆在都拉斯登陆，埃及–阿尔巴尼亚新海缆正在推动。",
+    "kpis": [
+     [
+      "人口",
+      "2.36M"
+     ],
+     [
+      "固网宽带",
+      "733k"
+     ],
+     [
+      "光纤占比",
+      "75%"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "人口",
+      "v": "2,363,314（2025-01-01，INSTAT）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "监管机构",
+      "v": "AKEP（电子与邮政通信局）",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "固网宽带",
+      "v": "约 733k 用户，覆盖 97% 家庭（2025 年底，AKEP）",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "光纤占比",
+      "v": "光纤占全部固网连接约 75%（AKEP 2025 年报）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "主要运营商",
+      "v": "移动：One Albania（4iG）、Vodafone Albania（Vodafone Greece 持股 50%）；固网收入份额：One 约 27%、Vodafone 约 24%、Tring 约 8%、Digicom 与 Abissnet 约 6%（2024）",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "海缆",
+      "v": "目前两条海缆在都拉斯登陆（DCD）；Sparkle 的 Albania Crossing 经巴里–都拉斯海缆，是雅典到米兰的最短路由（Converge Digest）",
+      "src": [
+       4,
+       5
+      ]
+     },
+     {
+      "k": "新海缆",
+      "v": "4iG 与 Telecom Egypt 推动埃及–阿尔巴尼亚海缆（EAGLE 项目），AKEP 已参与初步评估",
+      "src": [
+       6
+      ]
+     },
+     {
+      "k": "IXP",
+      "v": "ANIX（地拉那）",
+      "src": [
+       7
+      ]
+     }
+    ],
+    "notes": [
+     "推断：埃及–阿尔巴尼亚海缆若落地，都拉斯登陆站到地拉那及过境北马其顿 / 保加利亚的陆缆是 Transit 新机会。"
+    ],
+    "sources": [
+     {
+      "title": "Population of Albania on 1st January 2025 — INSTAT",
+      "url": "https://www.instat.gov.al/en/themes/demography-and-social-indicators/population/publication/2025/population-of-albania-on-1st-january-2025//"
+     },
+     {
+      "title": "AKEP 2025 annual report presented to Parliament — AKEP",
+      "url": "https://akep.al/en/?p=20359"
+     },
+     {
+      "title": "Albania reaches 97% of territory with 4G — Telecompaper",
+      "url": "https://www.telecompaper.com/news/albania-reaches-97-of-territory-with-4g--1576130"
+     },
+     {
+      "title": "Tregu i komunikimeve elektronike 2024 — Politiko",
+      "url": "https://politiko.al/english/e-tjera/tregu-i-komunikimeve-elektronike-iu-kthye-rritjes-ne-2024-arriti-ne-400--i531799"
+     },
+     {
+      "title": "Telecom Egypt signs MoU…（阿尔巴尼亚现有海缆）— DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/telecom-egypt-signs-mou-for-new-subsea-cable-extends-medusa-connectivity-to-red-sea/"
+     },
+     {
+      "title": "Sparkle launches Albania Crossing — Converge Digest",
+      "url": "https://convergedigest.com/sparkle-launches-albania-crossing/"
+     },
+     {
+      "title": "AKEP meeting on the EAGLE project — AKEP",
+      "url": "https://akep.al/en/?p=19963"
+     },
+     {
+      "title": "The role of IXPs in South East Europe 2025 — RIPE NCC",
+      "url": "https://labs.ripe.net/media/documents/ripe_ncc_ixp_see_report.pdf"
+     }
+    ]
+   }
   }
  ],
  "accounts": [
@@ -75,55 +836,991 @@
    "id": "ote-gr",
    "name": "OTE / COSMOTE TELEKOM",
    "country": "GR",
-   "scope": "含 OTEGLOBE 国际批发（单列取证）"
+   "scope": "含 OTEGLOBE 国际批发（单列取证）",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "希腊最大的电信与 IT 集团，Deutsche Telekom 控股；2026 年秋起统一使用 Telekom 品牌。拥有全国最大的光纤网，OTEGLOBE 负责国际批发。",
+    "kpis": [
+     [
+      "FTTH 覆盖",
+      "约 3M 户"
+     ],
+     [
+      "FTTH 用户",
+      "739k"
+     ],
+     [
+      "骨干光缆",
+      "约 45,000 km"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "股东",
+      "v": "Deutsche Telekom 55.6%、EFKA 6.8%、希腊政府 1.2%，其余流通",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "品牌",
+      "v": "2026 年秋完成从 Cosmote 到 Telekom 的品牌转换",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "管理层",
+      "v": "董事长兼 CEO Kostas Nebis；CTO Giorgos Tsonis",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "员工",
+      "v": "9,843 人（Morningstar）",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "FTTH",
+      "v": "约 300 万户可接入，其中 230 万户已有入户线；FTTH 用户 73.9 万（2026 Q3，单季净增 5.2 万）",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "覆盖目标",
+      "v": "2026 年底超过 310 万户，2030 年超过 460 万户",
+      "src": [
+       5
+      ]
+     },
+     {
+      "k": "网络资产",
+      "v": "约 45,000 km 骨干光缆、21,000 km 国际光纤、4,000 km 以上海缆（含在建）",
+      "src": [
+       6
+      ]
+     },
+     {
+      "k": "海缆项目",
+      "v": "SEA-SPINE：为 11 个爱琴海岛屿新建 7 条海缆和 232 km 陆缆，2026 年底完工",
+      "src": [
+       7
+      ]
+     },
+     {
+      "k": "OTEGLOBE",
+      "v": "国际批发：运营 GWEN、TBN 两张广域网和 IP MPLS 网（Wikipedia）；经意大利和巴尔干有五条不同路由到西欧（Datacloud）；AMS-IX 400G、LINX 100G（PeeringDB）",
+      "src": [
+       11,
+       8,
+       10
+      ]
+     },
+     {
+      "k": "投资",
+      "v": "每年约 €600M 用于光纤与 5G（PageNews）；占希腊电信业总投资 60% 以上（Eleftheros Typos）",
+      "src": [
+       9,
+       5
+      ]
+     }
+    ],
+    "notes": [
+     "推断：SEA-SPINE 收尾和 FTTH 继续扩张，带来岛屿汇聚和城域扩容需求；OTEGLOBE 的五条西欧路由需要持续升级到 400G/800G。",
+     "推断：国防 5G（ELKAK）等政府项目可能带出加密专线需求。"
+    ],
+    "sources": [
+     {
+      "title": "OTE — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OTE"
+     },
+     {
+      "title": "OTE confirms full transition from Cosmote to Telekom brand by autumn — Telecompaper",
+      "url": "https://www.telecompaper.com/news/ote-confirms-full-transition-from-cosmote-to-telekom-brand-by-autumn--1573998"
+     },
+     {
+      "title": "FiberGrid και ΟΤΕ πατούν γκάζι στις οπτικές ίνες — Reporter.gr",
+      "url": "https://www.reporter.gr/eidhseis/epicheirhseis/telecommunication-equipment-applications/686944-i-epomeni-pista-ton-tilepikoinonion-fibergrid-kai-ote-patoyn-gazi-stis-optikes-ines"
+     },
+     {
+      "title": "OTE Stock Price & profile — Morningstar",
+      "url": "https://www.morningstar.com/stocks/xfra/ote/quote"
+     },
+     {
+      "title": "Telekom-ΔΕΗ-Vodafone: ανταγωνισμός στις οπτικές ίνες — Mononews",
+      "url": "https://www.mononews.gr/business/telekom-dei-vodafone-afxanetai-o-antagonismos-stis-optikes-ines"
+     },
+     {
+      "title": "Η Telekom πατά γκάζι στις οπτικές ίνες — Eleftheros Typos",
+      "url": "https://www.eleftherostypos.gr/business/i-telekom-pata-gkazi-stis-optikes-ines-to-ofelos-gia-noikokyria-kai-epicheiriseis"
+     },
+     {
+      "title": "Telekom: τα δίκτυα που αλλάζουν τη θέση της Ελλάδας — CretaLive",
+      "url": "https://www.cretalive.gr/oikonomia/telekom-ta-diktya-poy-allazoyn-ti-thesi-tis-elladas-ston-psifiako-harti-tis-eyropis"
+     },
+     {
+      "title": "Η Λήμνος συνδέεται με υποβρύχιο καλώδιο（SEA-SPINE）— Limnos FM",
+      "url": "https://limnosfm100.gr/limnos/item/76266-i-limnos-syndeetai-me-ypovryxio-kalodio-optikon-inon.html"
+     },
+     {
+      "title": "OTE S.A. / OTEGLOBE — Datacloud Series",
+      "url": "https://datacloudseries.com/exhibitors/ote-s"
+     },
+     {
+      "title": "ΟΤΕ: άλμα στις οπτικές ίνες — PageNews",
+      "url": "https://www.pagenews.gr/2026/10/30/nea-agoras/ote-kerdoforia-pano-apo-ton-stoxo-alma-stis-optikes-ines-kai-to-megalo-stoixima-tis-telekom/"
+     },
+     {
+      "title": "AS12713 OTEGlobe — PeeringDB",
+      "url": "https://www.peeringdb.com/net/475"
+     },
+     {
+      "title": "OTEGLOBE — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OTEGLOBE"
+     }
+    ]
+   }
   },
   {
    "id": "vodafone-gr",
    "name": "Vodafone Greece",
    "country": "GR",
-   "scope": "含 Fiber2All 与 PPC 光纤 JV"
+   "scope": "含 Fiber2All 与 PPC 光纤 JV",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "希腊第二大移动运营商，Vodafone Group 几乎全资持有；自建 FTTH 并与 PPC 商谈 50:50 光纤合资；Carrier Services 在建克里特海缆和陆缆，定位国际过境。",
+    "kpis": [
+     [
+      "服务收入（Q2 FY27）",
+      "€286M"
+     ],
+     [
+      "自有 FTTH",
+      ">650k 户"
+     ],
+     [
+      "PPC JV 合计",
+      ">1.6M 户"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "股东",
+      "v": "Vodafone Group Plc 持股 99.8%",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "管理层",
+      "v": "董事长兼 CEO Achilleas Kanaris",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "收入",
+      "v": "服务收入 €286M（财年第二季度，媒体报道，C）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "FTTH",
+      "v": "自有光纤覆盖超过 65 万户 / 企业（见本站 2026-11-14 期 #1）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "光纤合资",
+      "v": "2026-06 与 PPC 签署框架协议，拟组建 50:50 FTTH 批发开放接入合资，双方合计覆盖超过 160 万户；尚未签正式协议",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "海缆与陆缆",
+      "v": "Vodafone Carrier Services 在建克里特–本土海缆（Thetis）和三条陆缆，用于国际批发与过境",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "互联合作",
+      "v": "与 NetIX 合作为批发客户提供进出希腊的容量（Vodafone）；与 Grid Telecom 签有 20 年光纤互换框架协议（Capital.gr）",
+      "src": [
+       5,
+       7
+      ]
+     },
+     {
+      "k": "关联公司",
+      "v": "持有 Vodafone Albania 50%",
+      "src": [
+       6
+      ]
+     }
+    ],
+    "notes": [
+     "推断：PPC 合资签约后，开放接入平台、批发 OSS 和城域汇聚可能集中选型。",
+     "推断：Thetis 海缆和新陆缆投产时需要配套 DWDM 线路和登陆站设备。"
+    ],
+    "sources": [
+     {
+      "title": "Vodafone Greece — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vodafone_Greece"
+     },
+     {
+      "title": "Telekom-ΔΕΗ-Vodafone: ανταγωνισμός στις οπτικές ίνες — Mononews",
+      "url": "https://www.mononews.gr/business/telekom-dei-vodafone-afxanetai-o-antagonismos-stis-optikes-ines"
+     },
+     {
+      "title": "Vodafone Ελλάδας: Στα €286 εκατ. τα έσοδα από υπηρεσίες — Capital.gr",
+      "url": "https://www.capital.gr/epixeiriseis/4028904/vodafone-auxisi-114-sta-esoda-tou-omilou-isxuri-anaptuxi-sto-proto-examino/"
+     },
+     {
+      "title": "Vodafone Greece & PPC Group proposed fibre JV — Vodafone",
+      "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafone-greece-and-ppc-group-proposed-fibre-joint-venture"
+     },
+     {
+      "title": "Vodafone to construct new subsea cable system in Greece — Vodafone",
+      "url": "https://www.vodafone.com/news/newsroom/technology/thetis-subsea-cable-announcement"
+     },
+     {
+      "title": "Vodafone enhances its wholesale internet service in Greece（NetIX）— Vodafone",
+      "url": "https://www.vodafone.com/news/newsroom/technology/greek-fixed-line-story"
+     },
+     {
+      "title": "Vodafone Albania — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vodafone_Albania"
+     },
+     {
+      "title": "Η συμμαχία ενέργειας και telecoms（Grid Telecom–Vodafone）— Capital.gr",
+      "url": "https://www.capital.gr/epixeiriseis/3557213/i-summaxia-energeias-kai-telecoms/"
+     }
+    ]
+   }
   },
   {
    "id": "nova-gr",
    "name": "NOVA Greece",
    "country": "GR",
-   "scope": "NOVA 优先；UGI 仅在直接影响时纳入"
+   "scope": "NOVA 优先；UGI 仅在直接影响时纳入",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "希腊第三大全业务运营商，属 United Group；是集团增长最快的市场。FTTH 网络由同集团的批发公司 United Fiber 建设。",
+    "kpis": [
+     [
+      "H1 2026 收入",
+      "€531.6M"
+     ],
+     [
+      "FTTH 用户",
+      ">300k"
+     ],
+     [
+      "United Fiber 覆盖",
+      "~950k 户"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "股东",
+      "v": "United Group（BC Partners 控股，KKR 少数股东）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "管理层",
+      "v": "CEO George Lamprou",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "业绩",
+      "v": "2026 H1 收入 €531.6M（+23%），调整后 EBITDAaL €189.7M（+31%）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "FTTH 用户",
+      "v": "超过 30 万，占客户总数 30%",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "光纤网络",
+      "v": "United Fiber 2025 年超过 85 万户，目标 2026 春达 95 万户；分布：阿提卡 52 万+、塞萨洛尼基 11 万+、伯罗奔尼撒 9.5 万+、克里特 7 万、色萨利 5.5 万",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "投资计划",
+      "v": "United Group 对 Nova 和 United Fiber 的投资计划约 €2B，到 2027 年",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "ICT 业务",
+      "v": "2026-07 已将 ICT 业务转让出去（媒体报道，C）",
+      "src": [
+       5
+      ]
+     }
+    ],
+    "notes": [
+     "推断：United Fiber 是批发公司，PPC–Vodafone 合资落地后希腊会形成多张批发光纤网竞争，Nova 的城域汇聚和回传选择可能调整。"
+    ],
+    "sources": [
+     {
+      "title": "United Group — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/United_Group"
+     },
+     {
+      "title": "Updates from United Group's operations H1 2026 — United Group",
+      "url": "https://united.group/?p=4446"
+     },
+     {
+      "title": "United Group H1 2026: revenue up 11% — United Group",
+      "url": "https://united.group/?p=4482"
+     },
+     {
+      "title": "Updates from United Group's operations H1 2026（PDF）— United Group",
+      "url": "https://united.group/wp-content/uploads/2026/07/Updates-from-United-Groups-operations-H1-2026.pdf"
+     },
+     {
+      "title": "United Fiber's FTTH network now reaches 850,000+ homes — LinkedIn（United Fiber 发布）",
+      "url": "https://gr.linkedin.com/in/nikolaos-velentzas"
+     },
+     {
+      "title": "Τηλεπικοινωνίες: Η μάχη της οπτικής ίνας — newmoney",
+      "url": "https://www.newmoney.gr/roh/palmos-oikonomias/epixeiriseis/tilepikinonies-i-machi-tis-optikis-inas-ke-i-anatropes-se-mia-agora-e-55-dis/"
+     }
+    ]
+   }
   },
   {
    "id": "vivacom-bg",
    "name": "Vivacom Bulgaria",
    "country": "BG",
-   "scope": "本地经营口径；UGI 仅在直接影响时纳入"
+   "scope": "本地经营口径；UGI 仅在直接影响时纳入",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "保加利亚原国有固网运营商（BTC），2020 年起属 United Group；固网、移动、电视全业务，在保加利亚首推 FTTR + Wi-Fi 7。",
+    "kpis": [
+     [
+      "H1 2026 收入",
+      "€392.3M"
+     ],
+     [
+      "市场规模（BG）",
+      "€2.16B"
+     ],
+     [
+      "接入技术",
+      "GPON / XGS-PON"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "股东",
+      "v": "United Group（2020 年起）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "管理层",
+      "v": "CEO Asen Velikov",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "业绩",
+      "v": "2026 H1 收入 €392.3M（+4%）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "光纤接入",
+      "v": "保加利亚首家推出 FTTR + Wi-Fi 7；FTTH 最高 3 Gbps",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "接入设备（背景）",
+      "v": "2020 年与 Nokia 签多年期 GPON / XGS-PON 合同，用 PON 替换有源以太网",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "频谱",
+      "v": "2025 年购入新频谱",
+      "src": [
+       2
+      ]
+     }
+    ],
+    "notes": [
+     "推断：作为原国有运营商，Vivacom 拥有全国骨干和国际出口，GR–BG–RO 走廊新增路由（Vestitel）会带来竞争和扩容压力。"
+    ],
+    "sources": [
+     {
+      "title": "Vivacom 2025 update — United Group",
+      "url": "https://united.group/?p=4348"
+     },
+     {
+      "title": "Updates from United Group's operations H1 2026 — United Group",
+      "url": "https://united.group/?p=4446"
+     },
+     {
+      "title": "United Group H1 2026: revenue up 11% — United Group",
+      "url": "https://united.group/?p=4482"
+     },
+     {
+      "title": "Updates from our Greek and Bulgarian operations — United Group",
+      "url": "https://united.group/updates-from-our-greek-and-bulgarian-operations"
+     },
+     {
+      "title": "Nokia helps Vivacom Bulgaria deploy next generation fiber network — Nokia",
+      "url": "https://www.nokia.com/newsroom/nokia-helps-vivacom-bulgaria-deploy-next-generation-fiber-network/"
+     }
+    ]
+   }
   },
   {
    "id": "a1-bg",
    "name": "A1 Bulgaria",
    "country": "BG",
-   "scope": "本地光传送网络"
+   "scope": "本地光传送网络",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "保加利亚收入最大的运营商之一，属 A1 Group（América Móvil 与奥地利政府持股）；自有全国 DWDM 骨干，对外提供批发传输。",
+    "kpis": [
+     [
+      "2025 收入",
+      "€895M"
+     ],
+     [
+      "光纤网络",
+      ">21,000 km"
+     ],
+     [
+      "骨干",
+      "DWDM 200G"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "股东",
+      "v": "A1 Group，股东为 América Móvil 和奥地利政府",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "业绩",
+      "v": "2025 年收入 €895M，可比 EBITDA €371M",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "光纤网络",
+      "v": "光纤网超过 21,000 km，覆盖 73 个大城市和 133 个较小城镇；4G 覆盖 99% 以上人口",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "批发骨干",
+      "v": "全国光纤骨干超过 4,000 km，进入 45 个城市；DWDM 10G/100G/200G；MPLS 100G；接入光纤约 20,000 km",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "集团投资",
+      "v": "A1 Group 2026 年资本开支（不含频谱）约 €750M",
+      "src": [
+       4
+      ]
+     }
+    ],
+    "notes": [
+     "推断：DWDM 骨干最高 200G，向 400G/800G 升级有空间；集团采购框架决定主要选型，需通过 A1 Group 层面切入。"
+    ],
+    "sources": [
+     {
+      "title": "A1 България е част от групата на A1 — A1 Bulgaria",
+      "url": "https://www.a1.bg/a1group"
+     },
+     {
+      "title": "За A1 — A1 Bulgaria",
+      "url": "https://www.a1.bg/za-a1"
+     },
+     {
+      "title": "About A1 Bulgaria — A1 Bulgaria",
+      "url": "https://www.a1.bg/a1-overview-en"
+     },
+     {
+      "title": "Wholesale — A1 Bulgaria",
+      "url": "https://www.a1.bg/wholesale"
+     },
+     {
+      "title": "A1 Group investor relations — A1 Group",
+      "url": "https://a1.com/?p=1892"
+     }
+    ]
+   }
   },
   {
    "id": "ppf-bg",
    "name": "Yettel / CETIN Bulgaria",
    "country": "BG",
-   "scope": "Yettel 商业侧与 CETIN 基础设施侧严格区分"
+   "scope": "Yettel 商业侧与 CETIN 基础设施侧严格区分",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "e& PPF Telecom 在保加利亚的两家公司：Yettel 负责商业经营，CETIN Bulgaria 负责网络基础设施和批发。两者分开判断。",
+    "kpis": [
+     [
+      "Yettel 活跃用户",
+      ">3.2M"
+     ],
+     [
+      "CETIN 2024 收入",
+      "€154M"
+     ],
+     [
+      "CETIN 基站",
+      ">2,750"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "股东",
+      "v": "e& PPF Telecom Group（e& 持股 50% + 1 股，PPF 持有其余）；集团持有 Yettel Bulgaria 100%",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "Yettel（商业侧）",
+      "v": "按收入为保加利亚最大的移动运营商，按用户数第二，活跃用户超过 320 万",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "Yettel 管理层",
+      "v": "2026-03 起由 Bogdan Uzelac 任 CEO（Capital.bg）；前任 Jason King 已于 2026-05 出任 CETIN International CEO",
+      "src": [
+       2,
+       7
+      ]
+     },
+     {
+      "k": "Yettel 业绩",
+      "v": "2025 H1 收入 €272M（2024 H1 为 €261M）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "CETIN（基础设施侧）",
+      "v": "2020-07 从 Telenor Bulgaria 分拆成立，为 Yettel 提供移动网络服务；CEO Petar Mudrinić",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "CETIN 业绩",
+      "v": "2024 年收入 €154M、EBITDA €113M、资本开支 €45M",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "CETIN 批发产品",
+      "v": "暗光纤、以太网专线、DWDM、L2/L3 数据、IP Transit、机房托管（DC Serdika）",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "CETIN 在建项目",
+      "v": "RRF 农村光纤网络项目（Forbes Bulgaria）；5G Balkans 走廊：新建索菲亚–卡洛蒂纳约 100 km 光纤（2024-01 至 2026-12）",
+      "src": [
+       6,
+       5
+      ]
+     }
+    ],
+    "notes": [
+     "推断：CETIN 是批发和传输的采购主体，Yettel 侧更多是业务需求方；光传送方案应以 CETIN 为主要对象。",
+     "推断：Jason King 出任 CETIN International CEO，集团层面对 ICT 和基础设施的投入可能加强。"
+    ],
+    "sources": [
+     {
+      "title": "E& PPF Telecom Group — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/E&_PPF_Telecom_Group"
+     },
+     {
+      "title": "Yettel Bulgaria — e& PPF Telecom Group",
+      "url": "https://www.eandppftelecom.eu/our-companies/yettel-bulgaria"
+     },
+     {
+      "title": "Богдан Узелац е новият главен изпълнителен директор — Capital.bg",
+      "url": "https://www.capital.bg/biznes/telekomi/2026/03/18/4893780_bogdan_uzelac_e_noviiat_glaven_izpulnitelen_direktor/"
+     },
+     {
+      "title": "CETIN Bulgaria — e& PPF Telecom Group",
+      "url": "https://www.eandppftelecom.eu/our-companies/cetin-bulgaria"
+     },
+     {
+      "title": "DC Serdika（CETIN Bulgaria）— Datacentermap",
+      "url": "https://static.datacentermap.com/company/cetin-bulgaria/datacenter11335/DC Serdika.pdf"
+     },
+     {
+      "title": "ЦЕТИН България: 5G Balkans — Elektrotehnika",
+      "url": "https://xn--e1aabhzcw.bg/elektrotehnika/news/%D1%86%D0%B5%D1%82%D0%B8%D0%BD-%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F-%D0%B4%D0%B8%D0%B3%D0%B8%D1%82%D0%B0%D0%BB%D0%BD%D0%BE-%D0%B1%D1%8A%D0%B4%D0%B5%D1%89%D0%B5-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82-%D1%81%D0%B2%D1%8A%D1%80%D0%B7%D0%B0%D0%BD%D0%BE%D1%81%D1%82-%D1%81%D0%BE%D1%84%D0%B8%D1%8F-%D0%B4%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B3%D1%80%D0%B0%D0%B4-5g-balkans"
+     },
+     {
+      "title": "Дигиталният гръбнак на българския бизнес（CETIN RRF 项目）— Forbes Bulgaria",
+      "url": "https://forbesbulgaria.com/2026/01/23/digitalniyat-grabnak-na-balgarskiya-biznes/"
+     },
+     {
+      "title": "CETIN International announces new CEO appointment — CETIN International",
+      "url": "https://www.cetin.international/w/cetin-international-n-v-announces-new-ceo-appointment"
+     }
+    ]
+   }
   },
   {
    "id": "digi-ro",
    "name": "DIGI Romania",
    "country": "RO",
-   "scope": "罗马尼亚本地业务；集团口径单列"
+   "scope": "罗马尼亚本地业务；集团口径单列",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "罗马尼亚最大的电信运营商，母公司 Digi Communications N.V. 在布加勒斯特上市，业务扩展到西班牙、葡萄牙、意大利。罗马尼亚固网、移动、电视均领先。",
+    "kpis": [
+     [
+      "集团 2025 收入",
+      "€2.22B"
+     ],
+     [
+      "罗马尼亚 RGU",
+      "19.9M"
+     ],
+     [
+      "固网宽带 RGU",
+      "5.16M"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "上市主体",
+      "v": "Digi Communications N.V.（BVB: DIGI）；CEO Serghei Bulgac",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "集团业绩",
+      "v": "2025 年收入 €2.221B（+15%，初步，公司公告）；2026 Q3 收入 €633M（+13%，EuropaWire）",
+      "src": [
+       0,
+       5
+      ]
+     },
+     {
+      "k": "罗马尼亚用户",
+      "v": "RGU 合计 1,990 万（2025 Q4，+9%）：移动 790 万，付费电视 600 万",
+      "src": [
+       1
+      ]
+     },
+     {
+      "k": "固网宽带",
+      "v": "罗马尼亚固网互联网 RGU 515.7 万（2025，+5.5%）",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "批发义务",
+      "v": "ANCOM 认定其在 5,894 个地点有显著市场力，须开放光纤与 VULA",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "并购",
+      "v": "与 Vodafone 共同收购 Telekom Romania Mobile（2025-09 完成）",
+      "src": [
+       4
+      ]
+     }
+    ],
+    "notes": [
+     "推断：开放光纤批发后，DIGI 可能需要扩容汇聚层以承载第三方流量。",
+     "推断：DIGI 的西班牙、葡萄牙扩张占用集团资本开支，罗马尼亚骨干投资节奏需结合集团财报判断。"
+    ],
+    "sources": [
+     {
+      "title": "DIGI 2025 preliminary financial results — Digi Communications",
+      "url": "https://www.digi-communications.ro/en/see-file/PR_DIGI_2025-preliminary-financial-results.pdf"
+     },
+     {
+      "title": "Romanian telco Digi posts 15% YoY increase — Romania Insider",
+      "url": "https://www.romania-insider.com/digi-15-yoy-increase-revenues-feb-2026"
+     },
+     {
+      "title": "2025 a fost un an excelent pentru DIGI — Gadget.ro",
+      "url": "https://gadget.ro/2025-a-fost-un-an-excelent-pentru-digi-compania-atragand-peste-4-3-milioane-de-clienti-noi-cea-mai-mare-crestere-anuala-din-istorie/"
+     },
+     {
+      "title": "DIGI trebuie să-și deschidă rețeaua în 5.894 de localități — Mobilissimo",
+      "url": "https://www.mobilissimo.ro/articole-diverse/digi-trebuie-sa-si-deschida-reteaua-de-internet-catre-concurenta-in-5-894-de-localitati-ancom-consulta-conditiile-de-acces"
+     },
+     {
+      "title": "Telekom Romania Mobile — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Telekom_Romania_Mobile"
+     },
+     {
+      "title": "Digi Communications Q3 2026 results — EuropaWire",
+      "url": "https://news.europawire.eu/digi-communications-n-v-reports-consolidated-revenues-of-18-billion-euros-in-the-first-nine-months-of-2026-up-11-year-on-year-and-528-million-euros-of-adjusted-ebitda-excluding-operating-leases/eu-press-release/2026/11/13/09/23/04/187690/"
+     }
+    ]
+   }
   },
   {
    "id": "mtc-md",
    "name": "Moldtelecom (MTC)",
    "country": "MD",
-   "scope": "S.A. Moldtelecom"
+   "scope": "S.A. Moldtelecom",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "摩尔多瓦国有综合运营商，固网宽带和电视第一，移动业务在追赶；拥有国际光缆出口并向其他运营商批发。",
+    "kpis": [
+     [
+      "2025 收入",
+      "1.7B 列伊"
+     ],
+     [
+      "FTTx 连接",
+      "451.1k"
+     ],
+     [
+      "固网份额",
+      "48.9%"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "股东",
+      "v": "国有（公共财产局 APP 管理）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "管理层",
+      "v": "第二轮总经理遴选已于 2026-11 结束（TV8 报道 APP 宣布）；此前总经理为 Viorel Motorniuc（Logos Press）",
+      "src": [
+       1,
+       6
+      ]
+     },
+     {
+      "k": "业绩",
+      "v": "2025 年收入 17 亿列伊；净利润 1.375 亿列伊",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "固网",
+      "v": "固网互联网份额 48.9%；FTTx 连接 45.11 万（+3.6 万，约 41% 份额）；在 471 个地点提供最高 5.5 Gbps",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "国际出口",
+      "v": "自有光缆在德国、罗马尼亚、乌克兰设接入点，向其他运营商批发",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "近期采购",
+      "v": "XGS-PON 相关、FTTR 终端（2026-11）、4G VoLTE PSTN 设备（2026-11）等公开招标",
+      "src": [
+       5
+      ]
+     }
+    ],
+    "notes": [
+     "推断：铜网退网、XGS-PON 升级和国际出口扩容是三条主要需求线；新管理层到任后采购节奏可能变化。"
+    ],
+    "sources": [
+     {
+      "title": "Moldtelecom — Agenția Proprietății Publice",
+      "url": "https://app.gov.md/companies/moldtelecom/"
+     },
+     {
+      "title": "Concursul pentru șefia Moldtelecom s-a încheiat — TV8",
+      "url": "https://tv8.md/2026/11/22/video-concursul-pentru-sefia-moldtelecom-s-a-incheiat-directorul-app-ne-am-dorit-sa-fie-un-model/313099"
+     },
+     {
+      "title": "Moldtelecom is increasing its profits — Logos Press",
+      "url": "https://logos-pres.md/en/news/moldtelecom-is-increasing-its-profits-without-increasing-its-sales/"
+     },
+     {
+      "title": "Moldtelecom, rezultate remarcabile în 2025 — Moldtelecom",
+      "url": "https://www.moldtelecom.md/ro/news/549/"
+     },
+     {
+      "title": "Moldtelecom international fibre network — Logos Press",
+      "url": "https://logos-pres.md/?p=15968"
+     },
+     {
+      "title": "Licitaţie deschisă 4G VoLTE PSTN — Logos Press",
+      "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/"
+     },
+     {
+      "title": "Sursele de venituri ale Moldtelecom（总经理 Viorel Motorniuc）— Logos Press",
+      "url": "https://logos-pres.md/noutati/sursele-de-venituri-ale-moldtelecom/"
+     }
+    ]
+   }
   },
   {
    "id": "cyta-cy",
    "name": "Cyta",
    "country": "CY",
-   "scope": "含数据中心与专线业务"
+   "scope": "含数据中心与专线业务",
+   "profile": {
+    "asof": "2026-11-27",
+    "summary": "塞浦路斯国有电信机构，固网、移动、国际批发（Cytaglobal）全业务；拥有三个海缆登陆站和多条自有海缆，2027 年起进入储能业务。",
+    "kpis": [
+     [
+      "2026 预算收入",
+      "€450.6M"
+     ],
+     [
+      "海缆登陆站",
+      "3 个"
+     ],
+     [
+      "农村光纤",
+      "~74k 场所"
+     ]
+    ],
+    "facts": [
+     {
+      "k": "性质",
+      "v": "半政府机构（Cyprus Telecommunications Authority）",
+      "src": [
+       0
+      ]
+     },
+     {
+      "k": "管理层",
+      "v": "CEO George Metzakis（Cyprus Mail）；董事长 Maria Tsiakka Olympiou（INK）",
+      "src": [
+       1,
+       5
+      ]
+     },
+     {
+      "k": "预算",
+      "v": "2027 年预算收入 €478.48M（2026 年 €450.57M），税前盈余 €40.09M",
+      "src": [
+       2
+      ]
+     },
+     {
+      "k": "海缆",
+      "v": "Ayia Napa、Pentaskhinos、Yeroskipos 三个登陆站；BlueMed 2025-10 在 Yeroskipos 登陆；ARSINOE 为自有 PEACE 分支",
+      "src": [
+       3
+      ]
+     },
+     {
+      "k": "海缆批发",
+      "v": "BMIT 以 €6.9M 购买 ARSINOE 5% 容量的长期 IRU（2026-08）",
+      "src": [
+       4
+      ]
+     },
+     {
+      "k": "国内光纤",
+      "v": "RRF 农村光纤项目覆盖约 74,000 个场所和 1,350 栋公共建筑（2026-11）",
+      "src": [
+       5
+      ]
+     },
+     {
+      "k": "新业务",
+      "v": "以承包方身份进入储能，3 个项目合计约 300 MW，计划 2027 年投运",
+      "src": [
+       6
+      ]
+     }
+    ],
+    "notes": [
+     "推断：BlueMed、ARSINOE 等过境容量增长，登陆站之间及到尼科西亚的陆缆 DWDM 需要扩容。",
+     "推断：农村光纤开通后汇聚层和公共机构专线有升级需求（见本站 2026-11-27 期 #2）。"
+    ],
+    "sources": [
+     {
+      "title": "Cyta (Cyprus Telecommunication Authority) — GovTribe",
+      "url": "https://govtribe.com/vendors/cyprus-telecommunications-authority-cyta-sac13"
+     },
+     {
+      "title": "Cyta workshop… CEO George Metzakis — Cyprus Mail",
+      "url": "https://cyprus-mail.com/2026/09/17/cyta-connect-europe-workshop-frames-future-of-digital-networks-cybersecurity"
+     },
+     {
+      "title": "Cyta is preparing to enter the energy market — CBN",
+      "url": "https://www.cbn.com.cy/article/135574/cyta-is-preparing-to-enter-the-energy-market-first-investments-anticipated-in-2027"
+     },
+     {
+      "title": "Cyprus cable landing stations — Submarine Networks",
+      "url": "https://www.submarinenetworks.com/en/stations/europe/cyprus"
+     },
+     {
+      "title": "BMIT secures 5% IRU capacity on Arsinoe — Submarine Networks",
+      "url": "https://www.submarinenetworks.com/en/systems/asia-europe-africa/arsinoe/bmit-secures-5-iru-capacity-on-arsinoe-cable-system-for-%E2%82%AC6-9-million"
+     },
+     {
+      "title": "Γρήγορο ίντερνετ και στα πιο απομακρυσμένα χωριά της Κύπρου — INK",
+      "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy"
+     },
+     {
+      "title": "Cyta seeks €44m investment in battery storage — Sigmalive",
+      "url": "https://en.sigmalive.com/cyta-seeks-e44m-investment-in-battery-storage-and-digital-services/"
+     }
+    ]
+   }
   }
  ],
  "periods": [

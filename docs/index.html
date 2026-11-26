@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SEE7 变更追踪</title>
-<meta name="description" content="东南欧七国光传送、运营商、数据中心、海缆与 DCI 的周期变更追踪：证据等级、项目阶段、客户状态与时间节点。">
+<title>东南欧波分 · SEE DWDM</title>
+<meta name="description" content="东南欧波分（SEE DWDM）：东南欧七国光传送、运营商、数据中心、海缆与 DCI 的变化追踪与国家、客户档案。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap">
 <style>
@@ -104,6 +104,18 @@ h1,h2,h3{font-family:var(--f-head);margin:0;line-height:1.25;text-wrap:balance}
 .go:hover{text-decoration:underline}
 .cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px}
 
+.facts{display:grid;grid-template-columns:minmax(110px,170px) minmax(0,1fr);margin:0;border-top:1px solid var(--line)}
+.facts dt,.facts dd{margin:0;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.facts dt{color:var(--muted);padding-right:14px}
+.facts sup a{color:var(--accent);text-decoration:none;font-family:var(--f-mono);font-size:11px;margin-left:2px}
+.pnotes{margin:0;padding-left:18px;color:var(--fg)}
+.pnotes li{margin:4px 0;font-size:14.5px}
+.psrc{margin:0;padding-left:22px;font-size:13px;color:var(--muted)}
+.psrc li{margin:3px 0;overflow-wrap:anywhere}
+.psrc a{color:var(--accent)}
+.ccard .stats{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.ccard .stats b{display:block;font-family:var(--f-mono);font-size:16px;color:var(--fg);font-weight:500}
+@media (max-width:640px){.facts{grid-template-columns:1fr}.facts dt{border-bottom:0;padding-bottom:0}}
 .acc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
 .acc{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;text-decoration:none;color:inherit}
 .acc:hover{border-color:var(--accent-line)}
@@ -227,7 +239,7 @@ footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padd
   <aside class="side" id="side" aria-label="导航">
     <a class="brand" href="#view=overview">
       <span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7fc8dc" stroke-width="1.6"><path d="M2 12h5l2-6 4 12 2-6h7"/></svg></span>
-      <span><b>SEE7 变更追踪</b><small>CHANGE TRACKER</small></span>
+      <span><b>东南欧波分</b><small>SEE DWDM</small></span>
     </a>
     <div>
       <h4>周期研究</h4>
@@ -247,7 +259,7 @@ footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padd
   <div class="main">
     <header class="topbar">
       <button class="menu-btn" id="menu" aria-label="打开导航" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-      <div class="crumb"><span>变更追踪</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg><b id="crumb">本期总览</b></div>
+      <div class="crumb"><span>东南欧波分</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg><b id="crumb">本期总览</b></div>
       <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="搜索客户、项目、来源…" autocomplete="off" aria-label="搜索变更条目"></label>
     </header>
     <main class="content" id="view" aria-live="polite">
@@ -270,10 +282,10 @@ const ICONS={
  archive:'<path d="M3 5h18v4H3zM5 9v10h14V9M10 13h4"/>'
 };
 const VIEWS=[
- ["overview","本期总览","SOUTHEAST EUROPE / CHANGE TRACKER"],
+ ["overview","本期总览","SEE DWDM / 东南欧波分"],
  ["changes","变更条目","EVIDENCE · STAGE · INFERENCE"],
- ["accounts","重点客户","NINE ACCOUNT GROUPS"],
- ["countries","国家视图","SEVEN MARKETS"],
+ ["accounts","重点客户","NINE ACCOUNT GROUPS · PROFILES"],
+ ["countries","国家视图","SEVEN MARKETS · PROFILES"],
  ["opportunities","机会线索","LEADS TO VERIFY"],
  ["calendar","时间节点","DEADLINES & TRIGGERS"],
  ["archive","往期与方法","PERIODS · EXCLUSIONS · METHOD"]
@@ -362,11 +374,11 @@ function vOverview(){
   const updated=Object.values(p.accountStatus).filter(s=>s==="update").length;
   const kpis=[[inWin,"窗口内新增条目"],[before,"窗口前补收"],[`${updated}/9`,"有更新的重点客户"],[aCount,"含 A 级证据的条目"],[vCount,"待核实点"]];
   const accCards=D.accounts.map(a=>{const st=p.accountStatus[a.id]||"none";const n=items.filter(i=>i.accounts.includes(a.id)).length;const k=kbCount("accounts",a.id);
-    return `<a class="acc${st!=="none"?" has":""}" href="${link({view:"changes",account:a.id,country:"all"})}"><span class="code">${a.country}</span><span style="min-width:0"><b>${esc(a.name)}</b><small>${n?`本期 ${n} 条`:"本期 0 条"}${k!==null?` · 研究库 ${k} 条`:""}</small></span><span class="pill ${STATUS[st][1]}">${STATUS[st][0]}</span></a>`;}).join("");
+    return `<a class="acc${st!=="none"?" has":""}" href="${link({view:"accounts",account:a.id,country:"all"})}"><span class="code">${a.country}</span><span style="min-width:0"><b>${esc(a.name)}</b><small>${n?`本期 ${n} 条`:"本期 0 条"}${k!==null?` · 研究库 ${k} 条`:""}</small></span><span class="pill ${STATUS[st][1]}">${STATUS[st][0]}</span></a>`;}).join("");
   const top=[...items].sort((a,b)=>(a.window>b.window?-1:1)||prioRank[a.priority]-prioRank[b.priority]).map(itemCard).join("");
   return head("本期总览","每期只记录可核实的变化：证据分级、阶段不跳级、事实与推断分开。",windowBox())+
   `<div class="kpis">${kpis.map(([b,s])=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join("")}</div>
-  <section class="panel tint"><div class="panel-head"><div><div class="eyebrow">YOUR NINE ACCOUNTS</div><h2>先看客户：本期谁有变化</h2><p>顺序沿用你的客户名单；点开进入该客户的本期条目。</p></div><a class="go" href="${link({view:"accounts"})}">客户详情 →</a></div><div class="acc-grid">${accCards}</div></section>
+  <section class="panel tint"><div class="panel-head"><div><div class="eyebrow">YOUR NINE ACCOUNTS</div><h2>先看客户：本期谁有变化</h2><p>顺序沿用你的客户名单；点开查看客户档案与本期条目。</p></div><a class="go" href="${link({view:"accounts"})}">客户详情 →</a></div><div class="acc-grid">${accCards}</div></section>
   <div class="cols"><section class="panel"><div class="panel-head"><h2>本期条目</h2><a class="go" href="${link({view:"changes"})}">筛选全部 →</a></div><div class="list">${top}</div></section>
   <section class="panel"><div class="panel-head"><h2>即将到来</h2><a class="go" href="${link({view:"calendar"})}">全部节点 →</a></div>${timeline(p.calendar)}<p class="note">${esc(p.note)}</p></section></div>`;
 }
@@ -388,13 +400,32 @@ function vChanges(){
   <div class="legend">${Object.entries(D.grades).map(([k,v])=>`<span><span class="grade g${k}">${k}</span> ${v}</span>`).join("")}</div>
   <div class="list">${rows.length?rows.map(itemCard).join(""):`<div class="empty">当前筛选下没有条目。没有可核实动态时，本页不会用旧闻填充。</div>`}</div>`;
 }
+function profilePanel(pr,title){
+  if(!pr) return "";
+  const fid=t=>`src-${S.view}-${t}`;
+  return `<section class="panel"><div class="panel-head"><div><h2>${esc(title)}</h2><p>${esc(pr.summary)}</p></div><span class="kb">资料截至 ${esc(pr.asof)}</span></div>
+  <div class="kpis">${pr.kpis.map(([k,v])=>`<div class="kpi"><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join("")}</div>
+  <dl class="facts">${pr.facts.map(f=>`<dt>${esc(f.k)}</dt><dd>${esc(f.v)}${f.src.map(i=>`<sup><a href="${esc(pr.sources[i].url)}" target="_blank" rel="noopener" title="${esc(pr.sources[i].title)}">[${i+1}]</a></sup>`).join("")}</dd>`).join("")}</dl>
+  ${pr.notes.length?`<div><div class="lbl inf">分析推断（非事实）</div><ul class="pnotes">${pr.notes.map(n=>`<li>${esc(n.replace(/^推断：/,""))}</li>`).join("")}</ul></div>`:""}
+  <div><div class="lbl">来源</div><ol class="psrc">${pr.sources.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ol></div></section>`;
+}
+function vAccount(a){
+  const p=period(); const st=p.accountStatus[a.id]||"none"; const its=cur().filter(i=>i.accounts.includes(a.id)||i.relatedAccounts.includes(a.id)); const all=D.items.filter(i=>i.accounts.includes(a.id)).length;
+  return head(a.name,`${ctry(a.country).name} · ${a.scope}`)+
+  `<p><a class="go" href="${link({view:"accounts",account:"all"})}">← 返回全部客户</a></p>`+
+  profilePanel(a.profile,"客户档案")+
+  `<section class="panel"><div class="panel-head"><div><h2>本期状态</h2><p>${esc(p.accountNotes[a.id]||"")}</p></div><span class="pill ${STATUS[st][1]}">${STATUS[st][0]}</span></div>
+  <div class="list">${its.length?its.map(itemCard).join(""):`<div class="empty">本期无可核实更新。</div>`}</div>
+  <a class="go" href="${link({view:"changes",account:a.id,country:"all"})}">查看该客户全部 ${all} 条变更 →</a></section>`;
+}
 function vAccounts(){
+  if(S.account!=="all"&&acc(S.account)) return vAccount(acc(S.account));
   const p=period();
   const list=D.accounts.filter(a=>S.country==="all"||a.country===S.country);
   const rows=list.map(a=>{const st=p.accountStatus[a.id]||"none";const n=cur().filter(i=>i.accounts.includes(a.id)).length;const r=cur().filter(i=>i.relatedAccounts.includes(a.id)).length;const k=kbCount("accounts",a.id);
-    return `<tr class="row-link" data-href="${link({view:"changes",account:a.id,country:"all"})}"><td><b>${esc(a.name)}</b><small>${ctry(a.country).name}</small></td><td>${esc(a.scope)}${p.accountNotes[a.id]?`<small>${esc(p.accountNotes[a.id])}</small>`:""}</td><td><span class="pill ${STATUS[st][1]}">${STATUS[st][0]}</span></td><td class="mono">${n}${r?`<small>另有 ${r} 条相关（推断）</small>`:""}</td><td>${k!==null?`<a href="${kbLink("account",a.id)}">${k} 条 →</a>`:"–"}</td></tr>`;}).join("");
-  return head("重点客户","九个客户群，按你的名单顺序；Yettel 商业侧与 CETIN 基础设施侧分开判断。")+countryChips()+
-  `<div class="tbl"><table><thead><tr><th>客户群</th><th>研究主体 / 边界</th><th>本期状态</th><th>本期条目</th><th>研究库记录</th></tr></thead><tbody>${rows||`<tr><td colspan="5">该国没有列入名单的重点客户。</td></tr>`}</tbody></table></div>
+    return `<tr class="row-link" data-href="${link({view:"accounts",account:a.id,country:"all"})}"><td><b>${esc(a.name)}</b><small>${ctry(a.country).name}</small>${a.profile?`<small>${esc(a.profile.kpis.map(([k,v])=>k+" "+v).join(" · "))}</small>`:""}</td><td>${esc(a.scope)}${p.accountNotes[a.id]?`<small>${esc(p.accountNotes[a.id])}</small>`:""}</td><td><span class="pill ${STATUS[st][1]}">${STATUS[st][0]}</span></td><td class="mono">${n}${r?`<small>另有 ${r} 条相关（推断）</small>`:""}</td><td>${k!==null?`<a href="${kbLink("account",a.id)}">${k} 条 →</a>`:"–"}</td></tr>`;}).join("");
+  return head("重点客户","九个客户群，按你的名单顺序；点任一行查看客户档案。Yettel 商业侧与 CETIN 基础设施侧分开判断。")+countryChips()+
+  `<div class="tbl"><table><thead><tr><th>客户群（点开看档案）</th><th>研究主体 / 边界</th><th>本期状态</th><th>本期条目</th><th>研究库记录</th></tr></thead><tbody>${rows||`<tr><td colspan="5">该国没有列入名单的重点客户。</td></tr>`}</tbody></table></div>
   <p class="note">“研究库记录”来自同站 /knowledge/（ChatGPT 维护）的公开快照，只做计数与跳转，两边事实不合并。</p>`;
 }
 function vCountries(){
@@ -402,11 +433,12 @@ function vCountries(){
     const c=ctry(S.country); const its=cur().filter(i=>i.countries.includes(c.id)); const accs=D.accounts.filter(a=>a.country===c.id); const k=kbCount("countries",c.id); const p=period();
     return head(`${c.name} ${c.en}`,c.watch)+countryChips()+
     `<div class="kpis"><div class="kpi"><b>${its.length}</b><span>本期条目</span></div><div class="kpi"><b>${accs.length}</b><span>名单内客户</span></div><div class="kpi"><b>${k??"–"}</b><span>研究库记录</span></div></div>
-    ${accs.length?`<section class="panel"><div class="panel-head"><h2>客户状态</h2></div><div class="acc-grid">${accs.map(a=>{const st=p.accountStatus[a.id]||"none";return `<a class="acc${st!=="none"?" has":""}" href="${link({view:"changes",account:a.id,country:"all"})}"><span class="code">${a.country}</span><span style="min-width:0"><b>${esc(a.name)}</b><small>${esc(a.scope)}</small></span><span class="pill ${STATUS[st][1]}">${STATUS[st][0]}</span></a>`;}).join("")}</div></section>`:""}
+    ${profilePanel(c.profile,"国家基本信息")}
+    ${accs.length?`<section class="panel"><div class="panel-head"><h2>客户状态</h2></div><div class="acc-grid">${accs.map(a=>{const st=p.accountStatus[a.id]||"none";return `<a class="acc${st!=="none"?" has":""}" href="${link({view:"accounts",account:a.id,country:"all"})}"><span class="code">${a.country}</span><span style="min-width:0"><b>${esc(a.name)}</b><small>${esc(a.scope)}</small></span><span class="pill ${STATUS[st][1]}">${STATUS[st][0]}</span></a>`;}).join("")}</div></section>`:""}
     <section class="panel"><div class="panel-head"><h2>本期条目</h2>${k!==null?`<a class="go" href="${kbLink("country",c.id)}">在研究库查看 ${c.name} →</a>`:""}</div><div class="list">${its.length?its.map(itemCard).join(""):`<div class="empty">本期无可核实更新。</div>`}</div></section>`;
   }
-  return head("国家视图","七个市场的本期变化与长期关注点；点卡片进入单国视图。")+countryChips()+
-  `<div class="cgrid">${D.countries.map(c=>{const n=cur().filter(i=>i.countries.includes(c.id)).length;const k=kbCount("countries",c.id);return `<a class="ccard" href="${link({view:"countries",country:c.id})}"><span class="code">${c.id}</span><h3>${c.name}</h3><div class="en">${c.en}</div><p>${esc(c.watch)}</p><div class="bottom"><span>本期 ${n} 条${k!==null?` · 研究库 ${k} 条`:""}</span><span style="color:var(--accent)">进入 →</span></div></a>`;}).join("")}</div>`;
+  return head("国家视图","七个市场的基本信息、长期关注点与本期变化；点卡片进入单国档案。")+countryChips()+
+  `<div class="cgrid">${D.countries.map(c=>{const n=cur().filter(i=>i.countries.includes(c.id)).length;const k=kbCount("countries",c.id);return `<a class="ccard" href="${link({view:"countries",country:c.id})}"><span class="code">${c.id}</span><h3>${c.name}</h3><div class="en">${c.en}</div>${c.profile?`<div class="stats">${c.profile.kpis.map(([k,v])=>`<span><b>${esc(v)}</b>${esc(k)}</span>`).join("")}</div>`:""}<p>${esc(c.watch)}</p><div class="bottom"><span>本期 ${n} 条${k!==null?` · 研究库 ${k} 条`:""}</span><span style="color:var(--accent)">进入 →</span></div></a>`;}).join("")}</div>`;
 }
 function vOpps(){
   const rows=filtered().filter(i=>S.period!=="all"||i.period===period().id).sort((a,b)=>prioRank[a.priority]-prioRank[b.priority]);
@@ -449,7 +481,7 @@ function render(){
   nav();
   const v=VIEWS.find(x=>x[0]===S.view);
   $("#crumb").textContent=v[1];
-  document.title=(S.view==="overview"?"":v[1]+" · ")+"SEE7 变更追踪";
+  document.title=(S.view==="overview"?"":v[1]+" · ")+"东南欧波分 · SEE DWDM";
   const q=$("#q"); if(document.activeElement!==q) q.value=S.q;
   const fn={overview:vOverview,changes:vChanges,accounts:vAccounts,countries:vCountries,opportunities:vOpps,calendar:vCalendar,archive:vArchive}[S.view];
   $("#view").innerHTML=fn()+`<footer>数据：<a href="./data/briefs.json">data/briefs.json</a> · 最近一期 ${period().id}（检索 ${period().retrieved}）· 由 Claude 维护。公开研究库见 <a href="./knowledge/">/knowledge/</a>。</footer>`;
