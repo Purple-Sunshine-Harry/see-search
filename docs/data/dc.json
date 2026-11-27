@@ -1,0 +1,1210 @@
+{
+ "asof": "2026-11-27",
+ "title": "DCI / DCA 专题",
+ "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
+ "method": {
+  "opp": {
+   "P1": "重点跟进：项目已在建或已签约，或有锚定租户和明确时间表；DCI/DCA 网络采购预计在 18 个月内发生，并与重点客户或其直接竞争对手有关。",
+   "P2": "持续跟进：主体和资金较可信、网络需求清楚，但时间表在 18–36 个月，或与重点客户的关联较间接。",
+   "P3": "观察：只有备忘录、意向或政策框架，主体可信度待核实，或看不到网络采购主体。"
+  },
+  "need": {
+   "DCI": "数据中心之间的波分互联：同城多站点（可用区）、跨城、数据中心到海缆登陆站。",
+   "DCA": "运营商、企业和云接入数据中心：运营商入驻、云接入点、城域汇聚。",
+   "CLS": "海缆登陆站相关：登陆站到数据中心、登陆站之间的陆地回传。"
+  },
+  "note": "P1/P2/P3 是 Claude 按上述口径作出的判断，属于推断，不是事实；证据等级 A–D 与阶段沿用变更包规则。兆瓦数为来源口径（IT 负载或总供电不一定一致），以来源原文为准。"
+ },
+ "highlights": [
+  {
+   "level": "关键",
+   "date": "2026-09-18",
+   "country": "GR",
+   "ref": "gr-ppc-aws",
+   "title": "AWS 锚定 PPC 科扎尼 300 MW，PPC 负责光纤",
+   "text": "东南欧最大的超大规模数据中心线索，2028 年底投运；科扎尼到塞萨洛尼基、雅典的分离长途路由是核心 DCI 需求。PPC 自有光纤并在谈与 Vodafone 的光纤合资，网络建设方可能不是传统运营商。"
+  },
+  {
+   "level": "关键",
+   "date": "检索 2026-11-27",
+   "country": "GR",
+   "ref": "gr-msft",
+   "title": "微软希腊云区域三站点在建，2028 年初交付",
+   "text": "Spata、Kropia、Paiania 三处站点构成可用区，交付前约 12 个月需要城域 DCI 和多家运营商的分离接入，OTE、Vodafone、NOVA 都在范围内。"
+  },
+  {
+   "level": "关键",
+   "date": "2026-01-28 / 02-04",
+   "country": "GR",
+   "ref": "gr-crete",
+   "title": "克里特—阿提卡新增两条海缆和新登陆站",
+   "text": "Vodafone Thetis Express（180 Tbps，2027 投运）和 Grid Telecom ARTEMIS 同时推进，Vodafone 另建三条陆地系统；登陆站到雅典数据中心的回传需要大容量波分。"
+  },
+  {
+   "level": "重要",
+   "date": "2026-11-02",
+   "country": "GR",
+   "ref": null,
+   "title": "希腊并网申请 12 GW，实签只有 517 MW",
+   "text": "新规则拟给 200 MW 以上项目优先、要求 60% 可再生能源。判断线索真伪时以是否拿到最终接入要约为准，不以宣布的 MW 为准。"
+  },
+  {
+   "level": "重要",
+   "date": "2026-03-02 / 08-03",
+   "country": "BG",
+   "ref": "bg-dlr",
+   "title": "保加利亚：Digital Realty 进入索非亚，并网意向 9.3 GW",
+   "text": "索非亚成为 Digital Realty 平台节点，索非亚—雅典跨境 DCI 和运营商入驻需求上升；新园区意向集中在普罗夫迪夫、布尔加斯、普列文，但输电容量已占满。"
+  },
+  {
+   "level": "重要",
+   "date": "2026-07-07",
+   "country": "CY",
+   "ref": "cy-cyta",
+   "title": "Cyta 收购 RedOne，2027 年初扩建上线",
+   "text": "重点客户自有项目，扩建后成为塞浦路斯最大私营数据中心，带动尼科西亚、拉纳卡和登陆站之间的 DCI 扩容。"
+  },
+  {
+   "level": "关注",
+   "date": "2026-01 至 09",
+   "country": "RO",
+   "ref": "ro-clusterpower",
+   "title": "罗马尼亚：800 MW AI 区域与多起中型项目",
+   "text": "ClusterPower×AIC 主要容量在 2029 年后；布加勒斯特 NIMB 已获许可；Transelectrica 抗毁数据中心加通信网是采购主体明确的线索。"
+  },
+  {
+   "level": "关注",
+   "date": "2026-11-14",
+   "country": "MD",
+   "ref": "md-govdc",
+   "title": "摩尔多瓦：欧盟提议出资建政府安全数据中心",
+   "text": "网络攻击后的刚性需求，Moldtelecom 最可能承担主备站点互联；北马其顿、阿尔巴尼亚目前只有框架和意向。"
+  }
+ ],
+ "countries": [
+  {
+   "id": "GR",
+   "name": "希腊",
+   "summary": "东南欧最热的数据中心市场：微软云区域在建、AWS 锚定科扎尼、克里特海缆集中登陆；但并网申请远超实际签约。",
+   "stats": [
+    [
+     "并网申请",
+     "> 12 GW"
+    ],
+    [
+     "已签约/最终接入要约",
+     "517 MW"
+    ],
+    [
+     "在建（GRDCA）",
+     "40–60 MW"
+    ],
+    [
+     "在运营",
+     "约 30 MW"
+    ]
+   ],
+   "facts": [
+    "电网运营商数据显示数据中心并网申请超过 12 GW，签约或获最终接入要约的只有 517 MW。",
+    "能源部征求意见的新规则：200 MW 以上项目优先，土地至少 10 年，年用电至少 60% 来自可再生能源。",
+    "希腊数据中心协会称在建或接近完工 40–60 MW、约 €10 亿，在运营约 30 MW。",
+    "PwC 选址研究：阿提卡需求 800–1,260 MW，西马其顿 140–440 MW，维奥蒂亚 275 MW，克里特 45 MW，塞萨洛尼基约 30 MW。"
+   ],
+   "src": [
+    {
+     "title": "Data Centre Investors Seek 12 GW From Greece’s Power Grid — Greek City Times",
+     "url": "https://greekcitytimes.com/2026/11/02/data-centres-greece/"
+    },
+    {
+     "title": "Greece's Data Center Boom: 1 Billion Euros Under Way — iefimerida",
+     "url": "https://www.iefimerida.gr/english/greeces-data-center-boom-1-billion-euros-under-way-power-bottleneck"
+    },
+    {
+     "title": "PwC 数据中心选址研究摘要 — OT",
+     "url": "https://www.ot.gr/wp-content/uploads/2026/03/Δείτε-εδώ-τα-βασικά-συμπεράσματα-της-έκθεσης.pdf"
+    }
+   ]
+  },
+  {
+   "id": "BG",
+   "name": "保加利亚",
+   "summary": "并网意向 9.3 GW 远超全国峰荷；索非亚是互联枢纽（Digital Realty 已进入），新园区集中在普罗夫迪夫、布尔加斯、普列文。",
+   "stats": [
+    [
+     "并网申请/意向（ESO）",
+     "9,330 MW"
+    ],
+    [
+     "已出接入意见",
+     "3,795 MW"
+    ],
+    [
+     "普罗夫迪夫",
+     "2.26 GW"
+    ],
+    [
+     "布尔加斯",
+     "1.86 GW"
+    ]
+   ],
+   "facts": [
+    "截至 2026-08-03，ESO 收到的数据中心并网申请和投资意向合计 9,330 MW，超过冬季峰荷约 7,000 MW。",
+    "其中 3,795 MW 已获接入条件意见；需求集中在普罗夫迪夫 2.26 GW、布尔加斯 1.86 GW、普列文 1.14 GW。",
+    "ESO 十年规划称现有输电容量在所有地区都已被接入合同占满；Rakovski 和普列文规划新建 400/110 kV 变电站。",
+    "Equinix 已完成索非亚数据中心二期扩建（2025-12）。"
+   ],
+   "src": [
+    {
+     "title": "Data centres in Bulgaria: The regulatory framework takes shape — CMS",
+     "url": "https://cms.law/en/bgr/legal-updates/data-centres-in-bulgaria-the-regulatory-framework-takes-shape2"
+    },
+    {
+     "title": "Data centres in Bulgaria: What AI offtakers expect from developers — CMS",
+     "url": "https://cms.law/en/bgr/legal-updates/data-centres-in-bulgaria-what-ai-offtakers-expect-from-developers"
+    }
+   ]
+  },
+  {
+   "id": "RO",
+   "name": "罗马尼亚",
+   "summary": "存量约 90 MW，规划项目分散：西南 800 MW AI 区域、Cernavodă 超级工厂申请、布加勒斯特中型园区。",
+   "stats": [
+    [
+     "2026 市场容量（Mordor）",
+     "93.34 MW"
+    ],
+    [
+     "2031 预测",
+     "231.64 MW"
+    ]
+   ],
+   "facts": [
+    "Mordor Intelligence 估算罗马尼亚数据中心容量 2026 年 93.34 MW，2031 年 231.64 MW。",
+    "Transelectrica 调度负责人称已有数百 MW 级数据中心投资者来访，并承诺三个月内给出接入许可（ATR）。"
+   ],
+   "src": [
+    {
+     "title": "S+B Gruppe building 12 MW NIMB data center — W.Media",
+     "url": "https://w.media/sb-gruppe-building-12-mw-nimb-data-center-in-bucharest-metro/"
+    },
+    {
+     "title": "Investitori în centre de date de mare putere au venit la Transelectrica — Economica",
+     "url": "https://www.economica.net/investitori-in-centre-de-date-de-mare-putere-au-venit-la-transelectrica-seful-den-solicita-infiintarea-unui-oficiu-in-coordonarea-premierului-care-sa-faciliteze-obtinerea-tuturor-avizelor_922785.html"
+    }
+   ]
+  },
+  {
+   "id": "CY",
+   "name": "塞浦路斯",
+   "summary": "Cyta 主导整合本地数据中心；研究认为电网可承载 100 MW 以内项目。",
+   "stats": [
+    [
+     "电网可承载（研究）",
+     "≤ 100 MW IT"
+    ]
+   ],
+   "facts": [
+    "Frederick 大学研究认为现有电网无需大规模加固即可承载约 100 MW IT 负载的数据中心。",
+    "Sparkle 的 BlueMed 已于 2025 年在塞浦路斯登陆。"
+   ],
+   "src": [
+    {
+     "title": "Integrated data center modeling positions Cyprus as a Mediterranean AI and Cloud Hub — Frederick University",
+     "url": "https://frederick.ac.cy/en/latest-news/1416-integrated-data-center-modeling-positions-cyprus-as-a-mediterranean-ai-and-cloud-hub"
+    }
+   ]
+  },
+  {
+   "id": "MD",
+   "name": "摩尔多瓦",
+   "summary": "网络攻击后推动政府安全数据中心，欧盟提出出资建设。",
+   "stats": [],
+   "facts": [
+    "欧盟提出为摩尔多瓦建设安全数据中心（2026-11）。"
+   ],
+   "src": [
+    {
+     "title": "European Union offers to build data center for Moldova — DCD（经 BeBeez 转载）",
+     "url": "https://bebeez.eu/?p=81513"
+    }
+   ]
+  },
+  {
+   "id": "MK",
+   "name": "北马其顿",
+   "summary": "立法把数据中心列为战略基础设施，政府与多家投资者洽谈，暂无落地项目；斯科普里无公有云接入点。",
+   "stats": [],
+   "facts": [
+    "斯科普里目前没有 AWS、谷歌云或 Azure 的直接接入点，企业通常经索非亚或维也纳接入。"
+   ],
+   "src": [
+    {
+     "title": "Skopje data centers — Inflect",
+     "url": "https://inflect.com/datacenters/emea/macedonia/skopje"
+    }
+   ]
+  },
+  {
+   "id": "AL",
+   "name": "阿尔巴尼亚",
+   "summary": "政府推动“绿色 AI 枢纽”，ADC 32 MW 项目与 Durana 科技园为主要线索。",
+   "stats": [],
+   "facts": [
+    "经济部称 Durana 科技园投资 €1,800 万，位于地拉那与都拉斯之间；行动计划包括公共部门 AI 工厂和可再生能源供电的商用数据中心。"
+   ],
+   "src": [
+    {
+     "title": "Java Franko-Shqiptare për Inteligjencën Artificiale — 阿尔巴尼亚经济与创新部",
+     "url": "https://ekonomia.gov.al/newsroom/java-franko-shqiptare-per-inteligjencen-artificiale-green-ai-2/"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "gr-msft",
+   "country": "GR",
+   "name": "Microsoft Azure Greece Central（三站点云区域）",
+   "owner": "Microsoft Operations 4733 Hellas",
+   "site": "Spata（Site 6）、Kropia（Site 27/28）；Paiania 一处在建",
+   "mw": "19.2 + 9.6 + 9.6 MW",
+   "stage": 5,
+   "grade": [
+    "A",
+    "C"
+   ],
+   "opp": "P1",
+   "need": [
+    "DCI",
+    "DCA"
+   ],
+   "accounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "dates": {
+    "官方批文": "部际决定 74/2022",
+    "最新进展报道": "naftemporiki（检索 2026-11-27）",
+    "目标": "2028 年初交付云区域"
+   },
+   "facts": [
+    "政府战略投资页登记预算 €976,168,800；Spata 场址 19.2 MW，Kropia 两处各 9.6 MW。",
+    "Spata 首个自有数据中心在建，GEK Terna 与 Renco 联合承建。",
+    "Paiania 的第二处数据中心也在建；微软目标 2028 年初交付云区域。"
+   ],
+   "infer": [
+    "三站点相距约 10 km 级，按云区域惯例需要可用区之间多路由、低时延的城域 DCI，交付前约 12 个月就会开始网络建设。",
+    "运营商侧机会是到各站点的分离路由暗光纤或波长，以及 ExpressRoute 类云接入。"
+   ],
+   "why": "已在建、有官方预算和交付目标，网络采购窗口落在 2027 年；三家希腊重点客户都可能参与接入。",
+   "verify": [
+    "Paiania 站点由谁建、谁运营（是否为租赁大厅）。",
+    "站点间 DCI 是微软自建暗光纤还是向运营商采购波长。"
+   ],
+   "src": [
+    {
+     "title": "Investment in Data Centres in Greece — 希腊发展部战略投资",
+     "url": "https://ependyseis.mindev.gov.gr/en/stratigikes/erga/investment-in-data-centres-in-greece-2"
+    },
+    {
+     "title": "Microsoft: the roadmap for data centers in Greece — naftemporiki",
+     "url": "https://www.naftemporiki.gr/english/1898330/microsoft-the-roadmap-for-data-centers-in-greece"
+    },
+    {
+     "title": "Microsoft data center (Spata) — Renco",
+     "url": "https://www.renco.it/projects/microsoft-data-center"
+    }
+   ]
+  },
+  {
+   "id": "gr-ppc-aws",
+   "country": "GR",
+   "name": "PPC × AWS 科扎尼 Agios Dimitrios 300 MW",
+   "owner": "PPC（业主）／AWS（租户）",
+   "site": "西马其顿 科扎尼 原褐煤电厂",
+   "mw": "300 MW（4×75 MW），远期可到 1 GW",
+   "stage": 0,
+   "grade": [
+    "C"
+   ],
+   "opp": "P1",
+   "need": [
+    "DCI",
+    "DCA"
+   ],
+   "accounts": [
+    "vodafone-gr",
+    "ote-gr",
+    "nova-gr"
+   ],
+   "dates": {
+    "发表": "2026-09-18",
+    "计划开工": "2026 年底前",
+    "计划投运": "2028 年底（首期 300 MW）"
+   },
+   "facts": [
+    "PPC 与 AWS 签署具约束力的合作备忘录；AWS 拟租用 15 年并运营 IT 基础设施。",
+    "首期投资约 €12 亿，4 个 75 MW 单元；扩到 1 GW 需另签最终协议。",
+    "报道称 PPC 拥有建筑和基础设施，并提供光纤连接与长期购电。"
+   ],
+   "infer": [
+    "科扎尼到塞萨洛尼基约 120 km、到雅典约 500 km，超大规模站点需要至少两条分离的长途路由，是东南欧体量最大的 DCI 线索。",
+    "PPC 自有光纤（PPC Fiber）并与 Vodafone Greece 商谈光纤合资，网络建设方可能是 PPC 本身或该合资体，传统运营商需要争取第二路由。"
+   ],
+   "why": "锚定租户是 AWS、规模最大、时间表明确；但尚未见最终投资决定，阶段按“规划”记。",
+   "verify": [
+    "是否已作最终投资决定、何时开工。",
+    "光纤由 PPC 自建还是对外采购；路由走向塞萨洛尼基还是直连雅典。"
+   ],
+   "src": [
+    {
+     "title": "PPC, Amazon Plan 300 MW Data Center in Kozani — To Vima",
+     "url": "https://www.tovima.com/finance/ppc-amazon-plan-300-mw-data-center-in-west-macedonia/"
+    },
+    {
+     "title": "PPC Eyes €8 Billion AI Data Center Plan in Kozani Region — To Vima",
+     "url": "https://www.tovima.com/finance/ppc-eyes-e8-billion-ai-data-center-plan-in-kozani-region/"
+    }
+   ]
+  },
+  {
+   "id": "gr-crete",
+   "country": "GR",
+   "name": "克里特—阿提卡海缆与登陆站集群（Thetis Express、ARTEMIS、Quadrivium）",
+   "owner": "Vodafone Carrier Services；Grid Telecom；Quadrivium",
+   "site": "伊拉克利翁、哈尼亚、廷帕基 ↔ 阿提卡",
+   "mw": "Quadrivium 园区 20 MW",
+   "stage": 5,
+   "grade": [
+    "A",
+    "B",
+    "C"
+   ],
+   "opp": "P1",
+   "need": [
+    "CLS",
+    "DCI"
+   ],
+   "accounts": [
+    "vodafone-gr",
+    "ote-gr"
+   ],
+   "dates": {
+    "Thetis Express 公布": "2026-01-28",
+    "ARTEMIS 公布": "2026-02-04",
+    "Thetis 预计投运": "2027"
+   },
+   "facts": [
+    "Vodafone 的 Thetis Express 长 340 km，容量 180 Tbps，经米洛斯岛连接伊拉克利翁和阿提卡，海洋勘测已开始，并同步建设三条陆地光缆系统。",
+    "Grid Telecom 的 ARTEMIS 约 280 km，单纤对 30 Tbps，将连接克里特与阿提卡的所有登陆站和数据中心。",
+    "Grid Telecom 与 Quadrivium 在哈尼亚 20 MW 数据中心园区内建设新的登陆站。",
+    "Digital Realty HER1（伊拉克利翁）已于 2025 年投运，1 MW 可扩至 5 MW。"
+   ],
+   "infer": [
+    "新的海缆要把 2Africa、IEX、Blue 等国际流量送到雅典，陆地段和两端登陆站到数据中心的回传都需要大容量波分。",
+    "Vodafone 自己宣布了三条陆地系统，是重点客户的直接采购线索；OTE 有竞争性补路由的需要。"
+   ],
+   "why": "Vodafone Greece 是重点客户且项目已开工，2027 年投运前需要陆地段与回传设备。",
+   "verify": [
+    "Thetis 三条陆地系统的路由与采购时间。",
+    "ARTEMIS 的供货商与时间表（来源未给出）。"
+   ],
+   "src": [
+    {
+     "title": "Vodafone to Construct New Subsea Cable System in Greece — Vodafone",
+     "url": "https://www.vodafone.com/news/newsroom/technology/thetis-subsea-cable-announcement"
+    },
+    {
+     "title": "Grid Telecom to build ARTEMIS subsea cable — Capacity",
+     "url": "https://capacityglobal.com/news/grid-telecom-artemis/"
+    },
+    {
+     "title": "GRID Telecom & Quadrivium to build new cable landing station in Crete — IPTO",
+     "url": "https://www.admie.gr/en/nea/press-releases/grid-telecom-quadrivium-build-new-cable-landing-station-crete"
+    },
+    {
+     "title": "Digital Realty launches first data center in Crete — DCD",
+     "url": "https://datacenterdynamics.com/en/news/digital-realty-launches-first-data-center-in-crete-greece"
+    }
+   ]
+  },
+  {
+   "id": "gr-data4",
+   "country": "GR",
+   "name": "Data4 ATH1 园区（Paiania）",
+   "owner": "Data4（HIIF 入股 23%）",
+   "site": "东阿提卡 Paiania",
+   "mw": "未披露（7.5 公顷）",
+   "stage": 5,
+   "grade": [
+    "C"
+   ],
+   "opp": "P1",
+   "need": [
+    "DCA",
+    "DCI"
+   ],
+   "accounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "dates": {
+    "HIIF 入股": "2026-11-16",
+    "首栋计划": "2027 年初"
+   },
+   "facts": [
+    "Data4 已在 Paiania 开工建设 ATH1 园区，投资 €3 亿，占地 7.5 公顷；第二栋（DC2）也在建。",
+    "希腊国家投资基金 HIIF 于 2026-11-16 取得 Data4 Greece 23% 股权。"
+   ],
+   "infer": [
+    "园区紧邻微软 Spata/Kropia 站点，若承接超大规模租户，会需要到微软站点和雅典主要运营商机房的 DCI。",
+    "首栋 2027 年投运前，运营商要完成入驻和城域接入。"
+   ],
+   "why": "在建且新获国家基金资本，2027 年投运，接入窗口近。",
+   "verify": [
+    "ATH1 的租户是否包括微软（来源未证实）。",
+    "园区规划总 MW。"
+   ],
+   "src": [
+    {
+     "title": "Data4: Athens ATH1 — Baxtel",
+     "url": "https://baxtel.com/data-center/data4-athens-ath1"
+    },
+    {
+     "title": "National investment fund takes 23% stake in Data4 Greece — Protothema",
+     "url": "https://en.protothema.gr/2026/11/16/national-investment-fund-takes-23-stake-in-data4-greece-to-enter-data-centre-market/"
+    }
+   ]
+  },
+  {
+   "id": "gr-dlr",
+   "country": "GR",
+   "name": "Digital Realty 雅典 Koropi 园区（ATH1–ATH5）",
+   "owner": "Digital Realty（原 Lamda Hellix）",
+   "site": "Koropi（Ifestou 74/76）",
+   "mw": "ATH4 6.8 MW；ATH5 规划约 15 MW",
+   "stage": 5,
+   "grade": [
+    "C"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCA",
+    "DCI"
+   ],
+   "accounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "dates": {
+    "ATH5 计划": "2027"
+   },
+   "facts": [
+    "Koropi 园区始于 2003 年的 Lamda Hellix 首个数据中心，现有 ATH1–ATH4。",
+    "ATH4 新增 6.8 MW；ATH5 规划 11,000 m²，目录站点记为约 15 MW、2027 年。",
+    "Digital Realty 在希腊另有 HER1（克里特），并于 2026 年 3 月进入保加利亚索非亚。"
+   ],
+   "infer": [
+    "这是希腊最主要的中立互联枢纽，运营商在此的扩容属于 DCA；Digital Realty 把雅典、伊拉克利翁、索非亚连成平台，会带来跨境 DCI 需求。"
+   ],
+   "why": "存量枢纽持续扩建，需求稳定但不是一次性大项目。",
+   "verify": [
+    "ATH5 的开工时间与容量（目录数据，需官方确认）。"
+   ],
+   "src": [
+    {
+     "title": "Digital Realty: Athens Koropi Campus — Baxtel",
+     "url": "https://baxtel.com/campus/digital-realty-athens-koropi-campus"
+    },
+    {
+     "title": "Ifestou (ATH5) — Datacentermap",
+     "url": "https://www.datacentermap.com/greece/athens/ifestou-ath5/"
+    },
+    {
+     "title": "Lamda Hellix announces fourth data center in Athens — DCD",
+     "url": "https://datacenterdynamics.com/en/news/digital-realtys-lamda-hellix-announces-fourth-data-center-in-athens-greece"
+    }
+   ]
+  },
+  {
+   "id": "gr-dis",
+   "country": "GR",
+   "name": "Data In Scale（Edgnex/DAMAC × PPC）Spata",
+   "owner": "DAMAC 55%／PPC 45%",
+   "site": "东阿提卡 Spata",
+   "mw": "12.5 MW，可扩至 25 MW",
+   "stage": 5,
+   "grade": [
+    "B",
+    "C"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCA"
+   ],
+   "accounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "dates": {
+    "公布": "2024 年底",
+    "首期": "开工后约两年"
+   },
+   "facts": [
+    "首期 12.5 MW、投资 €1.5 亿，后续扩至 25 MW；合资方 DAMAC 占 55%、PPC 占 45%。",
+    "公告称 2025 年一季度开工，首期两年内完成。"
+   ],
+   "infer": [
+    "与微软 Spata 站点同区，首期投运时需要运营商接入；PPC 参股意味着 PPC Fiber 可能是优先接入方。"
+   ],
+   "why": "规模中等，时间表按公告在 2027 年前后，客户关联一般。",
+   "verify": [
+    "是否已按计划开工（公告口径，未见施工进展报道）。"
+   ],
+   "src": [
+    {
+     "title": "EDGNEX Data Centers by DAMAC and PPC Group announce new data center — Zawya",
+     "url": "https://www.zawya.com/en/press-release/companies-news/edgnex-data-centers-by-damac-and-ppc-group-announce-new-data-center-in-attica-greece-ycol2td9"
+    }
+   ]
+  },
+  {
+   "id": "gr-gemini",
+   "country": "GR",
+   "name": "Gemini（IPTO × Serverfarm）雅典 130 MW",
+   "owner": "IPTO／Serverfarm",
+   "site": "IPTO 自有场址（雅典及其他地区）",
+   "mw": "130 MW（雅典）",
+   "stage": 0,
+   "grade": [
+    "A"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCI",
+    "DCA"
+   ],
+   "accounts": [],
+   "dates": {
+    "签署 Heads of Agreement": "2024-12"
+   },
+   "facts": [
+    "IPTO 与 Serverfarm 签署组建合资公司 Gemini 的 Heads of Agreement。",
+    "IPTO 提供有电力和光纤条件的自有场址；Serverfarm 负责设计和运营；雅典首个园区规划 130 MW。"
+   ],
+   "infer": [
+    "IPTO 旗下 Grid Telecom 有自有光纤和海缆，网络很可能自建，设备采购方是 Grid Telecom 而非传统运营商。"
+   ],
+   "why": "主体可信，但签约后两年未见场址和开工信息。",
+   "verify": [
+    "是否已设立合资公司、确定场址。"
+   ],
+   "src": [
+    {
+     "title": "IPTO and Serverfarm join forces — IPTO",
+     "url": "https://www.admie.gr/en/kentro-typoy/nea/ipto-and-serverfarm-join-forces-spearhead-hyperscale-data-center-development-and"
+    },
+    {
+     "title": "IPTO, Serverfarm form JV to build hyperscale data centers in Greece — DCD",
+     "url": "https://datacenterdynamics.com/en/news/ipto-serverfarm-form-jv-to-build-hyperscale-data-centers-in-greece"
+    }
+   ]
+  },
+  {
+   "id": "gr-pharos",
+   "country": "GR",
+   "name": "Daedalus 超算 / PHAROS AI 工厂（Lavrio）",
+   "owner": "GRNET",
+   "site": "Lavrio 技术园",
+   "mw": "未披露（85.69 PFLOPS）",
+   "stage": 7,
+   "grade": [
+    "A",
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCI"
+   ],
+   "accounts": [],
+   "dates": {
+    "揭幕": "2026-10-19",
+    "第二套系统招标": "2026-10 起，目标 2027 年底投运"
+   },
+   "facts": [
+    "Daedalus 于 2026-10-19 在 Lavrio 揭幕，2026 年 6 月 TOP500 排第 31 位、85.69 PFLOPS；项目预算 €5,890 万。",
+    "报道称第二套同等规模系统的招标从 2026 年 10 月开始，目标 2027 年底投运。"
+   ],
+   "infer": [
+    "GRNET 运营自有科研网，网络需求主要在 GRNET 内部；第二套系统落地点若不在 Lavrio，会产生新的站点互联。"
+   ],
+   "why": "已投运，网络由科研网自供，商业运营商机会有限。",
+   "verify": [
+    "第二套系统的选址与招标文件中的网络部分。"
+   ],
+   "src": [
+    {
+     "title": "Greece Inaugurates Daedalus Supercomputer — Greek Reporter",
+     "url": "https://greekreporter.com/2026/10/19/greece-daedalus-supercomputer-inauguration/"
+    },
+    {
+     "title": "Daedalus supercomputer unveiled — Protothema",
+     "url": "https://en.protothema.gr/2026/10/19/daedalus-supercomputer-unveiled-in-greece-today-the-technological-powerhouse-to-transform-everyday-life/"
+    },
+    {
+     "title": "Greece Launches Supercomputer Ranked 31st Worldwide — Greek City Times",
+     "url": "https://greekcitytimes.com/2026/10/19/greece-launches-supercomputer-ranked-31st-worldwide/"
+    }
+   ]
+  },
+  {
+   "id": "bg-dlr",
+   "country": "BG",
+   "name": "Digital Realty 收购 Telepoint（索非亚）",
+   "owner": "Digital Realty",
+   "site": "索非亚（两处数据中心）",
+   "mw": "Telepoint 三处合计 14.8 MW（含 Montana，是否纳入交易未明）",
+   "stage": 7,
+   "grade": [
+    "A",
+    "C"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCA",
+    "DCI"
+   ],
+   "accounts": [
+    "vivacom-bg",
+    "a1-bg",
+    "ppf-bg"
+   ],
+   "dates": {
+    "公告": "2026-03-02"
+   },
+   "facts": [
+    "Digital Realty 收购 Telepoint 进入保加利亚，交易含索非亚两处数据中心，其中一处有 110 多家网络服务商。",
+    "公告称索非亚有 340 多个网络 PoP、近 200 个独立网络，并与其雅典、伊拉克利翁、萨格勒布设施相衔接。"
+   ],
+   "infer": [
+    "索非亚成为 Digital Realty 东南欧平台节点后，索非亚—雅典、索非亚—贝尔格莱德等跨境 DCI 波长需求会增加。",
+    "Vivacom、A1、CETIN 都要在这里保持入驻和扩容，属于 DCA。"
+   ],
+   "why": "已完成交易，带来持续的互联需求，但不是新建大项目。",
+   "verify": [
+    "是否有扩建计划与新增 MW。"
+   ],
+   "src": [
+    {
+     "title": "Digital Realty Enters Bulgaria — Digital Realty IR",
+     "url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-enters-bulgaria-acquisition-highly-connected"
+    },
+    {
+     "title": "Digital Realty has Acquired Telepoint — Baxtel",
+     "url": "https://baxtel.com/news/digital-realty-has-acquired-bulgarian-data-center-operator-telepoin"
+    }
+   ]
+  },
+  {
+   "id": "bg-brinell",
+   "country": "BG",
+   "name": "Brinell Compute 普罗夫迪夫 Rakovski AI 园区",
+   "owner": "Brinell Compute GmbH（慕尼黑）",
+   "site": "Maritsa 市 Rakovski 工业区",
+   "mw": "未披露（809 公顷，€30 亿）",
+   "stage": 0,
+   "grade": [
+    "A",
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCI",
+    "DCA"
+   ],
+   "accounts": [
+    "vivacom-bg",
+    "a1-bg",
+    "ppf-bg"
+   ],
+   "dates": {
+    "部长会议批准备忘录": "2026-01-21",
+    "宣布开工": "2026 年秋（报道）"
+   },
+   "facts": [
+    "保加利亚部长会议于 2026-01-21 批准与 Brinell Compute 的谅解备忘录。",
+    "报道称投资 €30 亿、占地约 809 公顷，2026 年秋开工；未披露算力和终端用户。",
+    "Brinell 于 2025 年 9 月在慕尼黑注册，注册资本 €25,000。",
+    "电网规划在 Rakovski 新建 400/110 kV 变电站。"
+   ],
+   "infer": [
+    "若落地，需要普罗夫迪夫到索非亚（约 150 km）和到希腊方向的长途 DCI；但发起方资历很浅，可信度是首要问题。"
+   ],
+   "why": "体量大但只有备忘录，发起方资本和业绩都很薄，先观察。",
+   "verify": [
+    "是否真的开工、终端用户是谁。",
+    "是否已取得 ESO 接入条件。"
+   ],
+   "src": [
+    {
+     "title": "Cabinet approves memorandum with German company — BTA",
+     "url": "https://www.bta.bg/en/news/1048042-cabinet-approves-memorandum-with-german-company-for-digital-infrastructure"
+    },
+    {
+     "title": "Brinell Compute prepares for construction of AI data center in Maritsa — DCD",
+     "url": "https://www.datacenterdynamics.com/en/news/brinell-compute-prepares-for-construction-of-ai-data-center-in-maritsa-bulgaria/"
+    },
+    {
+     "title": "German company reportedly in talks to build €3bn AI factory near Plovdiv — bne IntelliNews",
+     "url": "https://new.intellinews.com/articles/german-company-reportedly-in-talks-to-build-3bn-ai-factory-near-plovdiv-423639"
+    }
+   ]
+  },
+  {
+   "id": "bg-brain",
+   "country": "BG",
+   "name": "BRAIN++ AI 工厂（索非亚科技园）",
+   "owner": "Sofia Tech Park／INSAIT",
+   "site": "索非亚科技园",
+   "mw": "未披露（€9,000 万 GPU 数据中心）",
+   "stage": 2,
+   "grade": [
+    "A"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCI",
+    "DCA"
+   ],
+   "accounts": [
+    "vivacom-bg",
+    "a1-bg",
+    "ppf-bg"
+   ],
+   "dates": {
+    "入选": "2025-03",
+    "建设期": "2026 年起，3 年"
+   },
+   "facts": [
+    "BRAIN++ 是 EuroHPC AI 工厂之一，预算 €9,000 万（欧盟、国家各半），建在索非亚科技园。",
+    "资金将用于建设现代 GPU AI 数据中心和 Discoverer++ 超算。"
+   ],
+   "infer": [
+    "公共采购会通过保加利亚政府采购平台发布，网络和机房配套可能单独招标；需要与 Discoverer 现有站点和科研网互联。"
+   ],
+   "why": "资金到位、采购走公开招标，可提前跟踪标书。",
+   "verify": [
+    "网络与机房配套的招标时间。"
+   ],
+   "src": [
+    {
+     "title": "BRAIN++ — CORDIS",
+     "url": "https://cordis.europa.eu/project/id/101250707"
+    },
+    {
+     "title": "Bulgaria will have its own AI factory — INSAIT",
+     "url": "https://insait.ai/bulgaria-will-have-its-own-ai-factory-a-project-for-90m-eur/"
+    }
+   ]
+  },
+  {
+   "id": "bg-schwarz",
+   "country": "BG",
+   "name": "Schwarz Digits 保加利亚数据中心意向",
+   "owner": "Schwarz Digits",
+   "site": "未披露",
+   "mw": "未披露",
+   "stage": 0,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCA"
+   ],
+   "accounts": [
+    "vivacom-bg",
+    "a1-bg",
+    "ppf-bg"
+   ],
+   "dates": {
+    "议员提及备忘录": "2026-05-12",
+    "总统会见": "2026-08-06"
+   },
+   "facts": [
+    "执政联盟议员称保加利亚已有三项数据中心协议，其中一项是与 Schwarz Digits 的备忘录。",
+    "总统会见 Schwarz Digits 保加利亚负责人后称该公司计划建设大型数据中心。"
+   ],
+   "infer": [
+    "Schwarz 的 STACKIT 主权云若在索非亚落地，会需要到德国区域的长途互联和本地运营商接入。"
+   ],
+   "why": "只有政治人物表态，无场址和规模。",
+   "verify": [
+    "是否有正式公告、场址和容量。"
+   ],
+   "src": [
+    {
+     "title": "Bulgaria Secures Three Data Center Deals — BTA",
+     "url": "https://www.bta.bg/en/news/1124611-bulgaria-secures-three-data-center-deals-gerb-udf-s-tomislav-donchev-says"
+    },
+    {
+     "title": "President Iliana Iotova … Schwarz Digits — BNT",
+     "url": "https://bntnews.bg/news/president-iliana-iotova-bulgaria-has-potential-in-artificial-intelligence-and-businesses-are-recognising-these-opportuni-1406984news.html"
+    }
+   ]
+  },
+  {
+   "id": "ro-clusterpower",
+   "country": "RO",
+   "name": "ClusterPower × AIC 西南部 800 MW AI 数据中心区域",
+   "owner": "ClusterPower／Accelerated Infrastructure Capital",
+   "site": "Craiova（Mischii）与 Făurești 两处",
+   "mw": "800 MW（区域总规划）",
+   "stage": 2,
+   "grade": [
+    "C"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCI",
+    "DCA"
+   ],
+   "accounts": [
+    "digi-ro"
+   ],
+   "dates": {
+    "公布": "2026-01",
+    "Făurești 投运": "2029 年起（目录数据）"
+   },
+   "facts": [
+    "AIC 与 ClusterPower 签署股权合作，在罗马尼亚西南部两处场址共同开发 800 MW AI 数据中心区域。",
+    "ClusterPower 的 Craiova 园区 2022 年投运，以 AI 负载为定位。"
+   ],
+   "infer": [
+    "两处场址之间和到布加勒斯特（约 230 km）都需要长途 DCI；DIGI 在罗马尼亚骨干覆盖最广，是天然的承载方。"
+   ],
+   "why": "有资本方和既有园区，但新增容量主要在 2029 年后。",
+   "verify": [
+    "首期容量和时间、电网接入（Transelectrica ATR）。"
+   ],
+   "src": [
+    {
+     "title": "AIC Partners with Romania’s ClusterPower on 800MW Data Center Build-out — Baxtel",
+     "url": "https://baxtel.com/news/data-centers/cluster-power"
+    },
+    {
+     "title": "Cluster Power — Baxtel",
+     "url": "https://baxtel.com/data-centers/cluster-power"
+    }
+   ]
+  },
+  {
+   "id": "ro-pipeline",
+   "country": "RO",
+   "name": "布加勒斯特与区域中型数据中心管线",
+   "owner": "S+B Gruppe、Portland Trust、DriverAI、Sany 等",
+   "site": "布加勒斯特 Pipera、克卢日 Luna、蒂米什瓦拉",
+   "mw": "NIMB 12 MW；Portland Trust 20 MW；DriverAI 80 MW；Sany 70 MW",
+   "stage": 1,
+   "grade": [
+    "C"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCA",
+    "DCI"
+   ],
+   "accounts": [
+    "digi-ro"
+   ],
+   "dates": {
+    "S+B 获规划许可": "2026-09-10",
+    "DriverAI 公布": "2026-06-12"
+   },
+   "facts": [
+    "S+B Gruppe 获准在布加勒斯特北部建 12 MW（IT 6.7 MW）Tier III 数据中心 NIMB。",
+    "DriverAI 计划在克卢日县建 80 MW，分四期各 20 MW；该公司没有数据中心建设记录。",
+    "Sany International 在蒂米什瓦拉计划 70 MW；Portland Trust 在布加勒斯特建 20 MW。"
+   ],
+   "infer": [
+    "布加勒斯特新园区需要运营商入驻和城域 DCI；克卢日、蒂米什瓦拉项目若落地，需要到布加勒斯特和西向（布达佩斯）的长途互联。"
+   ],
+   "why": "NIMB 已获许可、时间较近；其他项目可信度参差。",
+   "verify": [
+    "NIMB 开工时间；DriverAI 与 Sany 项目是否有资金和电网接入。"
+   ],
+   "src": [
+    {
+     "title": "S+B Gruppe building 12 MW NIMB data center — W.Media",
+     "url": "https://w.media/sb-gruppe-building-12-mw-nimb-data-center-in-bucharest-metro/"
+    },
+    {
+     "title": "S+B Gruppe to build data center in Bucharest — DCD",
+     "url": "https://www.datacenterdynamics.com/en/news/sb-gruppe-to-build-data-center-in-bucharest-romania/"
+    },
+    {
+     "title": "DriverAI plans 80 MW Quantum AI data center in Cluj — Baxtel",
+     "url": "https://baxtel.com/news/driverai-plans-80-mw-quantum-ai-data-center-in-cluj-romania"
+    }
+   ]
+  },
+  {
+   "id": "ro-transelectrica",
+   "country": "RO",
+   "name": "Transelectrica 抗毁数据中心与通信网优化",
+   "owner": "Transelectrica",
+   "site": "未披露",
+   "mw": "未披露",
+   "stage": 0,
+   "grade": [
+    "C"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCI"
+   ],
+   "accounts": [],
+   "dates": {
+    "报道": "2026-01-29"
+   },
+   "facts": [
+    "报道称输电运营商 Transelectrica 有优化通信网并建设数据中心的项目，要求在战争、地震、洪水和网络攻击等极端情况下保持运行。"
+   ],
+   "infer": [
+    "输电公司的通信网通常走 OPGW 光纤，抗毁数据中心加通信网优化意味着主备数据中心间的波分互联和骨干扩容，招标主体明确。"
+   ],
+   "why": "采购主体是国有输电公司，需求清楚，但尚无招标信息。",
+   "verify": [
+    "是否已列入投资计划或发布招标。"
+   ],
+   "src": [
+    {
+     "title": "Romania preparing to build giant AI hub, data centers — Balkan Green Energy News",
+     "url": "https://balkangreenenergynews.com/romania-preparing-to-build-giant-ai-hub-data-centers/"
+    }
+   ]
+  },
+  {
+   "id": "ro-blacksea",
+   "country": "RO",
+   "name": "Black Sea AI Gigafactory（Cernavodă／Doicești）",
+   "owner": "罗马尼亚政府（申请欧盟 AI 超级工厂）",
+   "site": "Cernavodă 核电站、Doicești SMR",
+   "mw": "最高约 1.5 GW",
+   "stage": 0,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCI"
+   ],
+   "accounts": [
+    "digi-ro"
+   ],
+   "dates": {
+    "报道": "2026-01-29",
+    "财政部称 8 国企业有兴趣": "2026-06"
+   },
+   "facts": [
+    "罗马尼亚推进最高 €50 亿的 Black Sea AI Gigafactory，首期拟建在 Cernavodă 核电站。",
+    "财政部 2026 年 6 月称来自八个国家的企业表达了兴趣。"
+   ],
+   "infer": [
+    "能否落地取决于欧盟 AI 超级工厂遴选；若入选，Cernavodă 到布加勒斯特和康斯坦察登陆站的 DCI 是核心需求。"
+   ],
+   "why": "仍在竞争欧盟资金，未定。",
+   "verify": [
+    "欧盟遴选结果与时间。"
+   ],
+   "src": [
+    {
+     "title": "Romania preparing to build giant AI hub, data centers — Balkan Green Energy News",
+     "url": "https://balkangreenenergynews.com/romania-preparing-to-build-giant-ai-hub-data-centers/"
+    }
+   ]
+  },
+  {
+   "id": "cy-cyta",
+   "country": "CY",
+   "name": "Cyta 收购 RedOne（Latsia）并扩建",
+   "owner": "Cyta",
+   "site": "尼科西亚 Latsia 工业区；拉纳卡 LCA1",
+   "mw": "RedOne 现有 2 MW 变电；LCA1 1 MW",
+   "stage": 4,
+   "grade": [
+    "C"
+   ],
+   "opp": "P1",
+   "need": [
+    "DCI",
+    "CLS"
+   ],
+   "accounts": [
+    "cyta-cy"
+   ],
+   "dates": {
+    "签署收购": "2026-07-07",
+    "扩建首期": "2027 年初"
+   },
+   "facts": [
+    "Cyta 签约收购 RedMax 在 Latsia 的 RedOne 数据中心：1,300 m² 机房、最多 420 机柜、2 MW 变电站。",
+    "Cyta 计划扩建，首期 2027 年初上线，完成后将成为塞浦路斯最大的私营数据中心。",
+    "Cyta 2025 年已收购拉纳卡 1 MW 的 LCA1。"
+   ],
+   "infer": [
+    "Cyta 的数据中心分布在尼科西亚、拉纳卡，并连着自己的海缆登陆站，扩建会带来数据中心之间和到登陆站的 DCI 扩容。"
+   ],
+   "why": "重点客户自有项目，2027 年初上线，采购窗口近。",
+   "verify": [
+    "扩建后的容量与网络建设计划。"
+   ],
+   "src": [
+    {
+     "title": "Cyta Acquires RedMax Data Center in Cyprus — Baxtel",
+     "url": "https://baxtel.com/news/cyta-acquires-redmax-data-center-in-cyprus"
+    },
+    {
+     "title": "Cyta strengthens Cyprus’ role as a regional data hub — Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/07/07/cyta-invests-in-biggest-privately-owned-data-centre-in-cyprus"
+    }
+   ]
+  },
+  {
+   "id": "md-govdc",
+   "country": "MD",
+   "name": "欧盟提议为摩尔多瓦建设安全政府数据中心",
+   "owner": "摩尔多瓦政府／欧盟",
+   "site": "未披露",
+   "mw": "未披露（独立估算约 €5,000 万）",
+   "stage": 0,
+   "grade": [
+    "C"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCI",
+    "DCA"
+   ],
+   "accounts": [
+    "mtc-md"
+   ],
+   "dates": {
+    "报道": "2026-11-14"
+   },
+   "facts": [
+    "欧盟提出为摩尔多瓦建设数据中心，总理称正推进安全数据中心的筹备，并加强与欧洲 AI 生态的连接。",
+    "Logos Press 报道的独立估算为 €5,000 万；此前 2026 年 10 月发生大规模网络攻击。"
+   ],
+   "infer": [
+    "政府数据中心通常要求主备两站点和到欧盟方向的冗余链路，Moldtelecom 作为国有运营商最可能承担互联。"
+   ],
+   "why": "有欧盟资金意向和明确驱动，但项目尚在筹备。",
+   "verify": [
+    "资金来源、选址和采购方式。"
+   ],
+   "src": [
+    {
+     "title": "European Union offers to build data center for Moldova — DCD（经 BeBeez 转载）",
+     "url": "https://bebeez.eu/?p=81513"
+    }
+   ]
+  },
+  {
+   "id": "mk-framework",
+   "country": "MK",
+   "name": "北马其顿：数据中心立法与投资者洽谈",
+   "owner": "北马其顿政府",
+   "site": "未披露",
+   "mw": "未披露",
+   "stage": 0,
+   "grade": [
+    "A",
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCA"
+   ],
+   "accounts": [],
+   "dates": {
+    "法律修订公布": "2026-06-18",
+    "总理表态": "2026-08-27",
+    "数字化部云服务招标": "2026-02-03"
+   },
+   "facts": [
+    "《建筑法》《城市规划法》修订（官方公报 2026 年第 134 号）把数据中心列为战略性基础设施，加快审批。",
+    "总理称正与 5–6 家潜在投资者洽谈，包括一家大型跨国公司，方案配套燃气电厂。",
+    "数字化转型部于 2026-02-03 在 TED 发布云平台服务租用招标。"
+   ],
+   "infer": [
+    "斯科普里目前没有公有云接入点，项目若落地需要到索非亚或塞萨洛尼基的跨境互联。"
+   ],
+   "why": "只有框架与意向，没有具体项目。",
+   "verify": [
+    "是否宣布具体投资者和场址。"
+   ],
+   "src": [
+    {
+     "title": "North Macedonia in talks with 5-6 investors over data centre projects — bne IntelliNews",
+     "url": "https://www.intellinews.com/north-macedonia-in-talks-with-5-6-investors-over-data-centre-projects-pm-says-464083/"
+    },
+    {
+     "title": "Legislative amendments facilitating development of data centers — BDK Advokati",
+     "url": "https://bdkadvokati.com/legislative-amendments-facilitating-development-of-data-centers-in-the-republic-of-north-macedonia"
+    },
+    {
+     "title": "Rental of cloud platform services — TED 78894-2026",
+     "url": "https://ted.europa.eu/de/notice/78894-2026/pdf"
+    }
+   ]
+  },
+  {
+   "id": "al-adc",
+   "country": "AL",
+   "name": "Albania Data Center（TEDA 地拉那自贸区）",
+   "owner": "ADC（Happy Technologies 80%／DIT 20%）",
+   "site": "地拉那 TEDA 经济开发区",
+   "mw": "32 MW，可扩至 100 MW",
+   "stage": 0,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCA",
+    "DCI"
+   ],
+   "accounts": [],
+   "dates": {
+    "公布": "2026-02-03",
+    "目录计划年份": "2028"
+   },
+   "facts": [
+    "以色列背景的 ADC 获选在地拉那附近自贸区建设数据中心，投资约 €1 亿，初期 32 MW、可扩至 100 MW。",
+    "电力由国家电力公司 KESH 的水电供应。"
+   ],
+   "infer": [
+    "需要到都拉斯登陆站和意大利方向的国际互联；阿尔巴尼亚不在重点客户覆盖内，机会主要在跨境运营商。"
+   ],
+   "why": "政府项目但无开工信息，与重点客户无直接关联。",
+   "verify": [
+    "是否开工、网络由谁提供。"
+   ],
+   "src": [
+    {
+     "title": "Israel’s ADC to build Albania’s first data center — Globes",
+     "url": "https://en.globes.co.il/en/article-1001533793"
+    },
+    {
+     "title": "Albania DC: Tirana — Baxtel",
+     "url": "https://baxtel.com/data-center/albania-dc-tirana"
+    }
+   ]
+  }
+ ]
+}

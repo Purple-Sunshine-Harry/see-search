@@ -136,6 +136,16 @@ h1,h2,h3{font-family:var(--f-head);margin:0;line-height:1.25;text-wrap:balance}
 .provenance{font-size:13px;color:var(--muted);background:var(--sunk);border-radius:8px;padding:10px 12px;margin:0}
 .reqs{margin:0;padding-left:20px}.reqs li{margin:4px 0;font-size:14.5px}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.hot-panel{border-top:3px solid var(--hot)}
+.hlgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.hl{border:1px solid var(--line);border-left:4px solid var(--idle);border-radius:var(--r);padding:14px 16px;background:var(--surface);display:flex;flex-direction:column;gap:6px}
+.hl[data-dc]{cursor:pointer}.hl[data-dc]:hover{border-color:var(--accent-line)}
+.hl.lv-p-hi{border-left-color:var(--hot)}.hl.lv-p-mid{border-left-color:var(--warn)}.hl.lv-p-lo{border-left-color:var(--idle)}
+.hl h3{margin:0;font-size:16px;line-height:1.4}.hl p{margin:0;color:var(--muted);font-size:14px}
+.hl-top{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)}.hl .go{font-size:13px;margin-top:auto}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.dcc{border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}.dcc h3{margin:0 0 4px;font-size:16px}.dcc p{margin:0 0 8px;color:var(--muted);font-size:14px}.dcc ul{margin:8px 0;padding-left:18px;font-size:14px}
+.dcc .stats{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted)}.dcc .stats b{display:block;font-size:16px;color:var(--fg);font-family:var(--f-mono)}
 .vcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
 .vcard:hover{border-color:var(--accent-line)}
 .vcard h3{font-size:21px;font-weight:600;margin:0}
@@ -310,7 +320,8 @@ const ICONS={
  calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
  archive:'<path d="M3 5h18v4H3zM5 9v10h14V9M10 13h4"/>',
  library:'<path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 4.5l3.8 1 -3.6 15 -3.8-1z"/>',
- vendors:'<path d="M3 20h18M5 20V9l5 3V9l5 3V6l4 2v12"/>'
+ vendors:'<path d="M3 20h18M5 20V9l5 3V9l5 3V6l4 2v12"/>',
+ dc:'<rect x="3" y="4" width="7" height="16" rx="1"/><rect x="14" y="4" width="7" height="16" rx="1"/><path d="M10 9h4M10 15h4M5.5 8h2M16.5 8h2"/>'
 };
 const VIEWS=[
  ["overview","本期总览","CHANGE TRACKING · 本期","track"],
@@ -318,14 +329,15 @@ const VIEWS=[
  ["opportunities","机会线索","LEADS TO VERIFY","track"],
  ["calendar","时间节点","DEADLINES & TRIGGERS","track"],
  ["archive","往期与方法","PERIODS · EXCLUSIONS · METHOD","track"],
+ ["dc","DCI / DCA 专题","DATA CENTER NETWORKS · SEVEN COUNTRIES","topics"],
  ["countries","国家档案","MARKET PROFILES · SEVEN COUNTRIES","profiles"],
  ["accounts","客户档案","ACCOUNT PROFILES · NINE GROUPS","profiles"],
  ["library","研究记录","RESEARCH LIBRARY · IMPORTED","profiles"],
  ["vendors","供应商分析","OPTICAL TRANSPORT VENDORS","vendors"]
 ];
-const GROUPS=[["track","变化追踪"],["profiles","市场档案"],["vendors","供应商"]];
+const GROUPS=[["track","变化追踪"],["topics","专题"],["profiles","市场档案"],["vendors","供应商"]];
 const TOPIC_DEFAULT="all";
-let D=null, LIB=null, VEN=null;
+let D=null, LIB=null, VEN=null, DC=null;
 const S={view:"overview",country:"all",account:"all",topic:"all",grade:"all",stage:"all",win:"all",period:"all",tab:"all",vendor:"all",lst:"all",q:""};
 
 const $=s=>document.querySelector(s);
@@ -376,7 +388,7 @@ function filtered(){
 
 function nav(){
   const counts={changes:D.items.length,opportunities:cur().length,calendar:period().calendar.length};
-  counts.library=LIB?LIB.insights.length:0; counts.vendors=VEN?VEN.vendors.length:0;
+  counts.library=LIB?LIB.insights.length:0; counts.vendors=VEN?VEN.vendors.length:0; counts.dc=DC?DC.projects.length:0;
   $("#nav").innerHTML=GROUPS.map(([g,gname])=>`<div class="navgroup"><h4>${gname}</h4><div class="nav">${VIEWS.filter(v=>v[3]===g).map(([id,name])=>`<a href="${go(id)}" ${S.view===id?'aria-current="page"':""}>${svg(id)}<span>${name}</span>${counts[id]?`<span class="count">${counts[id]}</span>`:""}</a>`).join("")}</div></div>`).join("");
   $("#cidx").innerHTML=D.countries.map(c=>{const n=cur().filter(i=>i.countries.includes(c.id)).length;return `<a href="${go("countries",{country:c.id})}" ${S.view==="countries"&&S.country===c.id?'aria-current="true"':""} title="本期变化 ${n} 条"><code>${c.id}</code><span>${c.name}</span><span>${n?"● "+n:"–"}</span></a>`;}).join("");
   $("#aidx").innerHTML=D.accounts.map(a=>{const st=period().accountStatus[a.id]||"none";return `<a href="${go("accounts",{account:a.id})}" ${S.view==="accounts"&&S.account===a.id?'aria-current="true"':""} title="${STATUS[st][0]}"><code>${a.country}</code><span>${esc(a.name.replace(" / COSMOTE TELEKOM"," / Telekom"))}</span><span>${st==="update"?"●":"–"}</span></a>`;}).join("");
@@ -537,6 +549,50 @@ function vVendor(v){
   ${v.see.length?profileBody(v,"see","东南欧可查证存在"):`<p class="note">未查到该厂商在东南欧七国的公开传送网案例。</p>`}
   ${notesList(v)}${srcList(v)}</section>`;
 }
+/* DCI / DCA topic */
+const LV={"关键":"p-hi","重要":"p-mid","关注":"p-lo"};
+const OPP={"P1":"p-hi","P2":"p-mid","P3":"p-lo"};
+const NEED={DCI:"DCI",DCA:"DCA",CLS:"登陆站"};
+const dcp=id=>DC.projects.find(p=>p.id===id);
+function dcRows(){
+  return DC.projects.filter(p=>(S.country==="all"||p.country===S.country)&&(S.lst==="all"||p.opp===S.lst)&&(S.tab==="all"||p.need.includes(S.tab)))
+    .sort((a,b)=>a.opp.localeCompare(b.opp)||b.stage-a.stage);
+}
+function setChips(key,label,opts){return `<div class="chips" role="group" aria-label="${label}"><button class="chip" data-set="${key}:all" aria-pressed="${S[key]==="all"}">${label}：全部</button>${opts.map(([v,n,c])=>`<button class="chip" data-set="${key}:${v}" aria-pressed="${S[key]===v}">${esc(n)}${c!==undefined?`<small>${c}</small>`:""}</button>`).join("")}</div>`;}
+function vDC(){
+  if(!DC) return head("DCI / DCA 专题","专题数据载入中或载入失败。");
+  const P=DC.projects, cnt=k=>P.filter(p=>p.opp===k).length;
+  const hl=DC.highlights.map((h,i)=>`<div class="hl lv-${LV[h.level]}"${h.ref?` data-dc="${h.ref}" role="button" tabindex="0"`:""}><div class="hl-top"><span class="pill ${LV[h.level]}">${h.level}</span><code>${h.country}</code><span class="mono">${esc(h.date)}</span></div><h3>${esc(h.title)}</h3><p>${esc(h.text)}</p>${h.ref?`<span class="go">项目详情 →</span>`:""}</div>`).join("");
+  const rows=dcRows();
+  const kpis=[[P.length,"跟踪项目"],[cnt("P1"),"P1 重点跟进"],[cnt("P2"),"P2 持续跟进"],[cnt("P3"),"P3 观察"],[DC.countries.filter(c=>P.some(p=>p.country===c.id)).length+"/7","有项目的国家"]];
+  return head(DC.title,DC.scope,`<span class="kb">资料截至 ${esc(DC.asof)}</span>`)+
+  `<section class="panel hot-panel"><div class="panel-head"><div><div class="eyebrow">KEY DEVELOPMENTS · CLAUDE 判断</div><h2>关键发展</h2><p>按对波分 DCI/DCA 机会的影响排序；“关键／重要／关注”是我的判断，不是来源结论。</p></div></div><div class="hlgrid">${hl}</div></section>
+  <div class="kpis">${kpis.map(([b,s])=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join("")}</div>
+  <section class="panel"><div class="panel-head"><div><h2>项目与线索</h2><p>点行查看事实、推断、分级理由与来源。</p></div></div>
+  <div class="chips" role="group" aria-label="按国家筛选"><button class="chip" data-country="all" aria-pressed="${S.country==="all"}">全部国家</button>${DC.countries.map(c=>`<button class="chip" data-country="${c.id}" aria-pressed="${S.country===c.id}">${c.name}<small>${P.filter(p=>p.country===c.id).length}</small></button>`).join("")}</div>
+  ${setChips("lst","分级",["P1","P2","P3"].map(k=>[k,k,cnt(k)]))}
+  ${setChips("tab","网络需求",Object.entries(NEED).map(([k,n])=>[k,n,P.filter(p=>p.need.includes(k)).length]))}
+  <div class="tbl" style="border:0"><table><thead><tr><th>项目</th><th>分级</th><th>规模</th><th>阶段</th><th>证据</th><th>网络需求</th><th>关联客户</th></tr></thead><tbody>${rows.map(p=>`<tr class="row-link" data-dc="${p.id}"><td><b>${esc(p.name)}</b><small><code>${p.country}</code> ${esc(p.owner)}</small></td><td><span class="pill ${OPP[p.opp]}">${p.opp}</span></td><td>${esc(p.mw)}</td><td style="white-space:nowrap">${ladderMini(p.stage)}</td><td>${p.grade.map(g=>`<span class="grade g${g}">${g}</span>`).join(" ")}</td><td>${p.need.map(n=>`<span class="tag">${NEED[n]}</span>`).join(" ")}</td><td>${p.accounts.length?p.accounts.map(a=>esc(acc(a)?.name.replace(" / COSMOTE TELEKOM","")||a)).join("、"):"—"}</td></tr>`).join("")||`<tr><td colspan="7">当前筛选下没有项目。</td></tr>`}</tbody></table></div></section>
+  <section class="panel"><div class="panel-head"><h2>各国概况</h2></div><div class="cgrid">${DC.countries.filter(c=>S.country==="all"||c.id===S.country).map(c=>`<div class="dcc"><h3><code>${c.id}</code> ${esc(c.name)}</h3><p>${esc(c.summary)}</p>${c.stats.length?`<div class="stats">${c.stats.map(([k,v])=>`<span><b>${esc(v)}</b>${esc(k)}</span>`).join("")}</div>`:""}<ul>${c.facts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul><div class="lbl">来源</div><ol class="psrc">${c.src.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ol></div>`).join("")}</div></section>
+  <section class="panel"><div class="panel-head"><h2>分级与口径</h2></div>
+  <dl class="facts">${Object.entries(DC.method.opp).map(([k,v])=>`<dt><span class="pill ${OPP[k]}">${k}</span></dt><dd>${esc(v)}</dd>`).join("")}${Object.entries(DC.method.need).map(([k,v])=>`<dt><span class="tag">${NEED[k]}</span></dt><dd>${esc(v)}</dd>`).join("")}</dl><p class="note">${esc(DC.method.note)}</p></section>`;
+}
+function dcDetail(id){
+  const p=dcp(id); if(!p) return;
+  const ladder=`<div class="ladder">${D.stages.map((s,k)=>`<span class="${k<p.stage?"done":k===p.stage?"now":""}">${s}</span>`).join("")}</div>`;
+  $("#dlg-body").innerHTML=`<div class="dlg">
+   <div class="dlg-top"><div><div class="eyebrow">DCI / DCA · ${esc(ctry(p.country)?.name||p.country)} · ${p.need.map(n=>NEED[n]).join(" / ")}</div><h2 id="dlg-title">${esc(p.name)}</h2></div><button class="close" id="close">关闭</button></div>
+   <div><span class="pill ${OPP[p.opp]}">${p.opp}</span> ${p.grade.map(g=>`<span class="grade g${g}">${g}</span>`).join(" ")} <span class="kb">主体：${esc(p.owner)} · 地点：${esc(p.site)} · 规模：${esc(p.mw)}</span></div>
+   <dl class="dates">${Object.entries(p.dates).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+   <div><div class="lbl">项目阶段</div>${ladder}</div>
+   <div class="split"><div><div class="lbl">事实</div><ul>${p.facts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul></div><div><div class="lbl inf">推断（网络需求）</div><ul>${p.infer.map(f=>`<li>${esc(f)}</li>`).join("")}</ul></div></div>
+   <div class="opp"><div class="lbl">分级理由 · ${p.opp}（Claude 判断）</div>${esc(p.why)}${p.accounts.length?`<p class="kb" style="margin:8px 0 0">关联重点客户（推断）：${p.accounts.map(a=>esc(acc(a)?.name||a)).join("、")}</p>`:""}</div>
+   ${p.verify.length?`<div><div class="lbl">待核实</div><ul class="verify">${p.verify.map(f=>`<li>${esc(f)}</li>`).join("")}</ul></div>`:""}
+   <div><div class="lbl">来源</div><ul class="srcs">${p.src.map(s=>`<li>${esc(s.title)}<br><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a></li>`).join("")}</ul></div>
+  </div>`;
+  const d=$("#dlg"); if(d.showModal) d.showModal(); else d.setAttribute("open","");
+  $("#close").onclick=()=>d.close();
+}
 function vOpps(){
   const rows=filtered().filter(i=>S.period!=="all"||i.period===period().id).sort((a,b)=>prioRank[a.priority]-prioRank[b.priority]);
   return head("机会线索","研究口径的线索排序，不是已确认商机；每条都要先过“待核实点”。")+countryChips()+
@@ -580,18 +636,21 @@ function render(){
   $("#crumb").textContent=v[1];
   document.title=(S.view==="overview"?"":v[1]+" · ")+"东南欧波分 · SEE DWDM";
   const q=$("#q"); if(document.activeElement!==q) q.value=S.q;
-  const fn={overview:vOverview,changes:vChanges,accounts:vAccounts,countries:vCountries,library:vLibrary,vendors:vVendors,opportunities:vOpps,calendar:vCalendar,archive:vArchive}[S.view];
-  $("#view").innerHTML=fn()+`<footer>数据：<a href="./data/briefs.json">变更与档案</a> · <a href="./data/library.json">研究记录</a> · <a href="./data/vendors.json">供应商</a> · 最近一期 ${period().id}（检索 ${period().retrieved}）· 由 Claude 维护。原研究库页面：<a href="./knowledge/">/knowledge/</a>。</footer>`;
+  const fn={overview:vOverview,changes:vChanges,accounts:vAccounts,countries:vCountries,library:vLibrary,vendors:vVendors,dc:vDC,opportunities:vOpps,calendar:vCalendar,archive:vArchive}[S.view];
+  $("#view").innerHTML=fn()+`<footer>数据：<a href="./data/briefs.json">变更与档案</a> · <a href="./data/library.json">研究记录</a> · <a href="./data/vendors.json">供应商</a> · <a href="./data/dc.json">DCI/DCA 专题</a> · 最近一期 ${period().id}（检索 ${period().retrieved}）· 由 Claude 维护。原研究库页面：<a href="./knowledge/">/knowledge/</a>。</footer>`;
   $("#side").classList.remove("open"); $("#menu").setAttribute("aria-expanded","false");
 }
 
 document.addEventListener("click",e=>{
   const c=e.target.closest("[data-country]"); if(c){writeHash({country:c.dataset.country});return;}
+  const dc=e.target.closest("[data-dc]"); if(dc){dcDetail(dc.dataset.dc);return;}
+  const st=e.target.closest("[data-set]"); if(st){const [k,v]=st.dataset.set.split(":");writeHash({[k]:v});return;}
   const it=e.target.closest("[data-item]"); if(it){detail(it.dataset.item);return;}
   const r=e.target.closest("tr[data-href]"); if(r&&!e.target.closest("a")){location.hash=r.dataset.href;return;}
   if(e.target.id==="reset"){writeHash({country:"all",account:"all",topic:"all",grade:"all",stage:"all",win:"all",period:"all",lst:"all",q:""});return;}
   if(e.target===$("#dlg")) $("#dlg").close();
 });
+document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".hl[data-dc]")){e.preventDefault();dcDetail(e.target.dataset.dc);}});
 document.addEventListener("change",e=>{const f=e.target.dataset.f; if(f) writeHash({[f]:e.target.value});});
 let t; $("#q").addEventListener("input",e=>{clearTimeout(t);t=setTimeout(()=>{const v=e.target.value.trim();writeHash({q:v,view:v&&!["changes","opportunities","library"].includes(S.view)?"changes":S.view});},250);});
 $("#menu").addEventListener("click",()=>{const s=$("#side");s.classList.toggle("open");$("#menu").setAttribute("aria-expanded",s.classList.contains("open"));});
@@ -601,6 +660,7 @@ fetch("./data/briefs.json").then(r=>{if(!r.ok) throw new Error(r.status);return 
   D=d; readHash(); render();
   fetch("./data/library.json").then(r=>r.ok?r.json():null).then(k=>{if(k&&Array.isArray(k.insights)){LIB=k;render();}}).catch(()=>{});
   fetch("./data/vendors.json").then(r=>r.ok?r.json():null).then(v=>{if(v&&Array.isArray(v.vendors)){VEN=v;render();}}).catch(()=>{});
+  fetch("./data/dc.json").then(r=>r.ok?r.json():null).then(v=>{if(v&&Array.isArray(v.projects)){DC=v;render();}}).catch(()=>{});
 }).catch(err=>{$("#view").innerHTML=`<div class="empty">数据载入失败（${esc(err.message)}）。请稍后刷新，或直接查看 <a href="./data/briefs.json">data/briefs.json</a>。</div>`;});
 })();
 </script>
