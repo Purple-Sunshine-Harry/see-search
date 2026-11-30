@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-27",
+ "asof": "2026-11-30",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -18,11 +18,11 @@
  "highlights": [
   {
    "level": "关键",
-   "date": "2026-09-18",
+   "date": "2026-09-18 / 11-23",
    "country": "GR",
    "ref": "gr-ppc-aws",
    "title": "AWS 锚定 PPC 科扎尼 300 MW，PPC 负责光纤",
-   "text": "东南欧最大的超大规模数据中心线索，2028 年底投运；科扎尼到塞萨洛尼基、雅典的分离长途路由是核心 DCI 需求。PPC 自有光纤并在谈与 Vodafone 的光纤合资，网络建设方可能不是传统运营商。"
+   "text": "东南欧最大的超大规模数据中心线索：环评显示 240 MW IT、4 栋 20 厅，2028 年底投运；科扎尼到塞萨洛尼基、雅典的分离长途路由是核心 DCI 需求。PPC 负责光纤并在谈与 Vodafone 的光纤合资，网络建设方可能不是传统运营商。"
   },
   {
    "level": "关键",
@@ -323,8 +323,8 @@
    "name": "PPC × AWS 科扎尼 Agios Dimitrios 300 MW",
    "owner": "PPC（业主）／AWS（租户）",
    "site": "西马其顿 科扎尼 原褐煤电厂",
-   "mw": "300 MW（4×75 MW），远期可到 1 GW",
-   "stage": 0,
+   "mw": "300 MW 供电 / 240 MW IT（4 栋 20 厅），远期 1 GW",
+   "stage": 1,
    "grade": [
     "C"
    ],
@@ -341,18 +341,20 @@
    "dates": {
     "发表": "2026-09-18",
     "计划开工": "2026 年底前",
-    "计划投运": "2028 年底（首期 300 MW）"
+    "计划投运": "2028 年底（首期 300 MW）",
+    "环评公开": "2026-11-23（DCD 引 OT.gr）"
    },
    "facts": [
     "PPC 与 AWS 签署具约束力的合作备忘录；AWS 拟租用 15 年并运营 IT 基础设施。",
     "首期投资约 €12 亿，4 个 75 MW 单元；扩到 1 GW 需另签最终协议。",
-    "报道称 PPC 拥有建筑和基础设施，并提供光纤连接与长期购电。"
+    "报道称 PPC 拥有建筑和基础设施，并提供光纤连接与长期购电。",
+    "环评文件显示：300 MW 供电、240 MW IT，4 栋相同建筑共 20 个数据大厅，占地约 45 公顷、建筑面积 77,360 m²。"
    ],
    "infer": [
     "科扎尼到塞萨洛尼基约 120 km、到雅典约 500 km，超大规模站点需要至少两条分离的长途路由，是东南欧体量最大的 DCI 线索。",
     "PPC 自有光纤（PPC Fiber）并与 Vodafone Greece 商谈光纤合资，网络建设方可能是 PPC 本身或该合资体，传统运营商需要争取第二路由。"
    ],
-   "why": "锚定租户是 AWS、规模最大、时间表明确；但尚未见最终投资决定，阶段按“规划”记。",
+   "why": "锚定租户是 AWS、规模最大、环评已进入审批；仍未见最终投资决定，阶段按“许可”记。",
    "verify": [
     "是否已作最终投资决定、何时开工。",
     "光纤由 PPC 自建还是对外采购；路由走向塞萨洛尼基还是直连雅典。"
@@ -365,6 +367,14 @@
     {
      "title": "PPC Eyes €8 Billion AI Data Center Plan in Kozani Region — To Vima",
      "url": "https://www.tovima.com/finance/ppc-eyes-e8-billion-ai-data-center-plan-in-kozani-region/"
+    },
+    {
+     "title": "Details shared of AWS' 300MW data center in Kozani, Greece — DCD",
+     "url": "https://www.datacenterdynamics.com/en/news/details-shared-of-aws-300mw-data-center-in-kozani-greece/"
+    },
+    {
+     "title": "AWS and PPC Detail a 300 MW Data Center in Kozani — Blackridge Research",
+     "url": "https://www.blackridgeresearch.com/news-releases/aws-and-ppc-detail-a-300-mw-data-center-in-kozani-greece-with-potential-to-reach-1-gw"
     }
    ]
   },
@@ -1115,6 +1125,48 @@
    ]
   },
   {
+   "id": "md-mtc-dr",
+   "country": "MD",
+   "name": "Moldtelecom 数据中心现代化与灾备能力招标",
+   "owner": "Moldtelecom",
+   "site": "基希讷乌（灾备站点未披露）",
+   "mw": "未披露",
+   "stage": 3,
+   "grade": [
+    "A"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCI",
+    "DCA"
+   ],
+   "accounts": [
+    "mtc-md"
+   ],
+   "dates": {
+    "招标公告": "2026-06-18",
+    "截标": "2026-07-20 12:00"
+   },
+   "facts": [
+    "Moldtelecom 发布公开招标：数据中心基础设施现代化，并建设灾难恢复（DR）能力。",
+    "公告未列分包、站点和网络要求；截标时间为 2026-07-20 12:00。"
+   ],
+   "infer": [
+    "灾备能力意味着主备数据中心之间需要同步/异步复制链路，通常带来 DCI 波分或扩容需求；结合政府安全数据中心计划，Moldtelecom 可能成为国家级主备站点的承载方。"
+   ],
+   "why": "重点客户自有项目、走公开采购；截标已过，结果未公开，网络部分是否单独招标未知。",
+   "verify": [
+    "中标结果与供货商",
+    "DR 站点位置及站点间互联方案是否单独采购"
+   ],
+   "src": [
+    {
+     "title": "Licitaţie deschisă privind Modernizarea Infrastructurii Datacenter și Implementarea Capacităților de Disaster Recovery — Logos Press（Moldtelecom 公告）",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-modernizarea-infrastructurii-datacenter/"
+    }
+   ]
+  },
+  {
    "id": "mk-framework",
    "country": "MK",
    "name": "北马其顿：数据中心立法与投资者洽谈",
@@ -1139,7 +1191,8 @@
    "facts": [
     "《建筑法》《城市规划法》修订（官方公报 2026 年第 134 号）把数据中心列为战略性基础设施，加快审批。",
     "总理称正与 5–6 家潜在投资者洽谈，包括一家大型跨国公司，方案配套燃气电厂。",
-    "数字化转型部于 2026-02-03 在 TED 发布云平台服务租用招标。"
+    "数字化转型部于 2026-02-03 在 TED 发布云平台服务租用招标。",
+    "Makedonski Telekom 2025-07 与政府签署 €4,000 万备忘录（至 2028 年），内容包括建设数据中心，未披露地点和规模。"
    ],
    "infer": [
     "斯科普里目前没有公有云接入点，项目若落地需要到索非亚或塞萨洛尼基的跨境互联。"
@@ -1160,6 +1213,10 @@
     {
      "title": "Rental of cloud platform services — TED 78894-2026",
      "url": "https://ted.europa.eu/de/notice/78894-2026/pdf"
+    },
+    {
+     "title": "Government and Makedonski Telekom sign MoU over EUR 40 million investment — MIA",
+     "url": "https://mia.mk/story/government-and-makedonski-telekom-sign-mou-over-eur-40-million-investment-in-infrastructure-and-digital-transformation-by-2028"
     }
    ]
   },

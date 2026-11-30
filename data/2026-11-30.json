@@ -1,0 +1,99 @@
+{
+ "window": {
+  "tz": "Europe/Sofia",
+  "from": "2026-11-27T00:45",
+  "to": "2026-11-30T07:48"
+ },
+ "retrieved": "2026-11-30",
+ "stages": [
+  "规划",
+  "许可",
+  "融资",
+  "采购",
+  "合同",
+  "建设",
+  "验收",
+  "商用"
+ ],
+ "items": [],
+ "before": [
+  {
+   "id": "B1",
+   "title": "AWS × PPC 科扎尼数据中心环评公开：300 MW 供电 / 240 MW IT，4 栋 20 个机房",
+   "entity": "Amazon Web Services · PPC（ΔΕΗ）",
+   "country": "希腊",
+   "topic": "数据中心 / DCI",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "行业媒体转述 OT.gr 获得的环评文件，未读到环评原文",
+   "dates": {
+    "发表": "DCD 2026-11-23",
+    "检索": "2026-11-30"
+   },
+   "stage": 1,
+   "stageNote": "许可：环评文件已进入审批程序；此前为约束性合作备忘录（规划），未见最终投资决定",
+   "facts": [
+    "园区设计为 300 MW 供电容量、240 MW IT 容量，分 4 栋相同建筑、共 20 个数据大厅。",
+    "园区占地约 45 公顷，4 栋建筑合计 77,360 m²；远期可扩至 1 GW。",
+    "选址为科扎尼原 Agios Dimitrios 燃煤电厂，与 PPC 合作开发。"
+   ],
+   "infer": [
+    "240 MW IT 的单园区在东南欧没有先例，环评进入审批说明项目在按时间表推进，长途 DCI 的设计窗口可能在 2027 年上半年。",
+    "前期报道称 PPC 负责光纤连接，运营商的切入点是第二路由和到塞萨洛尼基、雅典的波长业务。"
+   ],
+   "opp": "高（DCI 专题已列 P1）。建议提前梳理科扎尼—塞萨洛尼基—雅典现有光缆路由与各运营商资源。",
+   "verify": [
+    "环评原文中的光纤/通信接入描述",
+    "最终投资决定时间"
+   ],
+   "src": [
+    {
+     "title": "Details shared of AWS' 300MW data center in Kozani, Greece — DCD",
+     "url": "https://www.datacenterdynamics.com/en/news/details-shared-of-aws-300mw-data-center-in-kozani-greece/"
+    },
+    {
+     "title": "AWS and PPC Detail a 300 MW Data Center in Kozani — Blackridge Research",
+     "url": "https://www.blackridgeresearch.com/news-releases/aws-and-ppc-detail-a-300-mw-data-center-in-kozani-greece-with-potential-to-reach-1-gw"
+    }
+   ]
+  }
+ ],
+ "accounts": {
+  "ote-gr": "无可核实更新",
+  "vodafone-gr": "无可核实更新",
+  "nova-gr": "无可核实更新",
+  "vivacom-bg": "无可核实更新",
+  "a1-bg": "无可核实更新",
+  "ppf-bg": "无可核实更新",
+  "digi-ro": "无可核实更新",
+  "mtc-md": "无可核实更新",
+  "cyta-cy": "无可核实更新"
+ },
+ "boundary": [
+  [
+   "希腊第三届全国光纤大会（11-28，雅典）",
+   "行业会议，未见项目或采购信息"
+  ],
+  [
+   "Spata 居民反对数据中心（AFP 11-24）",
+   "上期 B2 已收录"
+  ],
+  [
+   "OTE 品牌改为 Telekom、2026 指引",
+   "旧闻（9–10 月）"
+  ],
+  [
+   "Vodafone–PPC 光纤合资",
+   "旧闻（6–7 月），窗口内无新进展"
+  ],
+  [
+   "Makedonski Telekom 与政府 €4,000 万备忘录（含建 DC）",
+   "2025-07 旧闻，仅补入 DCI 专题北马其顿条目"
+  ],
+  [
+   "Moldtelecom 数据中心现代化与灾备招标（2026-06-18，07-20 截标）",
+   "旧闻，补入 DCI 专题作为新线索"
+  ]
+ ]
+}
