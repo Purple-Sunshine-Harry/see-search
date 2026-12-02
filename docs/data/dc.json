@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30",
+ "asof": "2026-12-02",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -621,6 +621,103 @@
     {
      "title": "IPTO, Serverfarm form JV to build hyperscale data centers in Greece — DCD",
      "url": "https://datacenterdynamics.com/en/news/ipto-serverfarm-form-jv-to-build-hyperscale-data-centers-in-greece"
+    }
+   ]
+  },
+  {
+   "id": "gr-karatzis",
+   "country": "GR",
+   "name": "Karatzis 奥尔霍迈诺斯（Kastro）七栋数据中心园区",
+   "owner": "Karatzis Group",
+   "site": "维奥蒂亚州 奥尔霍迈诺斯 Kastro（PATHE 高速旁，距雅典约 100 km）",
+   "mw": "7 栋 × 28.2 MW IT；总负荷 430.43 MW",
+   "stage": 1,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCI"
+   ],
+   "accounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "dates": {
+    "环评报道": "2026-02-19（eRed）",
+    "目录计划年份": "2029（扩建至 2033）"
+   },
+   "facts": [
+    "项目为 7 栋工业建筑，用地 342,466 m²，已随环境影响研究推进。",
+    "单栋 IT 设备额定 28.2 MW、总负荷 61.49 MW，7 栋合计 430.43 MW；公布投资 €2.4 亿。",
+    "Karatzis 此前没有对外数据中心开发经验；第三方目录记为规划中，2029 年起投运。"
+   ],
+   "infer": [
+    "若落地，奥尔霍迈诺斯到雅典约 100 km 沿 PATHE 走廊的长途 DCI 是主需求；€2.4 亿与 430 MW 规模明显不匹配，可能只覆盖土建或首期。"
+   ],
+   "why": "规模大但发起方无数据中心经验、投资额与规模不符、时间在 2029 年后，先观察。",
+   "verify": [
+    "环评是否获批",
+    "投资额口径与首期规模",
+    "是否有租户或合作方"
+   ],
+   "src": [
+    {
+     "title": "Karatzis Group invests €240M in new data center in Orchomenos — RE+D Magazine",
+     "url": "https://ered.gr/?p=71796"
+    },
+    {
+     "title": "Επένδυση €240 εκατ. για νέο Data Center στον Ορχομενό — michanikos.gr",
+     "url": "https://www.michanikos.gr/index/articles/%CF%84%CE%B5%CF%87%CE%BD%CE%BF%CE%BB%CE%BF%CE%B3%CE%AF%CE%B1/%CE%B5%CF%80%CE%AD%CE%BD%CE%B4%CF%85%CF%83%CE%B7-%E2%82%AC240-%CE%B5%CE%BA%CE%B1%CF%84-%CE%B3%CE%B9%CE%B1-%CE%BD%CE%AD%CE%BF-data-center-%CF%83%CF%84%CE%BF%CE%BD-%CE%BF%CF%81%CF%87%CE%BF%CE%BC%CE%B5%CE%BD%CF%8C-r17361/"
+    },
+    {
+     "title": "Karatzis: Kastro, Greece — Baxtel",
+     "url": "https://baxtel.com/data-center/karatzis-kastro-greece"
+    }
+   ]
+  },
+  {
+   "id": "gr-gnwsis",
+   "country": "GR",
+   "name": "Gnwsis 科扎尼 Nea Nikopoli 30 MW 数据中心",
+   "owner": "Gnwsis Data Center Solutions（与 Kiefer 集团相关）",
+   "site": "西马其顿 科扎尼 Nea Nikopoli",
+   "mw": "30 MW",
+   "stage": 1,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCI",
+    "DCA"
+   ],
+   "accounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "dates": {
+    "环评公示": "2026-11-06",
+    "报道": "2026-11-09"
+   },
+   "facts": [
+    "报道称 Gnwsis Data Center Solutions 计划在科扎尼 Nea Nikopoli 附近建 30 MW 数据中心，环评于 2026-11-06 进入公众咨询。",
+    "同批进入公示的还有弗西奥蒂斯州一处项目。"
+   ],
+   "infer": [
+    "与 PPC×AWS 园区同在科扎尼，若两者都落地，科扎尼会成为第二个数据中心集群，长途 DCI 需求可以合并规划。"
+   ],
+   "why": "中等规模、只到环评公示，发起方背景有限。",
+   "verify": [
+    "环评审批结果",
+    "弗西奥蒂斯项目的规模与发起方"
+   ],
+   "src": [
+    {
+     "title": "Greece Plans Three New Data Centers Worth Billions — Greek Reporter",
+     "url": "https://greekreporter.com/2026/11/09/three-new-data-centers-greece/"
     }
    ]
   },
