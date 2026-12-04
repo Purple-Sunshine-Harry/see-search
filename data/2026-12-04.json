@@ -1,0 +1,184 @@
+{
+ "window": {
+  "tz": "Europe/Sofia",
+  "from": "2026-12-02T07:49",
+  "to": "2026-12-04T07:48"
+ },
+ "retrieved": "2026-12-04",
+ "stages": [
+  "规划",
+  "许可",
+  "融资",
+  "采购",
+  "合同",
+  "建设",
+  "验收",
+  "商用"
+ ],
+ "items": [
+  {
+   "id": "1",
+   "title": "Cyta CADMOS-2（塞浦路斯—黎巴嫩）海缆完成塞浦路斯端登陆，2027 年初投运",
+   "entity": "Cyta · 黎巴嫩电信部",
+   "country": "塞浦路斯",
+   "topic": "海缆",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "行业媒体，转述施工船公司 Elettra（Orange 旗下）的公开帖子；DCD 列表日期 2026-12-02，正文称“本周”",
+   "dates": {
+    "DCD 列表": "2026-12-02",
+    "敷设开始": "2026-11（DCD）",
+    "预计投运": "2027 年初"
+   },
+   "stage": 5,
+   "stageNote": "建设：海上敷设与塞浦路斯岸端已完成，尚未验收和投运",
+   "facts": [
+    "Elettra 称 CADMOS-2 在塞浦路斯 Pentaskhinos 的最后一段岸端施工已完成，250 km 敷设随之完成。",
+    "系统由 Cyta 与黎巴嫩电信部共有，替换 1995 年起运行、已超设计寿命的 CADMOS；预计 2027 年初投运。",
+    "双方 2022-12 签约，原计划 2024 年投运，延误约两年。"
+   ],
+   "infer": [
+    "投运前 Cyta 需要在 Pentaskhinos 登陆站和尼科西亚/利马索尔数据中心之间完成新波长或扩容，属于登陆站回传与 DCI 需求。",
+    "替换旧系统通常伴随登陆站 SLTE 和陆地段传输设备更新，供应商选择可能已在前期确定，需要核实。"
+   ],
+   "opp": "中。Cyta 是重点客户，投运窗口在 2027 年初，陆地回传和登陆站侧设备是可跟进点。",
+   "verify": [
+    "SLTE / 陆地段设备供应商",
+    "设计容量（来源未披露）"
+   ],
+   "src": [
+    {
+     "title": "CADMOS-2 subsea cable lands in Cyprus — DCD",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/"
+    },
+    {
+     "title": "Orange vessel begins laying Lebanon's delayed CADMOS-2 subsea cable — DCD",
+     "url": "https://www.datacenterdynamics.com/en/news/orange-vessel-begins-laying-lebanons-delayed-cadmos-2-subsea-cable/"
+    },
+    {
+     "title": "CADMOS-2 — Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/submarine-cable/cadmos-2"
+    }
+   ]
+  }
+ ],
+ "before": [
+  {
+   "id": "B1",
+   "title": "Cyta 2027 预算：资本开支 €1.158 亿，数据中心列为五大优先之一（上期漏检）",
+   "entity": "Cyta",
+   "country": "CY",
+   "topic": "资本开支 / 数据中心",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "媒体报道议会委员会陈述，未读到预算原文",
+   "dates": {
+    "议会委员会": "2026-11-30",
+    "检索": "2026-12-04"
+   },
+   "stage": 0,
+   "stageNote": "规划：2027 预算陈述，尚未见具体采购",
+   "facts": [
+    "2027 预算：收入 €4.785 亿，总支出 €6.274 亿，资本开支 €1.158 亿，战略投资 €7,000 万，税前盈余 €4,010 万。",
+    "五项战略优先：加强电信基础设施、扩大 ICT 项目、投资数据中心、准备进入能源行业、负责任使用 AI。",
+    "Cyta 运营四座数据中心并持续升级；预算包含开发和装备新数据中心、升级现有数据中心的资金。董事长承认高电价阻碍海外企业在其机房托管数据。"
+   ],
+   "infer": [
+    "数据中心扩建（含 RedOne）与 CADMOS-2 投运同在 2027 年，Cyta 的 DCI 和登陆站回传扩容大概率进入 2027 年采购。"
+   ],
+   "opp": "中。2027 年资本开支盘子确定，可在年初争取数据中心互联与传输扩容项目。",
+   "verify": [
+    "资本开支中网络与数据中心的分项金额"
+   ],
+   "src": [
+    {
+     "title": "Πού επενδύει η Cyta για μακροπρόθεσμη ευρωστία — Economy Today (Sigmalive)",
+     "url": "https://economytoday.sigmalive.com/poy-ependyei-i-cyta-gia-makroprothesmi-eyrostia-%E2%80%93-oi-pente-proteraiotites-tis/"
+    },
+    {
+     "title": "Cyta plans to enter Cyprus electricity market in 2028 — Kiprinform",
+     "url": "https://www.kiprinform.com/en/news/cyta-plans-to-enter-cyprus-electricity-market-in-2028-chairwoman-tells-house-finance-committee/"
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "title": "罗马尼亚穆列什工业园 2.5 MW 数据中心签署欧盟公正转型基金融资合同（上期漏检）",
+   "entity": "Parc Industrial Mureș（穆列什县议会控股）",
+   "country": "RO",
+   "topic": "数据中心 / DCA",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "建筑行业媒体报道签约仪式",
+   "dates": {
+    "签约": "2026-11-28",
+    "完工目标": "2028-11"
+   },
+   "stage": 2,
+   "stageNote": "融资：融资合同已签，下一步是施工与设备采购",
+   "facts": [
+    "项目总值 2.397 亿列伊（约 €4,500 万），其中公正转型基金 6,060 万列伊、国家预算 1,060 万列伊。",
+    "在 Vidrasău–Ungheni 平台 15,020 m² 场地新建托管数据中心，容量 2,500 kW，提供托管、AI 设备托管、存储和备份。",
+    "完工目标 2028 年 11 月；来源未提及光纤或网络接入。"
+   ],
+   "infer": [
+    "公共资金项目，设备与网络接入会走公开招标；规模小，主要是运营商接入（DCA），对 DIGI 等本地运营商是接入机会。"
+   ],
+   "opp": "低。规模小，可在招标时关注网络与接入部分。",
+   "verify": [
+    "网络接入是否单独招标"
+   ],
+   "src": [
+    {
+     "title": "MUREȘ: Contract de finanțare semnat pentru centrul de date de 240 milioane lei — Agenda Construcțiilor",
+     "url": "https://www.agendaconstructiilor.ro/stiri/info-santiere/mures-contract-de-finantare-semnat-pentru-centrul-de-date-de-240-milioane-lei"
+    }
+   ]
+  }
+ ],
+ "accounts": {
+  "ote-gr": "无可核实更新",
+  "vodafone-gr": "无可核实更新",
+  "nova-gr": "无可核实更新",
+  "vivacom-bg": "无可核实更新",
+  "a1-bg": "无可核实更新",
+  "ppf-bg": "无可核实更新",
+  "digi-ro": "无可核实更新",
+  "mtc-md": "无可核实更新",
+  "cyta-cy": "有更新"
+ },
+ "boundary": [
+  [
+   "Grid Telecom 与保加利亚 ESO 的 OPGW 光纤合作备忘录",
+   "2023-11 旧闻（页面近期被重新抓取，非新动态）"
+  ],
+  [
+   "DIGI 参考接入报价 ANCOM 咨询于 12-02 截止",
+   "截止本身不是新信息，等待 ANCOM 结论"
+  ],
+  [
+   "Moldtelecom 新任总经理 Alexei Ciuperca（董事会 11-30 批准）",
+   "管理层变动，写入客户备注"
+  ],
+  [
+   "Vivacom 技术学院新增“云与数据中心”课程（12-01）",
+   "人才培养活动"
+  ],
+  [
+   "Telekom、Nova、Inalan、A1、Yettel 12 月零售促销",
+   "零售"
+  ],
+  [
+   "EETT 与 Google 防诈骗来电措施（12-02）",
+   "消费者保护，非网络"
+  ],
+  [
+   "Karatzis、Gnwsis 数据中心",
+   "已在上期补入 DCI 专题"
+  ]
+ ],
+ "correction": "11-30、12-02 两期漏检 Cyta 2027 预算与穆列什数据中心融资合同，本期补录。"
+}

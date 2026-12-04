@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-02",
+ "asof": "2026-12-04",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -58,11 +58,11 @@
   },
   {
    "level": "重要",
-   "date": "2026-07-07",
+   "date": "2026-07-07 / 11-30 / 12-02",
    "country": "CY",
    "ref": "cy-cyta",
-   "title": "Cyta 收购 RedOne，2027 年初扩建上线",
-   "text": "重点客户自有项目，扩建后成为塞浦路斯最大私营数据中心，带动尼科西亚、拉纳卡和登陆站之间的 DCI 扩容。"
+   "title": "Cyta：RedOne 扩建、2027 预算押注数据中心、CADMOS-2 登陆",
+   "text": "重点客户自有项目：RedOne 扩建 2027 年初上线；2027 预算资本开支 €1.158 亿并把数据中心列为优先；CADMOS-2 海缆 2027 年初投运。尼科西亚、拉纳卡数据中心与 Pentaskhinos 等登陆站之间的 DCI 扩容集中在 2027 年。"
   },
   {
    "level": "关注",
@@ -1060,6 +1060,47 @@
    ]
   },
   {
+   "id": "ro-mures",
+   "country": "RO",
+   "name": "穆列什工业园 2.5 MW 托管数据中心（JTF 资助）",
+   "owner": "Parc Industrial Mureș（穆列什县议会控股）",
+   "site": "穆列什县 Vidrasău–Ungheni 工业平台",
+   "mw": "2.5 MW",
+   "stage": 2,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCA"
+   ],
+   "accounts": [
+    "digi-ro"
+   ],
+   "dates": {
+    "融资合同": "2026-11-28",
+    "完工目标": "2028-11"
+   },
+   "facts": [
+    "项目总值 2.397 亿列伊（约 €4,500 万），其中公正转型基金 6,060 万列伊、国家预算 1,060 万列伊。",
+    "在 Vidrasău–Ungheni 平台 15,020 m² 场地新建托管数据中心，容量 2,500 kW，提供托管、AI 设备托管、存储和备份。",
+    "完工目标 2028 年 11 月；来源未提及光纤或网络接入。"
+   ],
+   "infer": [
+    "公共资金项目，设备与网络接入会走公开招标；规模小，主要是运营商接入（DCA），对 DIGI 等本地运营商是接入机会。"
+   ],
+   "why": "公共资金、时间明确，但规模小、2028 年才完工。",
+   "verify": [
+    "网络接入是否单独招标"
+   ],
+   "src": [
+    {
+     "title": "MUREȘ: Contract de finanțare semnat pentru centrul de date de 240 milioane lei — Agenda Construcțiilor",
+     "url": "https://www.agendaconstructiilor.ro/stiri/info-santiere/mures-contract-de-finantare-semnat-pentru-centrul-de-date-de-240-milioane-lei"
+    }
+   ]
+  },
+  {
    "id": "ro-transelectrica",
    "country": "RO",
    "name": "Transelectrica 抗毁数据中心与通信网优化",
@@ -1138,7 +1179,7 @@
   {
    "id": "cy-cyta",
    "country": "CY",
-   "name": "Cyta 收购 RedOne（Latsia）并扩建",
+   "name": "Cyta 数据中心扩建（RedOne、LCA1）与 CADMOS-2 登陆",
    "owner": "Cyta",
    "site": "尼科西亚 Latsia 工业区；拉纳卡 LCA1",
    "mw": "RedOne 现有 2 MW 变电；LCA1 1 MW",
@@ -1156,12 +1197,16 @@
    ],
    "dates": {
     "签署收购": "2026-07-07",
-    "扩建首期": "2027 年初"
+    "扩建首期": "2027 年初",
+    "2027 预算陈述": "2026-11-30",
+    "CADMOS-2 登陆": "2026-12（DCD）"
    },
    "facts": [
     "Cyta 签约收购 RedMax 在 Latsia 的 RedOne 数据中心：1,300 m² 机房、最多 420 机柜、2 MW 变电站。",
     "Cyta 计划扩建，首期 2027 年初上线，完成后将成为塞浦路斯最大的私营数据中心。",
-    "Cyta 2025 年已收购拉纳卡 1 MW 的 LCA1。"
+    "Cyta 2025 年已收购拉纳卡 1 MW 的 LCA1。",
+    "Cyta 2027 预算资本开支 €1.158 亿、战略投资 €7,000 万，数据中心列为五大优先之一，含新建和升级数据中心的资金（议会财委会，2026-11-30）。",
+    "CADMOS-2（塞浦路斯—黎巴嫩，250 km）已完成 Pentaskhinos 岸端施工，预计 2027 年初投运。"
    ],
    "infer": [
     "Cyta 的数据中心分布在尼科西亚、拉纳卡，并连着自己的海缆登陆站，扩建会带来数据中心之间和到登陆站的 DCI 扩容。"
@@ -1178,6 +1223,18 @@
     {
      "title": "Cyta strengthens Cyprus’ role as a regional data hub — Cyprus Mail",
      "url": "https://cyprus-mail.com/2026/07/07/cyta-invests-in-biggest-privately-owned-data-centre-in-cyprus"
+    },
+    {
+     "title": "Πού επενδύει η Cyta για μακροπρόθεσμη ευρωστία — Economy Today (Sigmalive)",
+     "url": "https://economytoday.sigmalive.com/poy-ependyei-i-cyta-gia-makroprothesmi-eyrostia-%E2%80%93-oi-pente-proteraiotites-tis/"
+    },
+    {
+     "title": "Cyta plans to enter Cyprus electricity market in 2028 — Kiprinform",
+     "url": "https://www.kiprinform.com/en/news/cyta-plans-to-enter-cyprus-electricity-market-in-2028-chairwoman-tells-house-finance-committee/"
+    },
+    {
+     "title": "CADMOS-2 subsea cable lands in Cyprus — DCD",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/"
     }
    ]
   },
