@@ -1,0 +1,121 @@
+{
+ "window": {
+  "tz": "Europe/Sofia",
+  "from": "2026-12-04T07:49",
+  "to": "2026-12-07T07:48"
+ },
+ "retrieved": "2026-12-07",
+ "stages": [
+  "规划",
+  "许可",
+  "融资",
+  "采购",
+  "合同",
+  "建设",
+  "验收",
+  "商用"
+ ],
+ "items": [
+  {
+   "id": "1",
+   "title": "希腊拉里萨 792 MW 电厂签署 EPC/设备/运维合同，股东方配套 200 MW+ 数据中心仍在规划",
+   "entity": "Larissa Thermoelectric（Clavenia · DEPA Commercial）· Larissa Data Centre S.A.",
+   "country": "希腊",
+   "topic": "数据中心",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "行业与财经媒体报道；数据中心部分来自 2026-02 的公司注册报道和 Clavenia 早前表态",
+   "dates": {
+    "电厂签约": "2026-12-04",
+    "Larissa Data Centre 注册报道": "2026-02-16",
+    "Dnews 综述": "2026-12-06",
+    "检索": "2026-12-07"
+   },
+   "stage": 0,
+   "stageNote": "规划：配套电厂已到合同阶段，数据中心本身未见许可、融资或租户",
+   "facts": [
+    "12-04 Larissa Thermoelectric（拉里萨工业区 792 MW 燃气联合循环电厂）与 AVAX 修订 EPC 合同，AVAX 与 Mitsubishi Power 签设备供货合同，项目公司与 Mitsubishi Power EMEA 签运维合同；采用 M701JAC，为欧洲首台 J 级燃机。",
+    "副总理 Hatzidakis 提到投资额 €7 亿；报道称融资到位后两个月内做最终投资决定（FID）。",
+    "股东：Clavenia 38.5%、DEPA Commercial 35%、Sirec/EUSIF 16.5%、Volton 10%。",
+    "Clavenia 此前公布在希腊中部建 200 MW 以上数据中心、由该电厂供电，并称已与 Sirec 取得用地；2026-02 报道已注册 Larissa Data Centre S.A.（Orsentia 75%、Dror 25%）。",
+    "12-04 活动上 DEPA Commercial CEO 暗示正与伙伴制定一个小型数据中心方案，未说明是否在拉里萨。",
+    "Dnews 12-06 综述：希腊大型数据中心项目潜在需求约 1.1 GW；PwC 为数字治理部所做研究估计投资意向 1.4–2.2 GW；希腊数据中心协会统计约 21 座运营中、约 44 MW。"
+   ],
+   "infer": [
+    "拉里萨位于雅典—塞萨洛尼基 PATHE 走廊中段，若数据中心落地，需要分别到雅典和塞萨洛尼基的双路由长途 DCI。",
+    "电厂最早 2028–2029 年投运，数据中心在其后，且尚无许可、租户或融资信息，短期不会形成采购。"
+   ],
+   "opp": "低。走廊位置有长途 DCI 价值，但时间在 2028 年后且不确定，列入观察。",
+   "verify": [
+    "Larissa Data Centre 的许可申请与规模",
+    "电厂 FID 时间",
+    "DEPA Commercial 小型数据中心方案的地点与伙伴"
+   ],
+   "src": [
+    {
+     "title": "Deals signed for advanced gas power plant Larissa Thermoelectric in Greece — Balkan Green Energy News (2026-12-04)",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "title": "ΔΕΠΑ Εμπορίας: Βήμα καθετοποίησης με τη νέα μονάδα στη Λάρισα — powergame.gr",
+     "url": "https://www.powergame.gr/green-power/1399066/depa-eborias-vima-kathetopoiisis-me-ti-nea-monada-sti-larisa-oi-nees-business-stin-eboria-aeriou/"
+    },
+    {
+     "title": "Larissa Plant Investors Bet on Data Centres to Absorb Power Output — Dnews (2026-02-16)",
+     "url": "https://www.dnews.gr/eidhseis/news-in-english/572893/larissa-plant-investors-bet-on-data-centres-to-absorb-power-output"
+    },
+    {
+     "title": "Ποιοι είναι οι Ισραηλινοί που κάνουν deal στη Λάρισα με την ΔΕΠΑ Εμπορίας — newmoney.gr",
+     "url": "https://www.newmoney.gr/roh/palmos-oikonomias/epixeiriseis/pii-ine-i-israilini-pou-kanoun-deal-sti-larisa-me-tin-depa-emporias/"
+    },
+    {
+     "title": "Greece's Data Center Boom Is Putting Its Power Grid to the Test — Dnews (2026-12-06)",
+     "url": "https://www.dnews.gr/eidhseis/news-in-english/626740/greece-s-data-center-boom-is-putting-its-power-grid-to-the-test"
+    }
+   ]
+  }
+ ],
+ "before": [],
+ "accounts": {
+  "ote-gr": "无可核实更新",
+  "vodafone-gr": "无可核实更新",
+  "nova-gr": "无可核实更新",
+  "vivacom-bg": "无可核实更新",
+  "a1-bg": "无可核实更新",
+  "ppf-bg": "无可核实更新",
+  "digi-ro": "无可核实更新",
+  "mtc-md": "无可核实更新",
+  "cyta-cy": "无可核实更新"
+ },
+ "boundary": [
+  [
+   "Vivacom 管理层调整（CEO 离任、Spas Rusev 回到监事会）",
+   "2025-08 旧闻，页面被重新抓取"
+  ],
+  [
+   "OTE 收购 Cosmote 90% 以上股份",
+   "2007 旧闻（页眉显示当前日期，易误判）"
+  ],
+  [
+   "Vodafone 与 Wind 光纤合作备忘录",
+   "2016 旧闻"
+  ],
+  [
+   "Great Sea Interconnector（希腊—塞浦路斯电力海缆）勘测恢复",
+   "电力互联，非电信；报道在窗口前（12-01）"
+  ],
+  [
+   "Apto / Dromeus Spata 80 MW 数据中心",
+   "2026-02 已获附条件环评，属旧信息；补入 DCI 专题，不进变更包"
+  ],
+  [
+   "ANCOM 2027 年编号资源收费、060–064 号段咨询",
+   "编号管理，非网络"
+  ],
+  [
+   "Telekom、A1、Primetel、Epic 零售资费与促销",
+   "零售"
+  ]
+ ]
+}

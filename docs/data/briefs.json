@@ -2143,6 +2143,112 @@
  ],
  "periods": [
   {
+   "id": "2026-12-07",
+   "from": "2026-12-04 07:49",
+   "to": "2026-12-07 07:48",
+   "tz": "Europe/Sofia",
+   "retrieved": "2026-12-07",
+   "report": "https://github.com/Purple-Sunshine-Harry/see-search/blob/main/reports/2026-12-07.md",
+   "note": "窗口跨周末。按客户新闻室、监管机构（EETT、ANCOM、KRC、OCECPR、ANRCETI、AEK、AKEP）和本地语种新闻逐项检索，新增检查 Moldtelecom 官网招标栏目与 Logos Press。9 个重点客户均无可核实更新；窗口内 1 条市场线索（拉里萨电厂签约与配套数据中心规划）。DCI 专题补入 Apto Spata 80 MW 与拉里萨项目。DCD 新闻列表页本期需授权才能读取，改用检索覆盖。",
+   "accountStatus": {
+    "ote-gr": "none",
+    "vodafone-gr": "none",
+    "nova-gr": "none",
+    "vivacom-bg": "none",
+    "a1-bg": "none",
+    "ppf-bg": "none",
+    "digi-ro": "none",
+    "mtc-md": "none",
+    "cyta-cy": "none"
+   },
+   "accountNotes": {
+    "ote-gr": "OTE / Telekom 与 OTEGLOBE 均无可核实更新",
+    "vodafone-gr": "PPC 光纤合资仍是 2026-06-10 的非约束性条款书，窗口内无新进展",
+    "nova-gr": "无可核实更新",
+    "ppf-bg": "Yettel（商业侧）与 CETIN（基础设施侧）均无可核实更新",
+    "digi-ro": "ANCOM 参考接入报价咨询（12-02 截止）结论尚未发布",
+    "mtc-md": "已查官网招标栏目与 Logos Press，未见可核实为窗口内的新招标；新任总经理 2027-01-01 到任（上期已记）",
+    "cyta-cy": "窗口内无新动态；2027 预算待议会全会表决"
+   },
+   "calendar": [
+    {
+     "date": "2026-12-09",
+     "event": "Moldtelecom FTTR 终端招标截止 12:00（沿用上期）",
+     "grade": "A",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitionarea-echipamentelor-terminale-fttr",
+     "account": "mtc-md"
+    },
+    {
+     "date": "2026-12-31",
+     "dateLabel": "2026 年底",
+     "event": "PPC–Vodafone Greece 光纤 JV 媒体预期签约（沿用上期）",
+     "grade": "C",
+     "url": "https://www.businessdaily.gr/epiheiriseis/233933_dei-kai-vodafone-eos-telos-toy-2026-deal-gia-tis-optikes-ines",
+     "account": "vodafone-gr"
+    },
+    {
+     "date": "2027-01-04",
+     "event": "Moldtelecom 4G VoLTE PSTN 设备招标截止 12:00",
+     "grade": "A",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/",
+     "account": "mtc-md"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta RRF 农村光纤项目全覆盖目标",
+     "grade": "C",
+     "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta CADMOS-2（塞浦路斯—黎巴嫩）海缆预计投运",
+     "grade": "C",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-28",
+     "dateLabel": "2027 年初",
+     "event": "拉里萨 792 MW 电厂 FID（融资到位后两个月内，媒体口径）",
+     "grade": "C",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    }
+   ],
+   "excluded": [
+    [
+     "Vivacom 管理层调整（CEO 离任、Spas Rusev 回到监事会）",
+     "2025-08 旧闻，页面被重新抓取"
+    ],
+    [
+     "OTE 收购 Cosmote 90% 以上股份",
+     "2007 旧闻（页眉显示当前日期，易误判）"
+    ],
+    [
+     "Vodafone 与 Wind 光纤合作备忘录",
+     "2016 旧闻"
+    ],
+    [
+     "Great Sea Interconnector（希腊—塞浦路斯电力海缆）勘测恢复",
+     "电力互联，非电信；报道在窗口前（12-01）"
+    ],
+    [
+     "Apto / Dromeus Spata 80 MW 数据中心",
+     "2026-02 已获附条件环评，属旧信息；补入 DCI 专题，不进变更包"
+    ],
+    [
+     "ANCOM 2027 年编号资源收费、060–064 号段咨询",
+     "编号管理，非网络"
+    ],
+    [
+     "Telekom、A1、Primetel、Epic 零售资费与促销",
+     "零售"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-04",
    "from": "2026-12-02 07:49",
    "to": "2026-12-04 07:48",
@@ -2638,6 +2744,81 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-04-larissa",
+   "label": "#1",
+   "period": "2026-12-07",
+   "window": "in",
+   "title": "希腊拉里萨 792 MW 电厂签署 EPC/设备/运维合同，股东方配套 200 MW+ 数据中心仍在规划",
+   "summary": "12-04 Larissa Thermoelectric 与 AVAX、Mitsubishi Power 签约，FID 待融资；控股方 Clavenia 已注册 Larissa Data Centre S.A.，数据中心尚无许可或租户。",
+   "entity": "Larissa Thermoelectric（Clavenia · DEPA Commercial）· Larissa Data Centre S.A.",
+   "countries": [
+    "GR"
+   ],
+   "accounts": [],
+   "relatedAccounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "topic": "market",
+   "scenario": "数据中心 / 长途 DCI",
+   "grades": [
+    "C"
+   ],
+   "gradeNote": "行业与财经媒体报道；数据中心部分来自 2026-02 的公司注册报道和 Clavenia 早前表态",
+   "dates": {
+    "电厂签约": "2026-12-04",
+    "Larissa Data Centre 注册报道": "2026-02-16",
+    "Dnews 综述": "2026-12-06",
+    "检索": "2026-12-07"
+   },
+   "stage": 0,
+   "stageNote": "规划：配套电厂已到合同阶段，数据中心本身未见许可、融资或租户",
+   "facts": [
+    "12-04 Larissa Thermoelectric（拉里萨工业区 792 MW 燃气联合循环电厂）与 AVAX 修订 EPC 合同，AVAX 与 Mitsubishi Power 签设备供货合同，项目公司与 Mitsubishi Power EMEA 签运维合同；采用 M701JAC，为欧洲首台 J 级燃机。",
+    "副总理 Hatzidakis 提到投资额 €7 亿；报道称融资到位后两个月内做最终投资决定（FID）。",
+    "股东：Clavenia 38.5%、DEPA Commercial 35%、Sirec/EUSIF 16.5%、Volton 10%。",
+    "Clavenia 此前公布在希腊中部建 200 MW 以上数据中心、由该电厂供电，并称已与 Sirec 取得用地；2026-02 报道已注册 Larissa Data Centre S.A.（Orsentia 75%、Dror 25%）。",
+    "12-04 活动上 DEPA Commercial CEO 暗示正与伙伴制定一个小型数据中心方案，未说明是否在拉里萨。",
+    "Dnews 12-06 综述：希腊大型数据中心项目潜在需求约 1.1 GW；PwC 为数字治理部所做研究估计投资意向 1.4–2.2 GW；希腊数据中心协会统计约 21 座运营中、约 44 MW。"
+   ],
+   "inferences": [
+    "拉里萨位于雅典—塞萨洛尼基 PATHE 走廊中段，若数据中心落地，需要分别到雅典和塞萨洛尼基的双路由长途 DCI。",
+    "电厂最早 2028–2029 年投运，数据中心在其后，且尚无许可、租户或融资信息，短期不会形成采购。"
+   ],
+   "opportunity": "低。走廊位置有长途 DCI 价值，但时间在 2028 年后且不确定，列入观察。",
+   "priority": "低",
+   "trigger": "电厂 FID；Larissa Data Centre 提交环评或许可",
+   "nextStep": "在 DCI 专题中跟踪（gr-larissa，P3）",
+   "verify": [
+    "Larissa Data Centre 的许可申请与规模",
+    "电厂 FID 时间",
+    "DEPA Commercial 小型数据中心方案的地点与伙伴"
+   ],
+   "sources": [
+    {
+     "title": "Deals signed for advanced gas power plant Larissa Thermoelectric in Greece — Balkan Green Energy News (2026-12-04)",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "title": "ΔΕΠΑ Εμπορίας: Βήμα καθετοποίησης με τη νέα μονάδα στη Λάρισα — powergame.gr",
+     "url": "https://www.powergame.gr/green-power/1399066/depa-eborias-vima-kathetopoiisis-me-ti-nea-monada-sti-larisa-oi-nees-business-stin-eboria-aeriou/"
+    },
+    {
+     "title": "Larissa Plant Investors Bet on Data Centres to Absorb Power Output — Dnews (2026-02-16)",
+     "url": "https://www.dnews.gr/eidhseis/news-in-english/572893/larissa-plant-investors-bet-on-data-centres-to-absorb-power-output"
+    },
+    {
+     "title": "Ποιοι είναι οι Ισραηλινοί που κάνουν deal στη Λάρισα με την ΔΕΠΑ Εμπορίας — newmoney.gr",
+     "url": "https://www.newmoney.gr/roh/palmos-oikonomias/epixeiriseis/pii-ine-i-israilini-pou-kanoun-deal-sti-larisa-me-tin-depa-emporias/"
+    },
+    {
+     "title": "Greece's Data Center Boom Is Putting Its Power Grid to the Test — Dnews (2026-12-06)",
+     "url": "https://www.dnews.gr/eidhseis/news-in-english/626740/greece-s-data-center-boom-is-putting-its-power-grid-to-the-test"
+    }
+   ]
+  },
   {
    "id": "2026-12-02-cadmos2",
    "label": "#1",

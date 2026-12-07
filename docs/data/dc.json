@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04",
+ "asof": "2026-12-07",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -79,6 +79,14 @@
    "ref": "md-govdc",
    "title": "摩尔多瓦：欧盟提议出资建政府安全数据中心",
    "text": "网络攻击后的刚性需求，Moldtelecom 最可能承担主备站点互联；北马其顿、阿尔巴尼亚目前只有框架和意向。"
+  },
+  {
+   "level": "关注",
+   "date": "2026-12-04",
+   "country": "GR",
+   "ref": "gr-larissa",
+   "title": "拉里萨电厂签约，配套 200 MW+ 数据中心仍在规划",
+   "text": "792 MW 燃气电厂签下 EPC、设备和运维合同，控股方 Clavenia 已注册数据中心公司；数据中心本身尚无许可或租户。位于雅典—塞萨洛尼基走廊，远期是长途 DCI 线索。"
   }
  ],
  "countries": [
@@ -1414,6 +1422,129 @@
     {
      "title": "Albania DC: Tirana — Baxtel",
      "url": "https://baxtel.com/data-center/albania-dc-tirana"
+    }
+   ]
+  },
+  {
+   "id": "gr-apto",
+   "country": "GR",
+   "name": "Apto × Dromeus「Data Center Olive」Spata 80 MW",
+   "owner": "Apto（Dromeus Capital、PIMCO 支持）；项目公司 ΓΚΡΕΚΟ ΜΙ",
+   "site": "东阿提卡 Spata（雅典机场 15 分钟内）",
+   "mw": "最高用电 80 MW；80 MVA 高压变电站",
+   "stage": 1,
+   "grade": [
+    "C"
+   ],
+   "opp": "P2",
+   "need": [
+    "DCI",
+    "DCA"
+   ],
+   "accounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "dates": {
+    "宣布合作": "2024-03-26（DCD）",
+    "附条件环评批准": "2026-02-20（eRed）",
+    "AFP 报道": "2026-11-24"
+   },
+   "facts": [
+    "两地块合计 62,710 m²，含三层办公和两层机房楼，最高用电 80 MW，另建 80 MVA 高压变电站。",
+    "2026-02 获附条件环评批准；Spata–Artemida 市建设部门已就两地块发出建筑许可预批。",
+    "公布投资约 €3 亿；AFP 11-24 报道称几个月内动工，约 40 名居民就许可提起申诉。"
+   ],
+   "infer": [
+    "与 Microsoft Spata、Data In Scale（PPC × DAMAC）同处 Spata，加上 Paiania 的 Data4，雅典东部 DC 集群的园区间 DCI 环和到雅典城区、Koropi 的接入是主要需求。"
+   ],
+   "why": "80 MW 是雅典周边已公开的最大单体项目之一，已有附条件环评；居民申诉是主要风险。",
+   "verify": [
+    "申诉进展与动工时间",
+    "首期规模与租户",
+    "接入运营商"
+   ],
+   "src": [
+    {
+     "title": "Regulatory approval secured for “Data Center Olive” project in Spata — RE+D Magazine",
+     "url": "https://ered.gr/?p=72195"
+    },
+    {
+     "title": "Πώς θα είναι το νέο data center των Dromeus Capital–APTO στα Σπάτα — newmoney.gr",
+     "url": "https://www.newmoney.gr/roh/palmos-oikonomias/ependyseis/pos-tha-ine-to-neo-data-center-ton-dromeus-capital-apto-sta-spata/"
+    },
+    {
+     "title": "Apto: Spata — Baxtel",
+     "url": "https://baxtel.com/data-center/apto-spata"
+    },
+    {
+     "title": "Greece's data centre boom angers locals near Athens（AFP）— Neos Kosmos",
+     "url": "https://neoskosmos.com/en/2026/11/25/news/greece/greeces-data-centre-boom-angers-locals-near-athens/"
+    }
+   ]
+  },
+  {
+   "id": "gr-larissa",
+   "country": "GR",
+   "name": "Larissa Data Centre（Clavenia 系，配套 792 MW 电厂）",
+   "owner": "Larissa Data Centre S.A.（Orsentia 75%、Dror 25%）；电厂为 Larissa Thermoelectric",
+   "site": "色萨利 拉里萨工业区一带",
+   "mw": "200 MW 以上（公司表态）",
+   "stage": 0,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCI"
+   ],
+   "accounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "dates": {
+    "公司注册报道": "2026-02-16",
+    "电厂签约": "2026-12-04",
+    "电厂 FID": "融资到位后两个月内（媒体口径）"
+   },
+   "facts": [
+    "12-04 Larissa Thermoelectric（拉里萨工业区 792 MW 燃气联合循环电厂）与 AVAX 修订 EPC 合同，AVAX 与 Mitsubishi Power 签设备供货合同，项目公司与 Mitsubishi Power EMEA 签运维合同；采用 M701JAC，为欧洲首台 J 级燃机。",
+    "副总理 Hatzidakis 提到投资额 €7 亿；报道称融资到位后两个月内做最终投资决定（FID）。",
+    "股东：Clavenia 38.5%、DEPA Commercial 35%、Sirec/EUSIF 16.5%、Volton 10%。",
+    "Clavenia 此前公布在希腊中部建 200 MW 以上数据中心、由该电厂供电，并称已与 Sirec 取得用地；2026-02 报道已注册 Larissa Data Centre S.A.（Orsentia 75%、Dror 25%）。"
+   ],
+   "infer": [
+    "拉里萨位于雅典—塞萨洛尼基 PATHE 走廊中段，若数据中心落地，需要分别到雅典和塞萨洛尼基的双路由长途 DCI。",
+    "电厂最早 2028–2029 年投运，数据中心在其后，且尚无许可、租户或融资信息，短期不会形成采购。"
+   ],
+   "why": "走廊位置好，但数据中心没有许可、融资或租户，时间在 2028 年后。",
+   "verify": [
+    "Larissa Data Centre 的许可申请与规模",
+    "电厂 FID 时间",
+    "DEPA Commercial 小型数据中心方案的地点与伙伴"
+   ],
+   "src": [
+    {
+     "title": "Deals signed for advanced gas power plant Larissa Thermoelectric in Greece — Balkan Green Energy News (2026-12-04)",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "title": "ΔΕΠΑ Εμπορίας: Βήμα καθετοποίησης με τη νέα μονάδα στη Λάρισα — powergame.gr",
+     "url": "https://www.powergame.gr/green-power/1399066/depa-eborias-vima-kathetopoiisis-me-ti-nea-monada-sti-larisa-oi-nees-business-stin-eboria-aeriou/"
+    },
+    {
+     "title": "Larissa Plant Investors Bet on Data Centres to Absorb Power Output — Dnews (2026-02-16)",
+     "url": "https://www.dnews.gr/eidhseis/news-in-english/572893/larissa-plant-investors-bet-on-data-centres-to-absorb-power-output"
+    },
+    {
+     "title": "Ποιοι είναι οι Ισραηλινοί που κάνουν deal στη Λάρισα με την ΔΕΠΑ Εμπορίας — newmoney.gr",
+     "url": "https://www.newmoney.gr/roh/palmos-oikonomias/epixeiriseis/pii-ine-i-israilini-pou-kanoun-deal-sti-larisa-me-tin-depa-emporias/"
+    },
+    {
+     "title": "Greece's Data Center Boom Is Putting Its Power Grid to the Test — Dnews (2026-12-06)",
+     "url": "https://www.dnews.gr/eidhseis/news-in-english/626740/greece-s-data-center-boom-is-putting-its-power-grid-to-the-test"
     }
    ]
   }
