@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-09",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -87,6 +87,13 @@
    "ref": "gr-larissa",
    "title": "拉里萨电厂签约，配套 200 MW+ 数据中心仍在规划",
    "text": "792 MW 燃气电厂签下 EPC、设备和运维合同，控股方 Clavenia 已注册数据中心公司；数据中心本身尚无许可或租户。位于雅典—塞萨洛尼基走廊，远期是长途 DCI 线索。"
+  },
+  {
+   "level": "重要",
+   "date": "2026-11-17",
+   "country": "GR",
+   "title": "希腊数据中心并网新法生效，线索开始分化",
+   "text": "法律 5356/2026 要求每 MW €20 万保函、60% 新可再生能源、营业额门槛和每 MW €2 万地方费，200 MW 以上自带电源项目可优先并网。投机项目会被筛掉；判断希腊 DC 线索时，可以看它是否已交保函、签并网协议。"
   }
  ],
  "countries": [
@@ -453,7 +460,7 @@
    "name": "Data4 ATH1 园区（Paiania）",
    "owner": "Data4（HIIF 入股 23%）",
    "site": "东阿提卡 Paiania",
-   "mw": "未披露（7.5 公顷）",
+   "mw": "园区规划 80 MW（已许可的 DC01 为 15 MW）",
    "stage": 5,
    "grade": [
     "C"
@@ -470,11 +477,13 @@
    ],
    "dates": {
     "HIIF 入股": "2026-11-16",
-    "首栋计划": "2027 年初"
+    "首栋计划": "2027 年初",
+    "园区环境条件批准": "2026-07-02（eRed）"
    },
    "facts": [
     "Data4 已在 Paiania 开工建设 ATH1 园区，投资 €3 亿，占地 7.5 公顷；第二栋（DC2）也在建。",
-    "希腊国家投资基金 HIIF 于 2026-11-16 取得 Data4 Greece 23% 股权。"
+    "希腊国家投资基金 HIIF 于 2026-11-16 取得 Data4 Greece 23% 股权。",
+    "2026-07 东阿提卡地方行政机构批准 ATH01–HERMES 园区环境条件，把已许可的 15 MW DC01 扩展为 80 MW 园区。"
    ],
    "infer": [
     "园区紧邻微软 Spata/Kropia 站点，若承接超大规模租户，会需要到微软站点和雅典主要运营商机房的 DCI。",
@@ -483,7 +492,7 @@
    "why": "在建且新获国家基金资本，2027 年投运，接入窗口近。",
    "verify": [
     "ATH1 的租户是否包括微软（来源未证实）。",
-    "园区规划总 MW。"
+    "DC01 实际投运时间（原计划 2026 年底或 2027 年初）"
    ],
    "src": [
     {
@@ -493,6 +502,10 @@
     {
      "title": "National investment fund takes 23% stake in Data4 Greece — Protothema",
      "url": "https://en.protothema.gr/2026/11/16/national-investment-fund-takes-23-stake-in-data4-greece-to-enter-data-centre-market/"
+    },
+    {
+     "title": "Environmental terms approved for Data4 ATH01–HERMES campus — RE+D Magazine（2026-07-02）",
+     "url": "https://ered.gr/?p=81595"
     }
    ]
   },
@@ -1454,7 +1467,7 @@
    "facts": [
     "两地块合计 62,710 m²，含三层办公和两层机房楼，最高用电 80 MW，另建 80 MVA 高压变电站。",
     "2026-02 获附条件环评批准；Spata–Artemida 市建设部门已就两地块发出建筑许可预批。",
-    "公布投资约 €3 亿；AFP 11-24 报道称几个月内动工，约 40 名居民就许可提起申诉。"
+    "投资口径不一：2024 年公布约 €3 亿，GreekReporter 2026-11 报道为 €7.7 亿。AFP 11-24 报道称几个月内动工，约 40 名居民就许可提起申诉，最高行政法院定于 2027 年 2 月审理。"
    ],
    "infer": [
     "与 Microsoft Spata、Data In Scale（PPC × DAMAC）同处 Spata，加上 Paiania 的 Data4，雅典东部 DC 集群的园区间 DCI 环和到雅典城区、Koropi 的接入是主要需求。"
@@ -1481,6 +1494,10 @@
     {
      "title": "Greece's data centre boom angers locals near Athens（AFP）— Neos Kosmos",
      "url": "https://neoskosmos.com/en/2026/11/25/news/greece/greeces-data-centre-boom-angers-locals-near-athens/"
+    },
+    {
+     "title": "Greece Plans Three New Data Centers Worth Billions — GreekReporter（2026-11-09）",
+     "url": "https://greekreporter.com/2026/11/09/three-new-data-centers-greece/"
     }
    ]
   },
@@ -1544,6 +1561,55 @@
     },
     {
      "title": "Greece's Data Center Boom Is Putting Its Power Grid to the Test — Dnews (2026-12-06)",
+     "url": "https://www.dnews.gr/eidhseis/news-in-english/626740/greece-s-data-center-boom-is-putting-its-power-grid-to-the-test"
+    }
+   ]
+  },
+  {
+   "id": "gr-hermesnode",
+   "country": "GR",
+   "name": "Hermes Node × Spelta 弗西奥蒂斯双数据中心（2 × 100 MW IT）",
+   "owner": "Hermes Node、Spelta",
+   "site": "希腊中部 弗西奥蒂斯州（Phthiotis）",
+   "mw": "2 × 100 MW IT",
+   "stage": 1,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCI"
+   ],
+   "accounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "dates": {
+    "环评公示": "2026-11-06",
+    "报道": "2026-11-09（GreekReporter）"
+   },
+   "facts": [
+    "两座相邻数据中心，每座 100 MW IT，由 Hermes Node 与 Spelta 推动。",
+    "环境影响研究于 2026-11-06 进入公众咨询，同批还有 Gnwsis 科扎尼 30 MW。"
+   ],
+   "infer": [
+    "Dnews 12-06 提到“希腊中部两座数据中心合计 280 MW、配 800 MWh 储能、遭地方反对”，很可能就是这个项目（总负荷约 280 MW 对应 200 MW IT），待核实。",
+    "弗西奥蒂斯位于雅典—塞萨洛尼基 PATHE 走廊，与拉里萨、奥尔霍迈诺斯同属中部走廊，若落地需要到雅典的长途 DCI。"
+   ],
+   "why": "规模大、已进环评，但开发商背景和资金不明，新法的保函与营业额门槛对它是实质考验。",
+   "verify": [
+    "开发商背景与资金",
+    "是否就是 Dnews 所说 280 MW + 800 MWh 项目",
+    "环评结果与是否提交并网保函"
+   ],
+   "src": [
+    {
+     "title": "Greece Plans Three New Data Centers Worth Billions — GreekReporter（2026-11-09）",
+     "url": "https://greekreporter.com/2026/11/09/three-new-data-centers-greece/"
+    },
+    {
+     "title": "Greece's Data Center Boom Is Putting Its Power Grid to the Test — Dnews（2026-12-06）",
      "url": "https://www.dnews.gr/eidhseis/news-in-english/626740/greece-s-data-center-boom-is-putting-its-power-grid-to-the-test"
     }
    ]

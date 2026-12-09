@@ -1,0 +1,114 @@
+{
+ "window": {
+  "tz": "Europe/Sofia",
+  "from": "2026-12-07T07:49",
+  "to": "2026-12-09T07:48"
+ },
+ "retrieved": "2026-12-09",
+ "stages": [
+  "规划",
+  "许可",
+  "融资",
+  "采购",
+  "合同",
+  "建设",
+  "验收",
+  "商用"
+ ],
+ "items": [],
+ "before": [
+  {
+   "id": "B1",
+   "title": "希腊数据中心并网新法（5356/2026）已生效：每 MW €20 万保函、60% 新可再生能源、200 MW 以上可优先并网",
+   "entity": "希腊环境与能源部 · IPTO · HEDNO",
+   "country": "希腊",
+   "topic": "政策",
+   "grade": [
+    "B"
+   ],
+   "gradeNote": "律所对已刊登法律的解读，给出公报编号；未直接读取公报原文",
+   "dates": {
+    "公报刊登": "2026-11-17",
+    "DLA Piper 解读": "2026-12-07",
+    "检索": "2026-12-09"
+   },
+   "stage": 7,
+   "stageNote": "法律已刊登生效（政策条目的阶段表示所处环节，不是项目阶段）",
+   "facts": [
+    "法律 5356/2026 于 2026-11-17 刊登政府公报（A' 190/17.11.2026），在 4951/2022 号法律中新增数据中心并网一章，同时转化欧盟指令 2024/1711。",
+    "保函：按最大用电容量每 MW €20 万，签订并网协议后降 25%。",
+    "可再生能源：自投运起，年用电至少 60% 须来自新建可再生能源电站。",
+    "200 MW 以上项目，如自建可调度电源或储能（覆盖最大用电 80% 以上、储能时长不少于 6 小时、2027-01-01 后投运），可优先并网。",
+    "年度地方费：每 MW €2 万，75% 给所在市镇、25% 给当地居民用户（草案曾为 €1.5 万）。",
+    "10 MW 及以下向配电公司 HEDNO 申请，以上向 IPTO 申请；拆分项目不能规避 10 MW 门槛；10 MW 以上项目须证明近三年任一年营业额超过建设成本（按每 MW €1,000 万计）的 30%。",
+    "法律没有涉及光纤或电信接入的要求。"
+   ],
+   "infer": [
+    "保函和营业额门槛会筛掉投机性的并网申请，希腊数据中心线索会收缩到资金实力强的开发商，线索可信度整体上升。",
+    "200 MW 以上的优先条款对 PPC × AWS 科扎尼这类自带电源的项目有利。",
+    "对 DCI 销售的含义：后续可以用“是否已交保函、签并网协议”来判断项目是否进入实质阶段。"
+   ],
+   "opp": "中。不直接产生采购，但可以作为判断希腊数据中心项目是否进入实质阶段的标尺。",
+   "verify": [
+    "IPTO 实施细则与首批按新规签约的项目",
+    "已有并网排队项目的过渡安排"
+   ],
+   "src": [
+    {
+     "title": "Priority grid connection for data centers in Greece — DLA Piper（2026-12-07）",
+     "url": "https://www.dlapiper.com/en/insights/publications/2026/12/priority-grid-connection-for-data-centers-in-greece"
+    },
+    {
+     "title": "Greece establishes new rules for data center connections — Balkan Green Energy News",
+     "url": "https://balkangreenenergynews.com/greece-proposes-rules-for-connecting-data-centers-to-power-grid/"
+    },
+    {
+     "title": "Greece Makes Data Centres Pay Host Communities €20,000 per MW — Greek City Times（2026-11-14）",
+     "url": "https://greekcitytimes.com/2026/11/14/greece-data-centres-community-payments-20000-mw/"
+    }
+   ]
+  }
+ ],
+ "accounts": {
+  "ote-gr": "无可核实更新",
+  "vodafone-gr": "无可核实更新",
+  "nova-gr": "无可核实更新",
+  "vivacom-bg": "无可核实更新",
+  "a1-bg": "无可核实更新",
+  "ppf-bg": "无可核实更新",
+  "digi-ro": "无可核实更新",
+  "mtc-md": "无可核实更新",
+  "cyta-cy": "无可核实更新"
+ },
+ "boundary": [
+  [
+   "A1 Bulgaria 圣诞转盘、Vivacom 开放频道、Yettel 圣诞活动",
+   "零售"
+  ],
+  [
+   "Telekom Fiber 免费提速（至 11-30）",
+   "零售，窗口前"
+  ],
+  [
+   "etisalat PPF Telecom Group 更名（2026-11）",
+   "集团更名，窗口前；写入 ppf-bg 备注"
+  ],
+  [
+   "PEACE 海缆 12-01 故障、预计 12-10 修复",
+   "窗口前事件，未见涉及东南欧登陆段"
+  ],
+  [
+   "OTE 与 Nova 就 FTTH 网络接触的报道",
+   "窗口前的旧报道，且双方未确认"
+  ],
+  [
+   "GreekReporter：希腊三个新数据中心 230 MW（11-09）",
+   "窗口前；Hermes Node 弗西奥蒂斯项目补入 DCI 专题"
+  ],
+  [
+   "ANCOM 060–064 号段咨询（12-11 截止）",
+   "编号管理"
+  ]
+ ],
+ "correction": "希腊数据中心并网新法（11-17 刊登）此前漏检，本期补录；Cyta 2027 年预算表决时间此前误判为 12 月，应为 2027 年初。"
+}
