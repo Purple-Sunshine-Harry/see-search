@@ -2143,6 +2143,110 @@
  ],
  "periods": [
   {
+   "id": "2026-12-11",
+   "from": "2026-12-09 07:49",
+   "to": "2026-12-11 07:48",
+   "tz": "Europe/Sofia",
+   "retrieved": "2026-12-11",
+   "report": "https://github.com/Purple-Sunshine-Harry/see-search/blob/main/reports/2026-12-11.md",
+   "note": "9 个重点客户均无可核实更新。窗口内 2 条市场线索：保加利亚普罗夫迪夫“Titan”数据中心 1.05 GW（一期 120 MW IT，两期均获无需环评，总理表态），以及 EBRD 考虑支持罗马尼亚数据中心。DCI 专题 bg-brinell 由 P3 升为 P2，阶段由规划升为许可；新增保加利亚中小型数据中心管线。",
+   "accountStatus": {
+    "ote-gr": "none",
+    "vodafone-gr": "none",
+    "nova-gr": "none",
+    "vivacom-bg": "none",
+    "a1-bg": "none",
+    "ppf-bg": "none",
+    "digi-ro": "none",
+    "mtc-md": "none",
+    "cyta-cy": "none"
+   },
+   "accountNotes": {
+    "ote-gr": "无可核实更新；窗口内只有 Ookla 测速奖项等品牌新闻",
+    "vodafone-gr": "PPC 光纤合资仍是非约束性条款书，无新进展",
+    "nova-gr": "无可核实更新",
+    "vivacom-bg": "无客户动态；普罗夫迪夫 Titan 项目可能带来到索非亚的长途需求（见 #1）",
+    "a1-bg": "无客户动态；同上",
+    "ppf-bg": "Yettel 与 CETIN 均无动态；CETIN 长途网络同样与 #1 相关",
+    "digi-ro": "ANCOM 参考接入报价咨询结论尚未发布",
+    "mtc-md": "Logos Press 新出现的 Moldtelecom 招标为广告物料制作，与网络无关",
+    "cyta-cy": "无可核实更新"
+   },
+   "calendar": [
+    {
+     "date": "2026-12-31",
+     "dateLabel": "2026 年底",
+     "event": "PPC–Vodafone Greece 光纤 JV 媒体预期签约（沿用上期）",
+     "grade": "C",
+     "url": "https://www.businessdaily.gr/epiheiriseis/233933_dei-kai-vodafone-eos-telos-toy-2026-deal-gia-tis-optikes-ines",
+     "account": "vodafone-gr"
+    },
+    {
+     "date": "2027-01-04",
+     "event": "Moldtelecom 4G VoLTE PSTN 设备招标截止 12:00",
+     "grade": "A",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/",
+     "account": "mtc-md"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta RRF 农村光纤项目全覆盖目标",
+     "grade": "C",
+     "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta CADMOS-2（塞浦路斯—黎巴嫩）海缆预计投运",
+     "grade": "C",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-28",
+     "dateLabel": "2027 年初",
+     "event": "拉里萨 792 MW 电厂 FID（融资到位后两个月内，媒体口径）",
+     "grade": "C",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "date": "2027-02-26",
+     "dateLabel": "2027 年 2 月前后",
+     "event": "Cyta 2027 年预算议会全会表决（参照 2026 年 2-26 表决）",
+     "grade": "C",
+     "url": "https://cyprus-mail.com/2026/02/27/cyta-budget-passed-as-firm-forecasts-e450m-in-annual-revenue",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-15",
+     "dateLabel": "2027 年 2 月",
+     "event": "Spata 居民诉数据中心许可案，最高行政法院开庭",
+     "grade": "C",
+     "url": "https://www.arabnews.pk/world/greeces-data-center-boom-angers-locals-near-athens-3007910"
+    }
+   ],
+   "excluded": [
+    [
+     "COSMOTE TELEKOM 连续十年获 Ookla 最快移动网络",
+     "品牌奖项"
+    ],
+    [
+     "Moldtelecom 广告物料制作招标（Logos Press）",
+     "非网络采购"
+    ],
+    [
+     "24 Chasa / DBR：Brinell 使德国成为 CEE 绿地投资第一（12-05 前后）",
+     "窗口前的统计报道，并入 #1 背景"
+    ],
+    [
+     "罗马尼亚、保加利亚黑海防务合作（Constanța / Varna 中心）",
+     "非电信"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-09",
    "from": "2026-12-07 07:49",
    "to": "2026-12-09 07:48",
@@ -2860,6 +2964,133 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-10-bg-titan",
+   "label": "#1",
+   "period": "2026-12-11",
+   "window": "in",
+   "title": "保加利亚普罗夫迪夫“Titan”数据中心规划 1.05 GW，一期升至 120 MW IT，两期均获“无需环评”；总理称要建欧洲最大 AI 超级工厂",
+   "summary": "12-10 Capital 等报道：斯特里亚马工业区（Brinell Compute 背后）规划 1.05 GW，一期 120 MW IT、二期 3×310 MW；RIOSV 6 月和 12-01 分别决定两期不需环评。运营方可能是 Crusoe 等。",
+   "entity": "Industrial Zone Stryama（Sienit Holding）· Brinell Compute",
+   "countries": [
+    "BG"
+   ],
+   "accounts": [],
+   "relatedAccounts": [
+    "vivacom-bg",
+    "a1-bg",
+    "ppf-bg"
+   ],
+   "topic": "market",
+   "scenario": "超大规模数据中心 / 长途 DCI",
+   "grades": [
+    "C"
+   ],
+   "gradeNote": "保加利亚财经媒体转述 Capital；RIOSV 决定未读到原文；总理讲话为公开发言",
+   "dates": {
+    "RIOSV 一期决定": "2026-06",
+    "RIOSV 二期决定": "2026-12-01",
+    "报道与总理讲话": "2026-12-10",
+    "检索": "2026-12-11"
+   },
+   "stage": 1,
+   "stageNote": "许可：两期均获环境主管机关“无需环评”决定；未见融资、运营方或开工",
+   "facts": [
+    "Capital（经 Mediapool、Бизнес новините 转述，12-10）报道：普罗夫迪夫附近斯特里亚马工业区（Maritsa、Rakovski 两市）规划数据中心“Titan”，总容量 1.05 GW。",
+    "一期原为 72 MW IT，经地方配电商 Operator Maritsa 供电，11 月的文件把一期提高到 120 MW；二期再加 930 MW，分三栋各 310 MW，另建 400 kV 变电站。",
+    "一期投资建议由斯特里亚马工业区上半年提交，普罗夫迪夫区域环境监察局（RIOSV）6 月决定不需要环评；12-01 RIOSV 又决定二期也不需要环评。",
+    "投资口径：一期约 €20 亿（Mediapool）或 €30 亿（Бизнес новините），全部建成约 €250 亿。",
+    "工业区最终所有人是 Sienit Holding；Brinell Compute 被报道为背后投资方，预计很快接手所有权；Brinell 去年底在保加利亚注册了三家名称含“Titan”的公司。",
+    "Capital 称最终运营方可能不是 Brinell，公开讨论的有美国 Crusoe 和一家未具名的法国公司。",
+    "12-10 总理 Rumen Radev 在索非亚 Powers Summit 上说国际投资者有意在保加利亚建欧洲最大的 AI 超级工厂，政府目标是明年至少引进一家战略投资者。",
+    "报道未提光纤或电信接入。"
+   ],
+   "inferences": [
+    "一期 120 MW 已有环境审批结论，是保加利亚目前最具体的大型 AI 数据中心项目；Crusoe 这类运营方若落地，会需要到索非亚（约 150 km）的大容量长途 DCI，以及往希腊、土耳其方向的出境路由。",
+    "普罗夫迪夫到索非亚的长途光缆主要是 Vivacom、A1 和 CETIN 的网络；项目方很可能向三家采购波长或暗光纤，运营商侧会有扩容需求。",
+    "仍有不确定：运营方未定、投资额两种口径、发起方资历浅；阶段只到许可。"
+   ],
+   "opportunity": "中高。若运营方确定，普罗夫迪夫—索非亚长途 DCI 和出境路由是明确需求，Vivacom、A1、CETIN 都可能受益。",
+   "priority": "高",
+   "trigger": "运营方公布或 ESO 并网协议签署",
+   "nextStep": "DCI 专题中 bg-brinell 升为 P2；向三家保加利亚运营商了解普罗夫迪夫—索非亚路由扩容计划",
+   "verify": [
+    "RIOSV 两份“无需环评”决定原文",
+    "ESO 并网条件与 400 kV 变电站进度",
+    "最终运营方是谁（Crusoe？）",
+    "一期开工时间"
+   ],
+   "sources": [
+    {
+     "title": "В село край Пловдив се готви гигафабрика за AI за 25 млрд. евро — Бизнес новините（2026-12-10）",
+     "url": "https://businessnovinite.bg/bg-biznes/v-selo-kraj-plovdiv-se-gotvi-gigafabrika-za-ai-za-25-mlrd-evro-dokade-e-stignal-proekta.html"
+    },
+    {
+     "title": "Радев обяви проект за най-голямата европейска гигафабрика за AI у нас — Mediapool（2026-12-10）",
+     "url": "https://www.mediapool.bg/biznes/radev-obyavi-proekt-za-nai-golyamata-evropeiska-gigafabrika-za-ai-u-nas/"
+    },
+    {
+     "title": "Brinell Compute plans 1.05 GW AI data centre in Bulgaria - report — SeeNews（2026-12-10）",
+     "url": "https://seenews.com/news/brinell-compute-plans-1-05-gw-ai-data-centre-in-bulgaria-report-1306550"
+    },
+    {
+     "title": "Инвеститори имат амбиция за най-голямата европейска гигафабрика у нас — Paragraf",
+     "url": "https://paragraf.bg/investitori-imat-ambitsiya-za-naj-golyamata-evropejska-gigafabrika-u-nas/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-ro-ebrd",
+   "label": "#2",
+   "period": "2026-12-11",
+   "window": "in",
+   "title": "EBRD 考虑向罗马尼亚储能投数亿欧元，并研究支持数据中心项目",
+   "summary": "12-10 Bloomberg 报道，EBRD 副行长 Guyett 表态；无具体项目。",
+   "entity": "EBRD",
+   "countries": [
+    "RO"
+   ],
+   "accounts": [],
+   "relatedAccounts": [
+    "digi-ro"
+   ],
+   "topic": "market",
+   "scenario": "数据中心融资环境",
+   "grades": [
+    "C"
+   ],
+   "gradeNote": "Bloomberg 报道经罗马尼亚媒体转述",
+   "dates": {
+    "报道": "2026-12-10",
+    "检索": "2026-12-11"
+   },
+   "stage": 0,
+   "stageNote": "规划：融资方意向，没有具体项目",
+   "facts": [
+    "据 Bloomberg（罗马尼亚媒体转述，12-10），EBRD 正考虑向罗马尼亚储能项目投资“数亿欧元”，同时研究如何支持数据中心项目。",
+    "EBRD 第一副行长 Greg Guyett 表示罗马尼亚可再生能源扩张快，但还没人建储能。"
+   ],
+   "inferences": [
+    "这是融资方表态，不是具体项目；若 EBRD 真的给数据中心融资，会提高罗马尼亚中型 DC 项目的落地率。"
+   ],
+   "opportunity": "低。背景信息。",
+   "priority": "低",
+   "trigger": "EBRD 公布具体数据中心融资",
+   "nextStep": "观察",
+   "verify": [
+    "EBRD 是否公布具体数据中心项目"
+   ],
+   "sources": [
+    {
+     "title": "December 10, 2026 UPDATE — Radio Romania International",
+     "url": "https://rri.ro/en/news-and-current-affairs/newsflash/december-10-2026-id1093079.html"
+    },
+    {
+     "title": "EBRD Weighs Romania Energy Storage and AI Data Center Bets — Emergent（2026-12-10）",
+     "url": "https://emergent.sh/news/ebrd-weighs-romania-energy-storage-ai-data"
+    }
+   ]
+  },
   {
    "id": "2026-11-17-gr-dc-law",
    "label": "B1",

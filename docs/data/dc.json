@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09",
+ "asof": "2026-12-11",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -94,6 +94,14 @@
    "country": "GR",
    "title": "希腊数据中心并网新法生效，线索开始分化",
    "text": "法律 5356/2026 要求每 MW €20 万保函、60% 新可再生能源、营业额门槛和每 MW €2 万地方费，200 MW 以上自带电源项目可优先并网。投机项目会被筛掉；判断希腊 DC 线索时，可以看它是否已交保函、签并网协议。"
+  },
+  {
+   "level": "重要",
+   "date": "2026-12-10",
+   "country": "BG",
+   "ref": "bg-brinell",
+   "title": "保加利亚 Titan 1.05 GW：一期 120 MW，两期均获无需环评",
+   "text": "普罗夫迪夫斯特里亚马工业区（Brinell Compute 背后）一期 120 MW IT、二期 3×310 MW，RIOSV 已决定两期均不需环评；总理称要建欧洲最大 AI 超级工厂，运营方可能是 Crusoe。由 P3 升为 P2，关注普罗夫迪夫—索非亚长途 DCI。"
   }
  ],
  "countries": [
@@ -840,16 +848,16 @@
   {
    "id": "bg-brinell",
    "country": "BG",
-   "name": "Brinell Compute 普罗夫迪夫 Rakovski AI 园区",
-   "owner": "Brinell Compute GmbH（慕尼黑）",
-   "site": "Maritsa 市 Rakovski 工业区",
-   "mw": "未披露（809 公顷，€30 亿）",
-   "stage": 0,
+   "name": "“Titan” 普罗夫迪夫 AI 数据中心（斯特里亚马工业区，Brinell Compute）",
+   "owner": "Industrial Zone Stryama（Sienit Holding）；Brinell Compute 预计接手；运营方可能为 Crusoe 等",
+   "site": "Maritsa / Rakovski 两市 斯特里亚马工业区",
+   "mw": "总 1.05 GW：一期 120 MW IT（原 72 MW），二期 3 × 310 MW",
+   "stage": 1,
    "grade": [
     "A",
     "C"
    ],
-   "opp": "P3",
+   "opp": "P2",
    "need": [
     "DCI",
     "DCA"
@@ -861,23 +869,43 @@
    ],
    "dates": {
     "部长会议批准备忘录": "2026-01-21",
-    "宣布开工": "2026 年秋（报道）"
+    "宣布开工": "2026 年秋（报道）",
+    "RIOSV 一期无需环评": "2026-06",
+    "RIOSV 二期无需环评": "2026-12-01",
+    "总理表态": "2026-12-10"
    },
    "facts": [
+    "Capital（经 Mediapool、Бизнес новините 转述，12-10）报道：普罗夫迪夫附近斯特里亚马工业区（Maritsa、Rakovski 两市）规划数据中心“Titan”，总容量 1.05 GW。",
+    "一期原为 72 MW IT，经地方配电商 Operator Maritsa 供电，11 月的文件把一期提高到 120 MW；二期再加 930 MW，分三栋各 310 MW，另建 400 kV 变电站。",
+    "一期投资建议由斯特里亚马工业区上半年提交，普罗夫迪夫区域环境监察局（RIOSV）6 月决定不需要环评；12-01 RIOSV 又决定二期也不需要环评。",
+    "投资口径：一期约 €20 亿（Mediapool）或 €30 亿（Бизнес новините），全部建成约 €250 亿。",
+    "工业区最终所有人是 Sienit Holding；Brinell Compute 被报道为背后投资方，预计很快接手所有权；Brinell 去年底在保加利亚注册了三家名称含“Titan”的公司。",
+    "Capital 称最终运营方可能不是 Brinell，公开讨论的有美国 Crusoe 和一家未具名的法国公司。",
+    "12-10 总理 Rumen Radev 在索非亚 Powers Summit 上说国际投资者有意在保加利亚建欧洲最大的 AI 超级工厂，政府目标是明年至少引进一家战略投资者。",
     "保加利亚部长会议于 2026-01-21 批准与 Brinell Compute 的谅解备忘录。",
-    "报道称投资 €30 亿、占地约 809 公顷，2026 年秋开工；未披露算力和终端用户。",
     "Brinell 于 2025 年 9 月在慕尼黑注册，注册资本 €25,000。",
     "电网规划在 Rakovski 新建 400/110 kV 变电站。"
    ],
    "infer": [
-    "若落地，需要普罗夫迪夫到索非亚（约 150 km）和到希腊方向的长途 DCI；但发起方资历很浅，可信度是首要问题。"
+    "一期 120 MW 已有环境审批结论，是保加利亚目前最具体的大型 AI 数据中心项目；Crusoe 这类运营方若落地，会需要到索非亚（约 150 km）的大容量长途 DCI，以及往希腊、土耳其方向的出境路由。",
+    "普罗夫迪夫到索非亚的长途光缆主要是 Vivacom、A1 和 CETIN 的网络；项目方很可能向三家采购波长或暗光纤，运营商侧会有扩容需求。"
    ],
-   "why": "体量大但只有备忘录，发起方资本和业绩都很薄，先观察。",
+   "why": "已从备忘录推进到环境审批，总理公开背书，运营方若落定（Crusoe 等）将是东南欧最大的单体 DCI 需求之一；发起方资历和资金仍是风险。",
    "verify": [
-    "是否真的开工、终端用户是谁。",
-    "是否已取得 ESO 接入条件。"
+    "RIOSV 两份“无需环评”决定原文",
+    "ESO 并网条件与 400 kV 变电站进度",
+    "最终运营方是谁（Crusoe？）",
+    "一期开工时间"
    ],
    "src": [
+    {
+     "title": "В село край Пловдив се готви гигафабрика за AI за 25 млрд. евро — Бизнес новините（2026-12-10）",
+     "url": "https://businessnovinite.bg/bg-biznes/v-selo-kraj-plovdiv-se-gotvi-gigafabrika-za-ai-za-25-mlrd-evro-dokade-e-stignal-proekta.html"
+    },
+    {
+     "title": "Радев обяви проект за най-голямата европейска гигафабрика за AI у нас — Mediapool（2026-12-10）",
+     "url": "https://www.mediapool.bg/biznes/radev-obyavi-proekt-za-nai-golyamata-evropeiska-gigafabrika-za-ai-u-nas/"
+    },
     {
      "title": "Cabinet approves memorandum with German company — BTA",
      "url": "https://www.bta.bg/en/news/1048042-cabinet-approves-memorandum-with-german-company-for-digital-infrastructure"
@@ -1611,6 +1639,49 @@
     {
      "title": "Greece's Data Center Boom Is Putting Its Power Grid to the Test — Dnews（2026-12-06）",
      "url": "https://www.dnews.gr/eidhseis/news-in-english/626740/greece-s-data-center-boom-is-putting-its-power-grid-to-the-test"
+    }
+   ]
+  },
+  {
+   "id": "bg-pipeline",
+   "country": "BG",
+   "name": "保加利亚中小型数据中心管线（Targovishte、Lom、Svishtov、Okop）",
+   "owner": "Helios Power、World Energy 5、Multimodal Hypergrid、Renalfa（Campus Tenevo）",
+   "site": "塔尔戈维什特、洛姆、斯维什托夫、扬博尔州 Okop",
+   "mw": "Helios 150 MW IT（一期 80 MW）；Lom 10 MW IT；其余未披露",
+   "stage": 0,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCI"
+   ],
+   "accounts": [
+    "vivacom-bg",
+    "a1-bg",
+    "ppf-bg"
+   ],
+   "dates": {
+    "报道": "2026-12-10"
+   },
+   "facts": [
+    "Helios Power 在塔尔戈维什特规划 150 MW IT，一期 80 MW，仍是概念阶段。",
+    "World Energy 5 在洛姆规划 10 MW IT，分两期各 5 MW。",
+    "Multimodal Hypergrid and Digital Systems 在斯维什托夫规划两栋机房，配燃气发电和电池。",
+    "Renalfa 旗下 Campus Tenevo 在 Okop 投资 €1 亿，未给 MW。"
+   ],
+   "infer": [
+    "多数项目靠近多瑙河或自带电源，离索非亚较远；若落地主要需要到索非亚的长途回传。"
+   ],
+   "why": "数量多但都很早期，作为保加利亚 DC 需求的背景盘。",
+   "verify": [
+    "各项目是否提交环评或 ESO 并网申请"
+   ],
+   "src": [
+    {
+     "title": "В село край Пловдив се готви гигафабрика за AI за 25 млрд. евро — Бизнес новините（2026-12-10）",
+     "url": "https://businessnovinite.bg/bg-biznes/v-selo-kraj-plovdiv-se-gotvi-gigafabrika-za-ai-za-25-mlrd-evro-dokade-e-stignal-proekta.html"
     }
    ]
   }

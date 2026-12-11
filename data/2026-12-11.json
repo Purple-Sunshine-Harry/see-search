@@ -1,0 +1,147 @@
+{
+ "window": {
+  "tz": "Europe/Sofia",
+  "from": "2026-12-09T07:49",
+  "to": "2026-12-11T07:48"
+ },
+ "retrieved": "2026-12-11",
+ "stages": [
+  "规划",
+  "许可",
+  "融资",
+  "采购",
+  "合同",
+  "建设",
+  "验收",
+  "商用"
+ ],
+ "items": [
+  {
+   "id": "1",
+   "title": "保加利亚普罗夫迪夫“Titan”数据中心规划 1.05 GW，一期升至 120 MW IT，两期均获“无需环评”；总理称要建欧洲最大 AI 超级工厂",
+   "entity": "Industrial Zone Stryama（Sienit Holding）· Brinell Compute",
+   "country": "保加利亚",
+   "topic": "数据中心",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "保加利亚财经媒体转述 Capital；RIOSV 决定未读到原文；总理讲话为公开发言",
+   "dates": {
+    "RIOSV 一期决定": "2026-06",
+    "RIOSV 二期决定": "2026-12-01",
+    "报道与总理讲话": "2026-12-10",
+    "检索": "2026-12-11"
+   },
+   "stage": 1,
+   "stageNote": "许可：两期均获环境主管机关“无需环评”决定；未见融资、运营方或开工",
+   "facts": [
+    "Capital（经 Mediapool、Бизнес новините 转述，12-10）报道：普罗夫迪夫附近斯特里亚马工业区（Maritsa、Rakovski 两市）规划数据中心“Titan”，总容量 1.05 GW。",
+    "一期原为 72 MW IT，经地方配电商 Operator Maritsa 供电，11 月的文件把一期提高到 120 MW；二期再加 930 MW，分三栋各 310 MW，另建 400 kV 变电站。",
+    "一期投资建议由斯特里亚马工业区上半年提交，普罗夫迪夫区域环境监察局（RIOSV）6 月决定不需要环评；12-01 RIOSV 又决定二期也不需要环评。",
+    "投资口径：一期约 €20 亿（Mediapool）或 €30 亿（Бизнес новините），全部建成约 €250 亿。",
+    "工业区最终所有人是 Sienit Holding；Brinell Compute 被报道为背后投资方，预计很快接手所有权；Brinell 去年底在保加利亚注册了三家名称含“Titan”的公司。",
+    "Capital 称最终运营方可能不是 Brinell，公开讨论的有美国 Crusoe 和一家未具名的法国公司。",
+    "12-10 总理 Rumen Radev 在索非亚 Powers Summit 上说国际投资者有意在保加利亚建欧洲最大的 AI 超级工厂，政府目标是明年至少引进一家战略投资者。",
+    "报道未提光纤或电信接入。"
+   ],
+   "infer": [
+    "一期 120 MW 已有环境审批结论，是保加利亚目前最具体的大型 AI 数据中心项目；Crusoe 这类运营方若落地，会需要到索非亚（约 150 km）的大容量长途 DCI，以及往希腊、土耳其方向的出境路由。",
+    "普罗夫迪夫到索非亚的长途光缆主要是 Vivacom、A1 和 CETIN 的网络；项目方很可能向三家采购波长或暗光纤，运营商侧会有扩容需求。",
+    "仍有不确定：运营方未定、投资额两种口径、发起方资历浅；阶段只到许可。"
+   ],
+   "opp": "中高。若运营方确定，普罗夫迪夫—索非亚长途 DCI 和出境路由是明确需求，Vivacom、A1、CETIN 都可能受益。",
+   "verify": [
+    "RIOSV 两份“无需环评”决定原文",
+    "ESO 并网条件与 400 kV 变电站进度",
+    "最终运营方是谁（Crusoe？）",
+    "一期开工时间"
+   ],
+   "src": [
+    {
+     "title": "В село край Пловдив се готви гигафабрика за AI за 25 млрд. евро — Бизнес новините（2026-12-10）",
+     "url": "https://businessnovinite.bg/bg-biznes/v-selo-kraj-plovdiv-se-gotvi-gigafabrika-za-ai-za-25-mlrd-evro-dokade-e-stignal-proekta.html"
+    },
+    {
+     "title": "Радев обяви проект за най-голямата европейска гигафабрика за AI у нас — Mediapool（2026-12-10）",
+     "url": "https://www.mediapool.bg/biznes/radev-obyavi-proekt-za-nai-golyamata-evropeiska-gigafabrika-za-ai-u-nas/"
+    },
+    {
+     "title": "Brinell Compute plans 1.05 GW AI data centre in Bulgaria - report — SeeNews（2026-12-10）",
+     "url": "https://seenews.com/news/brinell-compute-plans-1-05-gw-ai-data-centre-in-bulgaria-report-1306550"
+    },
+    {
+     "title": "Инвеститори имат амбиция за най-голямата европейска гигафабрика у нас — Paragraf",
+     "url": "https://paragraf.bg/investitori-imat-ambitsiya-za-naj-golyamata-evropejska-gigafabrika-u-nas/"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "title": "EBRD 考虑向罗马尼亚储能投数亿欧元，并研究支持数据中心项目",
+   "entity": "EBRD",
+   "country": "罗马尼亚",
+   "topic": "数据中心",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "Bloomberg 报道经罗马尼亚媒体转述",
+   "dates": {
+    "报道": "2026-12-10",
+    "检索": "2026-12-11"
+   },
+   "stage": 0,
+   "stageNote": "规划：融资方意向，没有具体项目",
+   "facts": [
+    "据 Bloomberg（罗马尼亚媒体转述，12-10），EBRD 正考虑向罗马尼亚储能项目投资“数亿欧元”，同时研究如何支持数据中心项目。",
+    "EBRD 第一副行长 Greg Guyett 表示罗马尼亚可再生能源扩张快，但还没人建储能。"
+   ],
+   "infer": [
+    "这是融资方表态，不是具体项目；若 EBRD 真的给数据中心融资，会提高罗马尼亚中型 DC 项目的落地率。"
+   ],
+   "opp": "低。背景信息。",
+   "verify": [
+    "EBRD 是否公布具体数据中心项目"
+   ],
+   "src": [
+    {
+     "title": "December 10, 2026 UPDATE — Radio Romania International",
+     "url": "https://rri.ro/en/news-and-current-affairs/newsflash/december-10-2026-id1093079.html"
+    },
+    {
+     "title": "EBRD Weighs Romania Energy Storage and AI Data Center Bets — Emergent（2026-12-10）",
+     "url": "https://emergent.sh/news/ebrd-weighs-romania-energy-storage-ai-data"
+    }
+   ]
+  }
+ ],
+ "before": [],
+ "accounts": {
+  "ote-gr": "无可核实更新",
+  "vodafone-gr": "无可核实更新",
+  "nova-gr": "无可核实更新",
+  "vivacom-bg": "无可核实更新",
+  "a1-bg": "无可核实更新",
+  "ppf-bg": "无可核实更新",
+  "digi-ro": "无可核实更新",
+  "mtc-md": "无可核实更新",
+  "cyta-cy": "无可核实更新"
+ },
+ "boundary": [
+  [
+   "COSMOTE TELEKOM 连续十年获 Ookla 最快移动网络",
+   "品牌奖项"
+  ],
+  [
+   "Moldtelecom 广告物料制作招标（Logos Press）",
+   "非网络采购"
+  ],
+  [
+   "24 Chasa / DBR：Brinell 使德国成为 CEE 绿地投资第一（12-05 前后）",
+   "窗口前的统计报道，并入 #1 背景"
+  ],
+  [
+   "罗马尼亚、保加利亚黑海防务合作（Constanța / Varna 中心）",
+   "非电信"
+  ]
+ ]
+}
