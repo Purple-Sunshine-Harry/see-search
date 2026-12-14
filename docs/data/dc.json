@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-11",
+ "asof": "2026-12-14",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -1472,7 +1472,7 @@
    "name": "Apto × Dromeus「Data Center Olive」Spata 80 MW",
    "owner": "Apto（Dromeus Capital、PIMCO 支持）；项目公司 ΓΚΡΕΚΟ ΜΙ",
    "site": "东阿提卡 Spata（雅典机场 15 分钟内）",
-   "mw": "最高用电 80 MW；80 MVA 高压变电站",
+   "mw": "IT 46 MW；最高用电 80 MW；80 MVA 高压变电站",
    "stage": 1,
    "grade": [
     "C"
@@ -1526,6 +1526,10 @@
     {
      "title": "Greece Plans Three New Data Centers Worth Billions — GreekReporter（2026-11-09）",
      "url": "https://greekreporter.com/2026/11/09/three-new-data-centers-greece/"
+    },
+    {
+     "title": "Data center investment plans in Greece reach up to 2.2 GW — To Vima",
+     "url": "https://www.tovima.com/finance/data-center-investment-plans-in-greece-reach-up-to-2-2-gw/"
     }
    ]
   },

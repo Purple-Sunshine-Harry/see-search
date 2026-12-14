@@ -2143,6 +2143,110 @@
  ],
  "periods": [
   {
+   "id": "2026-12-14",
+   "from": "2026-12-11 07:49",
+   "to": "2026-12-14 07:48",
+   "tz": "Europe/Sofia",
+   "retrieved": "2026-12-14",
+   "report": "https://github.com/Purple-Sunshine-Harry/see-search/blob/main/reports/2026-12-14.md",
+   "note": "窗口跨周末。按客户新闻室、监管机构、本地语种新闻、Moldtelecom 官网与 Logos Press 逐项检索，9 个重点客户均无可核实更新，窗口内没有新的网络、数据中心或海缆动态。DCI 专题仅小幅更新：Apto Spata 补充 IT 容量 46 MW（用电上限 80 MW）。",
+   "accountStatus": {
+    "ote-gr": "none",
+    "vodafone-gr": "none",
+    "nova-gr": "none",
+    "vivacom-bg": "none",
+    "a1-bg": "none",
+    "ppf-bg": "none",
+    "digi-ro": "none",
+    "mtc-md": "none",
+    "cyta-cy": "none"
+   },
+   "accountNotes": {
+    "ote-gr": "无可核实更新",
+    "vodafone-gr": "PPC 光纤合资仍是非约束性条款书，无新进展",
+    "nova-gr": "无可核实更新",
+    "vivacom-bg": "无可核实更新；Titan 项目窗口内无后续报道",
+    "a1-bg": "无可核实更新",
+    "ppf-bg": "Yettel 与 CETIN 均无可核实更新",
+    "digi-ro": "ANCOM 参考接入报价咨询结论尚未发布",
+    "mtc-md": "官网招标栏目与 Logos Press 未见窗口内的新网络类招标；新总经理 2027-01-01 到任",
+    "cyta-cy": "无可核实更新；CADMOS-2 仍预计 2027 年初投运"
+   },
+   "calendar": [
+    {
+     "date": "2026-12-31",
+     "dateLabel": "2026 年底",
+     "event": "PPC–Vodafone Greece 光纤 JV 媒体预期签约（沿用上期）",
+     "grade": "C",
+     "url": "https://www.businessdaily.gr/epiheiriseis/233933_dei-kai-vodafone-eos-telos-toy-2026-deal-gia-tis-optikes-ines",
+     "account": "vodafone-gr"
+    },
+    {
+     "date": "2027-01-04",
+     "event": "Moldtelecom 4G VoLTE PSTN 设备招标截止 12:00",
+     "grade": "A",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/",
+     "account": "mtc-md"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta RRF 农村光纤项目全覆盖目标",
+     "grade": "C",
+     "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta CADMOS-2（塞浦路斯—黎巴嫩）海缆预计投运",
+     "grade": "C",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-28",
+     "dateLabel": "2027 年初",
+     "event": "拉里萨 792 MW 电厂 FID（融资到位后两个月内，媒体口径）",
+     "grade": "C",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "date": "2027-02-26",
+     "dateLabel": "2027 年 2 月前后",
+     "event": "Cyta 2027 年预算议会全会表决（参照 2026 年 2-26 表决）",
+     "grade": "C",
+     "url": "https://cyprus-mail.com/2026/02/27/cyta-budget-passed-as-firm-forecasts-e450m-in-annual-revenue",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-15",
+     "dateLabel": "2027 年 2 月",
+     "event": "Spata 居民诉数据中心许可案，最高行政法院开庭",
+     "grade": "C",
+     "url": "https://www.arabnews.pk/world/greeces-data-center-boom-angers-locals-near-athens-3007910"
+    }
+   ],
+   "excluded": [
+    [
+     "EETT 2026 开放互联网报告（移动速率对比）",
+     "窗口前发布，零售/质量指标"
+    ],
+    [
+     "AKEP：阿尔巴尼亚宽带市场 2026 年三季度数据",
+     "统计数据，与光传送无直接关系"
+    ],
+    [
+     "Tovima：希腊数据中心投资意向最高 2.2 GW",
+     "窗口前的综述；Apto IT 容量补入 DCI 专题"
+    ],
+    [
+     "PEACE 海缆 12-01 故障，预计 12-10 修复",
+     "窗口前事件，未见涉及东南欧登陆段的后续"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-11",
    "from": "2026-12-09 07:49",
    "to": "2026-12-11 07:48",
