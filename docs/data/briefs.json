@@ -2143,6 +2143,106 @@
  ],
  "periods": [
   {
+   "id": "2026-12-16",
+   "from": "2026-12-14 07:49",
+   "to": "2026-12-16 07:48",
+   "tz": "Europe/Sofia",
+   "retrieved": "2026-12-16",
+   "report": "https://github.com/Purple-Sunshine-Harry/see-search/blob/main/reports/2026-12-16.md",
+   "note": "窗口内 9 个重点客户均无新的可核实动态。补录 1 条：Digi Romania 12-10 签署 €6 亿银团贷款（12-11 交易所公告），上期漏检；12-14 期对 digi-ro 写的“无可核实更新”应以本期为准。没有数据中心或海缆新动态，DCI 专题无改动。",
+   "accountStatus": {
+    "ote-gr": "none",
+    "vodafone-gr": "none",
+    "nova-gr": "none",
+    "vivacom-bg": "none",
+    "a1-bg": "none",
+    "ppf-bg": "none",
+    "digi-ro": "update",
+    "mtc-md": "none",
+    "cyta-cy": "none"
+   },
+   "accountNotes": {
+    "ote-gr": "无可核实更新",
+    "vodafone-gr": "PPC 光纤合资仍是非约束性条款书，无新进展",
+    "nova-gr": "无可核实更新",
+    "vivacom-bg": "无可核实更新",
+    "a1-bg": "无可核实更新",
+    "ppf-bg": "Yettel 与 CETIN 均无可核实更新",
+    "digi-ro": "补录 B1：€6 亿银团贷款（上期漏检）；ANCOM 参考接入报价咨询结论仍未发布",
+    "mtc-md": "官网招标栏目与 Logos Press 未见新的网络类招标",
+    "cyta-cy": "无可核实更新"
+   },
+   "calendar": [
+    {
+     "date": "2026-12-31",
+     "dateLabel": "2026 年底",
+     "event": "PPC–Vodafone Greece 光纤 JV 媒体预期签约（沿用上期）",
+     "grade": "C",
+     "url": "https://www.businessdaily.gr/epiheiriseis/233933_dei-kai-vodafone-eos-telos-toy-2026-deal-gia-tis-optikes-ines",
+     "account": "vodafone-gr"
+    },
+    {
+     "date": "2027-01-04",
+     "event": "Moldtelecom 4G VoLTE PSTN 设备招标截止 12:00",
+     "grade": "A",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/",
+     "account": "mtc-md"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta RRF 农村光纤项目全覆盖目标",
+     "grade": "C",
+     "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta CADMOS-2（塞浦路斯—黎巴嫩）海缆预计投运",
+     "grade": "C",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-28",
+     "dateLabel": "2027 年初",
+     "event": "拉里萨 792 MW 电厂 FID（融资到位后两个月内，媒体口径）",
+     "grade": "C",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "date": "2027-02-26",
+     "dateLabel": "2027 年 2 月前后",
+     "event": "Cyta 2027 年预算议会全会表决（参照 2026 年 2-26 表决）",
+     "grade": "C",
+     "url": "https://cyprus-mail.com/2026/02/27/cyta-budget-passed-as-firm-forecasts-e450m-in-annual-revenue",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-15",
+     "dateLabel": "2027 年 2 月",
+     "event": "Spata 居民诉数据中心许可案，最高行政法院开庭",
+     "grade": "C",
+     "url": "https://www.arabnews.pk/world/greeces-data-center-boom-angers-locals-near-athens-3007910"
+    }
+   ],
+   "excluded": [
+    [
+     "Digi 西班牙 FTTH 网络出售完成（12-09）",
+     "西班牙资产，不在覆盖范围；作为 B1 背景"
+    ],
+    [
+     "DC Atlas 统计：罗马尼亚、希腊、保加利亚运营中数据中心数量与容量",
+     "第三方统计，口径不一"
+    ],
+    [
+     "欧盟提议为摩尔多瓦建政府数据中心（11-14）",
+     "旧闻，已在 DCI 专题 md-govdc"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-14",
    "from": "2026-12-11 07:49",
    "to": "2026-12-14 07:48",
@@ -3068,6 +3168,69 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-10-digi-sfa",
+   "label": "B1",
+   "period": "2026-12-16",
+   "window": "before",
+   "title": "Digi Romania 签署 €6 亿银团贷款（ING 牵头，最高可至 €8.5 亿），以再融资为主，循环额度可用于资本开支",
+   "summary": "12-10 签约、12-11 交易所公告，上期（12-14）漏检。集团同期完成西班牙 FTTH 网络出售。",
+   "entity": "Digi Romania · Digi Communications N.V. · ING Bank",
+   "countries": [
+    "RO"
+   ],
+   "accounts": [
+    "digi-ro"
+   ],
+   "relatedAccounts": [],
+   "topic": "operator",
+   "scenario": "运营商融资 / 资本开支能力",
+   "grades": [
+    "A",
+    "C"
+   ],
+   "gradeNote": "布加勒斯特证券交易所（BVB）上市公司公告为 A；用途细节来自 Economica.net 转述",
+   "dates": {
+    "签约": "2026-12-10",
+    "交易所公告": "2026-12-11",
+    "西班牙 FTTH 出售完成": "2026-12-09",
+    "检索": "2026-12-16"
+   },
+   "stage": 2,
+   "stageNote": "融资：企业层面贷款已签约，未对应具体网络项目",
+   "facts": [
+    "2026-12-10 Digi Romania 与 ING 牵头的银团签署优先级贷款协议，金额 €6 亿，另可追加最多 €2.5 亿（合计最高 €8.5 亿）；母公司 Digi Communications 为初始担保人。",
+    "结构：两笔 4 年 9 个月期定期贷款，主要用于再融资现有贷款和若干双边贷款；一笔 3 年期循环贷款（可延至与定期贷款同期），用于资本开支和营运资金。",
+    "2026-09 末集团借款总额约 €17.8 亿。",
+    "2026-12-09 集团完成出售西班牙 12 个省、覆盖 600 万户的 FTTH 网络，买方为 Macquarie Capital、Aberdeen、Arjun Infrastructure 组成的财团。"
+   ],
+   "inferences": [
+    "这笔融资以再融资为主，只有循环贷款可用于资本开支，不直接对应新的骨干或光传送项目。",
+    "西班牙资产出售加上罗马尼亚再融资，说明集团在降杠杆、拉长债务期限；罗马尼亚网络投资的资金约束有所缓解，但没有公布具体用途。"
+   ],
+   "opportunity": "低。改善 Digi 罗马尼亚的资本开支能力，但没有指向光传送采购。",
+   "priority": "低",
+   "trigger": "Digi 公布 2027 年罗马尼亚资本开支计划或骨干扩容",
+   "nextStep": "关注 2027 年 2 月年报初值中的罗马尼亚资本开支",
+   "verify": [
+    "循环贷款的资本开支用途是否包括骨干网",
+    "2027 年罗马尼亚资本开支指引"
+   ],
+   "sources": [
+    {
+     "title": "DIGI Current Report – Senior Facilities Agreement concluded by Digi Romania — BVB（2026-12-11）",
+     "url": "https://m.bvb.ro/infocont/infocont26/DIGI_20261211081345_DIGI-Current-Report-Senior-Facilities-Agreement-concluded-by.pdf"
+    },
+    {
+     "title": "Digi România atrage 600 de milioane de euro de la un grup de bănci coordonat de ING — Economica.net（2026-12-11）",
+     "url": "https://www.economica.net/?p=1003999"
+    },
+    {
+     "title": "Digi Communications a finalizat vânzarea rețelei de fibră optică din 12 provincii din Spania — Financial Intelligence",
+     "url": "https://financialintelligence.ro/digi-communications-a-finalizat-vanzarea-retelei-de-fibra-optica-din-12-provincii-din-spania/"
+    }
+   ]
+  },
   {
    "id": "2026-12-10-bg-titan",
    "label": "#1",

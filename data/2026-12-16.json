@@ -1,0 +1,96 @@
+{
+ "window": {
+  "tz": "Europe/Sofia",
+  "from": "2026-12-14T07:49",
+  "to": "2026-12-16T07:48"
+ },
+ "retrieved": "2026-12-16",
+ "stages": [
+  "规划",
+  "许可",
+  "融资",
+  "采购",
+  "合同",
+  "建设",
+  "验收",
+  "商用"
+ ],
+ "items": [],
+ "before": [
+  {
+   "id": "B1",
+   "title": "Digi Romania 签署 €6 亿银团贷款（ING 牵头，最高可至 €8.5 亿），以再融资为主，循环额度可用于资本开支",
+   "entity": "Digi Romania · Digi Communications N.V. · ING Bank",
+   "country": "罗马尼亚",
+   "topic": "运营商",
+   "grade": [
+    "A",
+    "C"
+   ],
+   "gradeNote": "布加勒斯特证券交易所（BVB）上市公司公告为 A；用途细节来自 Economica.net 转述",
+   "dates": {
+    "签约": "2026-12-10",
+    "交易所公告": "2026-12-11",
+    "西班牙 FTTH 出售完成": "2026-12-09",
+    "检索": "2026-12-16"
+   },
+   "stage": 2,
+   "stageNote": "融资：企业层面贷款已签约，未对应具体网络项目",
+   "facts": [
+    "2026-12-10 Digi Romania 与 ING 牵头的银团签署优先级贷款协议，金额 €6 亿，另可追加最多 €2.5 亿（合计最高 €8.5 亿）；母公司 Digi Communications 为初始担保人。",
+    "结构：两笔 4 年 9 个月期定期贷款，主要用于再融资现有贷款和若干双边贷款；一笔 3 年期循环贷款（可延至与定期贷款同期），用于资本开支和营运资金。",
+    "2026-09 末集团借款总额约 €17.8 亿。",
+    "2026-12-09 集团完成出售西班牙 12 个省、覆盖 600 万户的 FTTH 网络，买方为 Macquarie Capital、Aberdeen、Arjun Infrastructure 组成的财团。"
+   ],
+   "infer": [
+    "这笔融资以再融资为主，只有循环贷款可用于资本开支，不直接对应新的骨干或光传送项目。",
+    "西班牙资产出售加上罗马尼亚再融资，说明集团在降杠杆、拉长债务期限；罗马尼亚网络投资的资金约束有所缓解，但没有公布具体用途。"
+   ],
+   "opp": "低。改善 Digi 罗马尼亚的资本开支能力，但没有指向光传送采购。",
+   "verify": [
+    "循环贷款的资本开支用途是否包括骨干网",
+    "2027 年罗马尼亚资本开支指引"
+   ],
+   "src": [
+    {
+     "title": "DIGI Current Report – Senior Facilities Agreement concluded by Digi Romania — BVB（2026-12-11）",
+     "url": "https://m.bvb.ro/infocont/infocont26/DIGI_20261211081345_DIGI-Current-Report-Senior-Facilities-Agreement-concluded-by.pdf"
+    },
+    {
+     "title": "Digi România atrage 600 de milioane de euro de la un grup de bănci coordonat de ING — Economica.net（2026-12-11）",
+     "url": "https://www.economica.net/?p=1003999"
+    },
+    {
+     "title": "Digi Communications a finalizat vânzarea rețelei de fibră optică din 12 provincii din Spania — Financial Intelligence",
+     "url": "https://financialintelligence.ro/digi-communications-a-finalizat-vanzarea-retelei-de-fibra-optica-din-12-provincii-din-spania/"
+    }
+   ]
+  }
+ ],
+ "accounts": {
+  "ote-gr": "无可核实更新",
+  "vodafone-gr": "无可核实更新",
+  "nova-gr": "无可核实更新",
+  "vivacom-bg": "无可核实更新",
+  "a1-bg": "无可核实更新",
+  "ppf-bg": "无可核实更新",
+  "digi-ro": "补录 B1",
+  "mtc-md": "无可核实更新",
+  "cyta-cy": "无可核实更新"
+ },
+ "boundary": [
+  [
+   "Digi 西班牙 FTTH 网络出售完成（12-09）",
+   "西班牙资产，不在覆盖范围；作为 B1 背景"
+  ],
+  [
+   "DC Atlas 统计：罗马尼亚、希腊、保加利亚运营中数据中心数量与容量",
+   "第三方统计，口径不一"
+  ],
+  [
+   "欧盟提议为摩尔多瓦建政府数据中心（11-14）",
+   "旧闻，已在 DCI 专题 md-govdc"
+  ]
+ ],
+ "correction": "12-14 期漏检 Digi Romania 银团贷款（12-11 公告），本期补录。"
+}
