@@ -1,0 +1,130 @@
+{
+ "window": {
+  "tz": "Europe/Sofia",
+  "from": "2026-12-16T07:49",
+  "to": "2026-12-18T07:48"
+ },
+ "retrieved": "2026-12-18",
+ "stages": [
+  "规划",
+  "许可",
+  "融资",
+  "采购",
+  "合同",
+  "建设",
+  "验收",
+  "商用"
+ ],
+ "items": [
+  {
+   "id": "1",
+   "title": "Hagag Europe 与 Anan Data Solutions 签 MoU，50/50 合资在罗马尼亚开发数据中心",
+   "entity": "Hagag Europe Development · Anan Data Solutions",
+   "country": "罗马尼亚",
+   "topic": "数据中心",
+   "grade": [
+    "C"
+   ],
+   "gradeNote": "行业与财经媒体报道；未读到 TASE 公告原文",
+   "dates": {
+    "MoU 签署": "2026-12-15",
+    "公告": "2026-12-16",
+    "土地排他协议报道": "2026-09-28",
+    "检索": "2026-12-18"
+   },
+   "stage": 0,
+   "stageNote": "规划：谅解备忘录，尚无许可或融资",
+   "facts": [
+    "特拉维夫上市、总部在布加勒斯特的开发商 Hagag Europe 与以色列数据中心基础设施公司 Anan Data Solutions 签署谅解备忘录，组建各占 50% 的合资方，在罗马尼亚寻找、收购和建设数据中心（12-15 签署，12-16 公告）。",
+    "此前 2026-09 Hagag Europe 已与罗马尼亚南部一块土地的地主签两年排他协议，项目被称为“将成为罗马尼亚最大的数据中心”，交易估值最高 €6,750 万；未披露 MW 和地点细节。"
+   ],
+   "infer": [
+    "Anan 提供数据中心建设和运营能力，Hagag 提供土地和本地开发，合资很可能先推进南部那块地；容量和电力接入仍不明。"
+   ],
+   "opp": "低。早期，先列入观察。",
+   "verify": [
+    "南部地块的具体位置与规模",
+    "Anan 的投入方式"
+   ],
+   "src": [
+    {
+     "title": "Hagag Europe, Anan Data Solutions sign MoU for data centre partnership in Romania — SeeNews（2026-12-16）",
+     "url": "https://seenews.com/news/hagag-europe-anan-data-solutions-sign-mou-for-data-centre-partnership-in-romania-1306874"
+    },
+    {
+     "title": "Hagag Europe and Anan Data Centers sign memorandum to develop data centers in Romania — Fundz（2026-12-15）",
+     "url": "https://app.fundz.net/agreements/hagag-europe-development-zf-ltd-contract-c16fe4"
+    },
+    {
+     "title": "Hagag achiziționează un proiect care urmează să devină cel mai mare centru de date din România — Economedia（2026-09-28）",
+     "url": "https://economedia.ro/?p=374290"
+    }
+   ]
+  }
+ ],
+ "before": [
+  {
+   "id": "B1",
+   "title": "罗马尼亚雷希察数据中心项目终止：电力、光纤、供水三项均未落实，Orange Business 不愿出资建光纤",
+   "entity": "Reșița Data Infrastructure · Orange Business · Transelectrica",
+   "country": "罗马尼亚",
+   "topic": "风险",
+   "grade": [
+    "B"
+   ],
+   "gradeNote": "行业媒体直接采访开发商创始人",
+   "dates": {
+    "报道": "2026-12-11",
+    "供水公司答复": "2026-12-04",
+    "检索": "2026-12-18"
+   },
+   "stage": 0,
+   "stageNote": "规划阶段即终止",
+   "facts": [
+    "开发商 Reșița Data Infrastructure 宣布终止罗马尼亚西部雷希察的数据中心项目；场地约 3 万平方米，紧邻一座 400/220/110 kV 变电站。",
+    "失败原因是电力、光纤和供水三项都落实不了：地块没有分配电网容量也没有并网许可（ATR），Transelectrica 无意投资所需工程；Orange Business 做过光纤勘测，但表示不打算出资建设；区域供水公司 AquaCaraș 12-04 书面答复不会把公网延伸到该区域。",
+    "创始人 Marius Hudișteanu：没有电力、光纤和水，项目无法继续。"
+   ],
+   "infer": [
+    "布加勒斯特以外的罗马尼亚数据中心项目，光纤接入同样是硬约束；运营商不愿为单个项目承担长途或接入资本开支。",
+    "对销售的含义：项目方自己承担光纤建设、或由数据中心开发商与运营商分摊的模式，会是罗马尼亚二三线城市 DCI 机会的前提。"
+   ],
+   "opp": "低（负面信号，供判断其他罗马尼亚项目参考）。",
+   "verify": [
+    "Orange Business 光纤勘测的距离与报价"
+   ],
+   "src": [
+    {
+     "title": "Data center project in Reșița, Romania, canceled — DCD（2026-12-11）",
+     "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/"
+    }
+   ]
+  }
+ ],
+ "accounts": {
+  "ote-gr": "无可核实更新",
+  "vodafone-gr": "无可核实更新",
+  "nova-gr": "无可核实更新",
+  "vivacom-bg": "无可核实更新",
+  "a1-bg": "无可核实更新",
+  "ppf-bg": "无可核实更新",
+  "digi-ro": "无可核实更新",
+  "mtc-md": "无可核实更新",
+  "cyta-cy": "无可核实更新"
+ },
+ "boundary": [
+  [
+   "OTE 例行回购股份公告",
+   "非网络"
+  ],
+  [
+   "希腊 FTTH 覆盖 65% 的统计报道",
+   "窗口前，市场统计"
+  ],
+  [
+   "Greece's data-centre pipeline（Serbia Energy，12-14）",
+   "窗口前的综述，无新项目"
+  ]
+ ],
+ "correction": "12-14 期漏检 DCD 12-11 雷希察项目终止报道，本期补录。"
+}

@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-14",
+ "asof": "2026-12-18",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -102,6 +102,14 @@
    "ref": "bg-brinell",
    "title": "保加利亚 Titan 1.05 GW：一期 120 MW，两期均获无需环评",
    "text": "普罗夫迪夫斯特里亚马工业区（Brinell Compute 背后）一期 120 MW IT、二期 3×310 MW，RIOSV 已决定两期均不需环评；总理称要建欧洲最大 AI 超级工厂，运营方可能是 Crusoe。由 P3 升为 P2，关注普罗夫迪夫—索非亚长途 DCI。"
+  },
+  {
+   "level": "关注",
+   "date": "2026-12-11",
+   "country": "RO",
+   "ref": "ro-pipeline",
+   "title": "罗马尼亚雷希察数据中心因光纤、电力、供水落实不了而终止",
+   "text": "紧邻 400 kV 变电站的项目仍然失败：Transelectrica 和 Orange Business 都不愿为单个项目出资。布加勒斯特以外的项目要先看光纤接入由谁出钱。"
   }
  ],
  "countries": [
@@ -1084,7 +1092,8 @@
    "facts": [
     "S+B Gruppe 获准在布加勒斯特北部建 12 MW（IT 6.7 MW）Tier III 数据中心 NIMB。",
     "DriverAI 计划在克卢日县建 80 MW，分四期各 20 MW；该公司没有数据中心建设记录。",
-    "Sany International 在蒂米什瓦拉计划 70 MW；Portland Trust 在布加勒斯特建 20 MW。"
+    "Sany International 在蒂米什瓦拉计划 70 MW；Portland Trust 在布加勒斯特建 20 MW。",
+    "2026-12-11 DCD：雷希察项目（紧邻 400 kV 变电站）因电力、光纤、供水均未落实而终止，Orange Business 不愿出资建光纤。"
    ],
    "infer": [
     "布加勒斯特新园区需要运营商入驻和城域 DCI；克卢日、蒂米什瓦拉项目若落地，需要到布加勒斯特和西向（布达佩斯）的长途互联。"
@@ -1105,6 +1114,10 @@
     {
      "title": "DriverAI plans 80 MW Quantum AI data center in Cluj — Baxtel",
      "url": "https://baxtel.com/news/driverai-plans-80-mw-quantum-ai-data-center-in-cluj-romania"
+    },
+    {
+     "title": "Data center project in Reșița, Romania, canceled — DCD（2026-12-11）",
+     "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/"
     }
    ]
   },
@@ -1686,6 +1699,56 @@
     {
      "title": "В село край Пловдив се готви гигафабрика за AI за 25 млрд. евро — Бизнес новините（2026-12-10）",
      "url": "https://businessnovinite.bg/bg-biznes/v-selo-kraj-plovdiv-se-gotvi-gigafabrika-za-ai-za-25-mlrd-evro-dokade-e-stignal-proekta.html"
+    }
+   ]
+  },
+  {
+   "id": "ro-hagag",
+   "country": "RO",
+   "name": "Hagag Europe × Anan 罗马尼亚数据中心合资（南部地块）",
+   "owner": "Hagag Europe Development、Anan Data Solutions（各 50%）",
+   "site": "罗马尼亚南部（未披露）",
+   "mw": "未披露",
+   "stage": 0,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCI"
+   ],
+   "accounts": [
+    "digi-ro"
+   ],
+   "dates": {
+    "土地排他协议": "2026-09",
+    "MoU": "2026-12-15"
+   },
+   "facts": [
+    "特拉维夫上市、总部在布加勒斯特的开发商 Hagag Europe 与以色列数据中心基础设施公司 Anan Data Solutions 签署谅解备忘录，组建各占 50% 的合资方，在罗马尼亚寻找、收购和建设数据中心（12-15 签署，12-16 公告）。",
+    "此前 2026-09 Hagag Europe 已与罗马尼亚南部一块土地的地主签两年排他协议，项目被称为“将成为罗马尼亚最大的数据中心”，交易估值最高 €6,750 万；未披露 MW 和地点细节。"
+   ],
+   "infer": [
+    "Anan 提供数据中心建设和运营能力，Hagag 提供土地和本地开发，合资很可能先推进南部那块地；容量和电力接入仍不明。"
+   ],
+   "why": "开发商有土地和资金，但容量、电力和光纤都未落实；雷希察案例说明这些是硬约束。",
+   "verify": [
+    "地点与 MW",
+    "Transelectrica 并网申请",
+    "光纤接入方"
+   ],
+   "src": [
+    {
+     "title": "Hagag Europe, Anan Data Solutions sign MoU for data centre partnership in Romania — SeeNews（2026-12-16）",
+     "url": "https://seenews.com/news/hagag-europe-anan-data-solutions-sign-mou-for-data-centre-partnership-in-romania-1306874"
+    },
+    {
+     "title": "Hagag Europe and Anan Data Centers sign memorandum to develop data centers in Romania — Fundz（2026-12-15）",
+     "url": "https://app.fundz.net/agreements/hagag-europe-development-zf-ltd-contract-c16fe4"
+    },
+    {
+     "title": "Hagag achiziționează un proiect care urmează să devină cel mai mare centru de date din România — Economedia（2026-09-28）",
+     "url": "https://economedia.ro/?p=374290"
     }
    ]
   }
