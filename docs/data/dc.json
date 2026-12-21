@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-21",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -110,6 +110,21 @@
    "ref": "ro-pipeline",
    "title": "罗马尼亚雷希察数据中心因光纤、电力、供水落实不了而终止",
    "text": "紧邻 400 kV 变电站的项目仍然失败：Transelectrica 和 Orange Business 都不愿为单个项目出资。布加勒斯特以外的项目要先看光纤接入由谁出钱。"
+  },
+  {
+   "level": "重要",
+   "date": "2026-12-18",
+   "country": "GR",
+   "title": "IPTO 接入容量地图：阿提卡近零，中希腊 400 kV 约 950 MW、西马其顿约 700 MW",
+   "text": "新的大型数据中心会被推离雅典，落到中希腊和西马其顿，长途 DCI 和到雅典 IX/海缆登陆站的波长需求随之增加。地图按月更新。"
+  },
+  {
+   "level": "关注",
+   "date": "2026-12-18",
+   "country": "BG",
+   "ref": "bg-kozloduy",
+   "title": "科兹洛杜伊 1 GW 数据中心启动规划变更",
+   "text": "仅市议会启动规划程序；开发商、融资和电网接入均未确认，P3 观察。"
   }
  ],
  "countries": [
@@ -1749,6 +1764,50 @@
     {
      "title": "Hagag achiziționează un proiect care urmează să devină cel mai mare centru de date din România — Economedia（2026-09-28）",
      "url": "https://economedia.ro/?p=374290"
+    }
+   ]
+  },
+  {
+   "id": "bg-kozloduy",
+   "country": "BG",
+   "name": "科兹洛杜伊核电站旁数据中心与储能综合项目",
+   "owner": "未具名开发商（股东含前能源部长）",
+   "site": "科兹洛杜伊市 Harlets 村附近约 100 公顷",
+   "mw": "1,000 MW 数据中心 + 最多 11 GWh 储能",
+   "stage": 1,
+   "grade": [
+    "C"
+   ],
+   "opp": "P3",
+   "need": [
+    "DCI"
+   ],
+   "accounts": [
+    "vivacom-bg",
+    "a1-bg",
+    "ppf-bg"
+   ],
+   "dates": {
+    "市议会启动规划变更": "2026-12-18"
+   },
+   "facts": [
+    "科兹洛杜伊市议会 12-18（周五）表决，启动修改发展规划，用于科兹洛杜伊核电站旁一个储能加数据中心综合项目；一周前曾因不足法定人数未能表决。",
+    "项目：最多 11 GWh 电池储能、1,000 MW 数据中心，位于 Harlets 村附近约 100 公顷；总投资 €120 亿（储能约 €20 亿，数据中心约 €100 亿）。",
+    "表决只是启动规划变更，不是建设许可；仍需咨询核监管机构和核电站。开发商股东和管理层包括前能源部长，名称未披露；融资未确认；未提电网接入协议。"
+   ],
+   "infer": [
+    "规模和融资都还很不确定，属于早期线索；但地点在保加利亚西北部，远离索非亚，若推进会需要到索非亚和到罗马尼亚方向的长途链路。"
+   ],
+   "why": "体量大但开发商、融资、电网接入都未确认，仅启动规划变更。",
+   "verify": [
+    "开发商名称",
+    "ESO 接入意见",
+    "融资"
+   ],
+   "src": [
+    {
+     "title": "Bulgaria's Kozloduy council opens plan change for €12 billion storage and data centre — Serbia Energy（2026-12-20）",
+     "url": "https://serbia-energy.eu/bulgarias-kozloduy-council-opens-plan-change-for-e12-billion-storage-and-data-centre/"
     }
    ]
   }

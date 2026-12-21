@@ -2143,6 +2143,110 @@
  ],
  "periods": [
   {
+   "id": "2026-12-21",
+   "from": "2026-12-18 07:49",
+   "to": "2026-12-21 07:48",
+   "tz": "Europe/Sofia",
+   "retrieved": "2026-12-21",
+   "report": "https://github.com/Purple-Sunshine-Harry/see-search/blob/main/reports/2026-12-21.md",
+   "note": "窗口内 3 条：IPTO 高压接入容量地图（阿提卡余量近零）；科兹洛杜伊 1 GW 数据中心规划变更启动；保加利亚农村骨干网项目报告完成（A1/Vivacom/CETIN）。补录 1 条：Vodafone 希腊年终媒体会（12-18 07:00 发布，早于上期窗口终点，上期漏收）。PPC–Vodafone 合资“年底签约”预期改为“1 月底完成尽调”。已查 OTE 和 DIGI 交易所公告，窗口内无新公告。",
+   "accountStatus": {
+    "ote-gr": "none",
+    "vodafone-gr": "update",
+    "nova-gr": "none",
+    "vivacom-bg": "update",
+    "a1-bg": "update",
+    "ppf-bg": "update",
+    "digi-ro": "none",
+    "mtc-md": "none",
+    "cyta-cy": "none"
+   },
+   "accountNotes": {
+    "ote-gr": "无可核实更新；雅典交易所窗口内无网络相关公告",
+    "vodafone-gr": "补录年终媒体会：PPC 合资尽调 1 月底完成；海缆投资约 €1 亿",
+    "nova-gr": "无可核实更新",
+    "vivacom-bg": "农村骨干网项目（东北、东南）报告完成",
+    "a1-bg": "农村骨干网项目（西北、北中）报告完成",
+    "ppf-bg": "CETIN：农村骨干网项目（西南、南中）报告完成；Yettel 无可核实更新",
+    "digi-ro": "无可核实更新；布加勒斯特交易所 12-10 至 12-19 仅有 12-11 银团贷款公告",
+    "mtc-md": "无可核实更新；12-14 移动站址维护招标属非传输类，不收录",
+    "cyta-cy": "无可核实更新；2027 年预算法尚未见表决"
+   },
+   "calendar": [
+    {
+     "date": "2027-01-04",
+     "event": "Moldtelecom 4G VoLTE PSTN 设备招标截止 12:00",
+     "grade": "A",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/",
+     "account": "mtc-md"
+    },
+    {
+     "date": "2027-01-31",
+     "dateLabel": "2027 年 1 月底",
+     "event": "PPC–Vodafone 希腊光纤合资尽调预计完成（CEO 表述）",
+     "grade": "B",
+     "url": "https://www.ot.gr/2026/12/18/epixeiriseis/tilepikoinonies/vodafone-dei-eos-to-telos-ianouariou-to-due-diligence-gia-tin-koini-etaireia-optikon-inon",
+     "account": "vodafone-gr"
+    },
+    {
+     "date": "2027-02-15",
+     "dateLabel": "2027 年 2 月",
+     "event": "Spata 居民诉数据中心许可案，最高行政法院开庭",
+     "grade": "C",
+     "url": "https://www.arabnews.pk/world/greeces-data-center-boom-angers-locals-near-athens-3007910"
+    },
+    {
+     "date": "2027-02-26",
+     "dateLabel": "2027 年 2 月前后",
+     "event": "Cyta 2027 年预算议会全会表决（参照 2026 年 2-26 表决）",
+     "grade": "C",
+     "url": "https://cyprus-mail.com/2026/02/27/cyta-budget-passed-as-firm-forecasts-e450m-in-annual-revenue",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-28",
+     "dateLabel": "2027 年初",
+     "event": "拉里萨 792 MW 电厂 FID（融资到位后两个月内，媒体口径）",
+     "grade": "C",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta RRF 农村光纤项目全覆盖目标",
+     "grade": "C",
+     "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta CADMOS-2（塞浦路斯—黎巴嫩）海缆预计投运",
+     "grade": "C",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/",
+     "account": "cyta-cy"
+    }
+   ],
+   "excluded": [
+    [
+     "DCD 12-18 Titan 1.05 GW 报道",
+     "12-11 期已收录"
+    ],
+    [
+     "Moldtelecom 移动站址维护与垂直度检测招标（Logos Press 12-14）",
+     "窗口前，非传输类"
+    ],
+    [
+     "罗马尼亚 Mischii AI 数据中心刑事调查（12-09）",
+     "窗口前；涉及欺诈调查，非网络机会"
+    ],
+    [
+     "EETT 频谱拍卖程序调整报道",
+     "无确切发布日期，未能核实在窗口内"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-18",
    "from": "2026-12-16 07:49",
    "to": "2026-12-18 07:48",
@@ -3268,6 +3372,229 @@
   }
  ],
  "items": [
+  {
+   "period": "2026-12-21",
+   "window": "in",
+   "accounts": [],
+   "relatedAccounts": [
+    "ote-gr",
+    "vodafone-gr",
+    "nova-gr"
+   ],
+   "id": "2026-12-18-gr-ipto-maps",
+   "label": "#1",
+   "title": "IPTO 发布高压接入容量地图：阿提卡余量近零，中希腊和西马其顿各有数百 MW",
+   "summary": "12-18 发布（数据截至 12-10）。中希腊 400 kV 约 950 MW，西马其顿 400 kV 约 700 MW；大型数据中心将被推离雅典，长途 DCI 需求随之增加。",
+   "entity": "IPTO（ΑΔΜΗΕ）",
+   "countries": [
+    "GR"
+   ],
+   "topic": "policy",
+   "scenario": "数据中心选址 / 长途 DCI",
+   "grades": [
+    "B"
+   ],
+   "gradeNote": "媒体转述 IPTO 官方地图；未读到 IPTO 原始页面",
+   "dates": {
+    "地图发布": "2026-12-18",
+    "数据截至": "2026-12-10",
+    "报道": "2026-12-19",
+    "检索": "2026-12-21"
+   },
+   "stage": 0,
+   "stageNote": "规划：电网容量信息发布，不对应具体项目",
+   "facts": [
+    "希腊输电运营商 IPTO（ΑΔΜΗΕ）12-18 发布新的高压用户可接入容量地图（数据截至 12-10），针对申请接入输电网的大用户，与数据中心选址直接相关。",
+    "中希腊：400 kV 约 950 MW、150 kV 约 160 MW；西马其顿：400 kV 约 700 MW、150 kV 约 170 MW；阿提卡余量接近零。",
+    "IPTO 说明：两个电压等级的容量不能相加；发出接入报价前仍要逐项评估，超过 200 MW 的项目需专项研究；地图不含灵活接入；有重大变化时按月更新。"
+   ],
+   "inferences": [
+    "雅典周边（阿提卡）已基本没有新接入余量，新的大型数据中心会被推向中希腊（如 Phthiotis 的 HermesNode）和西马其顿（如 PPC 在 Kozani 的项目）。",
+    "这些站点离雅典的 IX 和海缆登陆站较远，需要新的长途 DCI 或波长；OTE、Vodafone、NOVA 和 PPC FiberGrid 都可能是线路提供方。"
+   ],
+   "opportunity": "中。用来判断希腊新数据中心落在哪里，从而判断长途 DCI 线路需求。",
+   "priority": "中",
+   "trigger": "中希腊或西马其顿项目拿到 IPTO 接入报价",
+   "nextStep": "把中希腊和西马其顿项目与 OTE/Vodafone/NOVA 长途路由对照",
+   "verify": [
+    "IPTO 原始地图页面",
+    "地图按月更新的数值变化"
+   ],
+   "sources": [
+    {
+     "title": "Greece's Power Grid Maps Reveal Where New Data Centers Could Connect — GreekReporter（2026-12-19）",
+     "url": "https://greekreporter.com/2026/12/19/greece-power-grid-data-centers-capacity/"
+    }
+   ]
+  },
+  {
+   "period": "2026-12-21",
+   "window": "in",
+   "accounts": [],
+   "relatedAccounts": [
+    "vivacom-bg",
+    "a1-bg",
+    "ppf-bg"
+   ],
+   "id": "2026-12-18-bg-kozloduy",
+   "label": "#2",
+   "title": "科兹洛杜伊市议会启动规划变更：核电站旁 1 GW 数据中心加 11 GWh 储能，宣称 €120 亿",
+   "summary": "12-18 议会表决，仅启动规划变更，不是建设许可；开发商名称和融资均未确认。",
+   "entity": "科兹洛杜伊市议会 · 未具名开发商",
+   "countries": [
+    "BG"
+   ],
+   "topic": "market",
+   "scenario": "数据中心 / DCI",
+   "grades": [
+    "C"
+   ],
+   "gradeNote": "地区能源媒体转述保加利亚媒体；未读到市议会决议原文",
+   "dates": {
+    "市议会表决": "2026-12-18",
+    "报道": "2026-12-20",
+    "检索": "2026-12-21"
+   },
+   "stage": 1,
+   "stageNote": "许可：规划变更程序刚启动，尚无建设许可",
+   "facts": [
+    "科兹洛杜伊市议会 12-18（周五）表决，启动修改发展规划，用于科兹洛杜伊核电站旁一个储能加数据中心综合项目；一周前曾因不足法定人数未能表决。",
+    "项目：最多 11 GWh 电池储能、1,000 MW 数据中心，位于 Harlets 村附近约 100 公顷；总投资 €120 亿（储能约 €20 亿，数据中心约 €100 亿）。",
+    "表决只是启动规划变更，不是建设许可；仍需咨询核监管机构和核电站。开发商股东和管理层包括前能源部长，名称未披露；融资未确认；未提电网接入协议。"
+   ],
+   "inferences": [
+    "规模和融资都还很不确定，属于早期线索；但地点在保加利亚西北部，远离索非亚，若推进会需要到索非亚和到罗马尼亚方向的长途链路。"
+   ],
+   "opportunity": "低。先列入观察。",
+   "priority": "低",
+   "trigger": "开发商公开、ESO 接入意见或融资确认",
+   "nextStep": "DCI 专题新增 bg-kozloduy（P3）",
+   "verify": [
+    "开发商名称与股东",
+    "ESO 是否已出具接入意见",
+    "市议会决议原文"
+   ],
+   "sources": [
+    {
+     "title": "Bulgaria's Kozloduy council opens plan change for €12 billion storage and data centre — Serbia Energy（2026-12-20）",
+     "url": "https://serbia-energy.eu/bulgarias-kozloduy-council-opens-plan-change-for-e12-billion-storage-and-data-centre/"
+    }
+   ]
+  },
+  {
+   "period": "2026-12-21",
+   "window": "in",
+   "accounts": [
+    "vivacom-bg",
+    "a1-bg",
+    "ppf-bg"
+   ],
+   "relatedAccounts": [],
+   "id": "2026-12-20-bg-rural-backbone",
+   "label": "#3",
+   "title": "保加利亚 €2.3 亿农村骨干网项目报告完成；BABTO、Telekabel 向欧委会投诉",
+   "summary": "A1、Vivacom、CETIN 三家承建，部里称已核验并超额完成；入户不在资助范围；欧委会正在审查中小运营商投诉。",
+   "entity": "A1 Bulgaria · Vivacom · CETIN Bulgaria · 交通通信部",
+   "countries": [
+    "BG"
+   ],
+   "topic": "network",
+   "scenario": "骨干传输 / 公共资金",
+   "grades": [
+    "C"
+   ],
+   "gradeNote": "地方媒体，引述部里和 Mediapool 核查；未读到部里公告原文",
+   "dates": {
+    "报道": "2026-12-20",
+    "合同签订": "2025-06-10",
+    "检索": "2026-12-21"
+   },
+   "stage": 6,
+   "stageNote": "验收：部里称报告已核验；未见正式验收日期",
+   "facts": [
+    "保加利亚复苏计划下约 €2.3 亿的农村骨干网项目已报告完成：A1 Bulgaria、Vivacom 和 CETIN Bulgaria 三家承建方与交通通信部均称完成；部里称财务和技术报告已核验，部分指标接近超额一倍。",
+    "部里称约 603,760 人“具备潜在”高速接入条件；公共资金只建骨干传输网，不建入户；入户由运营商按商业决策决定。部分村庄不在项目范围内。",
+    "中小运营商协会 BABTO 称未被允许参与程序，已向欧盟委员会投诉，尚无最终答复；Telekabel 另行投诉，欧委会已启动审查并与该公司会面。",
+    "（背景）合同 2025-06 签订：A1 负责西北和北中部，Vivacom 负责东北和东南，CETIN 负责西南和南中部。"
+   ],
+   "inferences": [
+    "骨干网交付后，三家的下一步投入会转向接入和城域汇聚；欧委会审查如果导致开放接入义务，可能带来批发侧的容量需求。"
+   ],
+   "opportunity": "低到中。骨干网已建完，直接设备机会有限；关注欧委会审查结论和后续接入投入。",
+   "priority": "低",
+   "trigger": "欧委会对 BABTO/Telekabel 投诉的结论",
+   "nextStep": "查交通通信部原始公告和各段公里数",
+   "verify": [
+    "交通通信部公告原文与正式验收日期",
+    "各家实际建成公里数"
+   ],
+   "sources": [
+    {
+     "title": "Инфраструктура за 230 млн. евро не гарантира интернет до всяко селско домакинство — Ruse.news（2026-12-20）",
+     "url": "https://ruse.news/index.php/2026/12/20/infrastruktura-za-230-mln-evro-ne-garantira-internet-do-vsyako-selsko-domakinstvo/"
+    },
+    {
+     "title": "Мобилните оператори получиха 400 млн. лв. за \"цифров поход\" към селата — Mediapool（2025-06）",
+     "url": "https://www.mediapool.bg/biznes/mobilnite-operatori-poluchiha-400-mln-lv-za-tsifrov-pohod-kam-selata/"
+    }
+   ]
+  },
+  {
+   "period": "2026-12-21",
+   "window": "before",
+   "accounts": [
+    "vodafone-gr"
+   ],
+   "relatedAccounts": [],
+   "id": "2026-12-18-vfgr-briefing",
+   "label": "B1",
+   "title": "Vodafone 希腊年终媒体会：PPC 光纤合资尽调 1 月底完成；海缆投资约 €1 亿",
+   "summary": "ot.gr、capital.gr 12-18 早于窗口 1 小时内发布，上期未收录。合资尚未签最终协议；Vodafone 为过境客户投资海缆约 €1 亿。",
+   "entity": "Vodafone Greece · PPC（ΔΕΗ FiberGrid）",
+   "countries": [
+    "GR"
+   ],
+   "topic": "operator",
+   "scenario": "光纤合资 / 海缆 / 回传",
+   "grades": [
+    "B"
+   ],
+   "gradeNote": "财经媒体报道 CEO 公开发言",
+   "dates": {
+    "报道": "2026-12-18",
+    "尽调预计完成": "2027-01-31",
+    "检索": "2026-12-21"
+   },
+   "stage": 0,
+   "stageNote": "合资仍在规划：框架协议后尽调，最终协议和监管审批均未完成",
+   "facts": [
+    "Vodafone 希腊 CEO Achilleas Kanaris 在年终媒体会上表示：与 PPC 的光纤合资尽调预计 2027 年 1 月底完成，之后进入下一阶段（这是他的预期）。",
+    "Fiber2All 光纤计划总投资 €9.5 亿，目标 2027 年完成，覆盖 70 万户和企业；海缆投资约 €1 亿；门店翻新约 €1,500 万。",
+    "外国客户对经希腊通往非洲和欧洲的海缆路由有需求；5G 覆盖约 97%，SA 已在雅典、塞萨洛尼基、帕特雷上线；频谱拍卖仍是主要监管议题。"
+   ],
+   "inferences": [
+    "PPC 合资的最终协议很可能推迟到 2027 年 2 月以后，原先“2026 年底签约”的预期落空。",
+    "约 €1 亿海缆投资加上经希腊过境的外国客户需求，意味着 Vodafone 希腊会有登陆站到雅典的陆地回传和波长需求；具体是哪条海缆未披露。"
+   ],
+   "opportunity": "中。海缆登陆到雅典的回传和过境波长是可跟进的切入点。",
+   "priority": "中",
+   "trigger": "合资最终协议签署；海缆项目名称公布",
+   "nextStep": "确认 €1 亿海缆投资对应的系统和登陆站",
+   "verify": [
+    "€1 亿海缆投资对应哪条系统",
+    "“已签署”表述是否指框架协议"
+   ],
+   "sources": [
+    {
+     "title": "Vodafone – ΔΕΗ: Έως το τέλος Ιανουαρίου το due diligence για την κοινή εταιρεία οπτικών ινών — ot.gr（2026-12-18 07:00）",
+     "url": "https://www.ot.gr/2026/12/18/epixeiriseis/tilepikoinonies/vodafone-dei-eos-to-telos-ianouariou-to-due-diligence-gia-tin-koini-etaireia-optikon-inon"
+    },
+    {
+     "title": "Α. Κανάρης (Vodafone): Οι βολές κατά Starlink… — capital.gr（2026-12-18 07:30）",
+     "url": "https://www.capital.gr/epixeiriseis/4036851/a-kanaris-vodafone-oi-boles-kata-starlink-gia-athemito-antagonismo-kai-o-4os-paiktis-stin-kiniti-tilefonia/"
+    }
+   ]
+  },
   {
    "id": "2026-12-16-ro-hagag-anan",
    "label": "#1",
