@@ -2143,6 +2143,106 @@
  ],
  "periods": [
   {
+   "id": "2026-12-23",
+   "from": "2026-12-21 07:49",
+   "to": "2026-12-23 07:48",
+   "tz": "Europe/Sofia",
+   "retrieved": "2026-12-23",
+   "report": "https://github.com/Purple-Sunshine-Harry/see-search/blob/main/reports/2026-12-23.md",
+   "note": "窗口内 9 个重点客户均无可核实的网络类更新（已查 OTE、DIGI 交易所公告和 Moldtelecom 招标）。补录 1 条并更正：Cyta 2027 预算已于 12-10 在议会全会通过（39:4），12-09 期和 12-19 提醒中“2027 年 2 月左右表决”“尚未表决”的判断有误。另补正 12-21 期 Vodafone 希腊条目：媒体会日期为 12-17，CEO 预告 2027 年在希腊有收购和新增海缆投资。",
+   "accountStatus": {
+    "ote-gr": "none",
+    "vodafone-gr": "none",
+    "nova-gr": "none",
+    "vivacom-bg": "none",
+    "a1-bg": "none",
+    "ppf-bg": "none",
+    "digi-ro": "none",
+    "mtc-md": "none",
+    "cyta-cy": "update"
+   },
+   "accountNotes": {
+    "ote-gr": "无可核实更新",
+    "vodafone-gr": "无新事项；补正 12-21 期条目（媒体会 12-17，预告 2027 年收购和新增海缆投资）",
+    "nova-gr": "无可核实更新",
+    "vivacom-bg": "无网络类更新；与 A1、Yettel 一起和消费者保护委员会就合同条款达成协议（非网络，不收录）",
+    "a1-bg": "无网络类更新",
+    "ppf-bg": "Yettel：同上，非网络；CETIN 无可核实更新",
+    "digi-ro": "无可核实更新",
+    "mtc-md": "无可核实更新",
+    "cyta-cy": "补录：2027 预算 12-10 议会通过（更正此前判断）"
+   },
+   "calendar": [
+    {
+     "date": "2027-01-04",
+     "event": "Moldtelecom 4G VoLTE PSTN 设备招标截止 12:00",
+     "grade": "A",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/",
+     "account": "mtc-md"
+    },
+    {
+     "date": "2027-01-31",
+     "dateLabel": "2027 年 1 月底",
+     "event": "PPC–Vodafone 希腊光纤合资尽调预计完成（CEO 表述）",
+     "grade": "B",
+     "url": "https://www.ot.gr/2026/12/18/epixeiriseis/tilepikoinonies/vodafone-dei-eos-to-telos-ianouariou-to-due-diligence-gia-tin-koini-etaireia-optikon-inon",
+     "account": "vodafone-gr"
+    },
+    {
+     "date": "2027-02-15",
+     "dateLabel": "2027 年 2 月",
+     "event": "Spata 居民诉数据中心许可案，最高行政法院开庭",
+     "grade": "C",
+     "url": "https://www.arabnews.pk/world/greeces-data-center-boom-angers-locals-near-athens-3007910"
+    },
+    {
+     "date": "2027-02-26",
+     "dateLabel": "2027 年 2 月前后",
+     "event": "Cyta 2027 年预算议会全会表决（参照 2026 年 2-26 表决）",
+     "grade": "C",
+     "url": "https://cyprus-mail.com/2026/02/27/cyta-budget-passed-as-firm-forecasts-e450m-in-annual-revenue",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-28",
+     "dateLabel": "2027 年初",
+     "event": "拉里萨 792 MW 电厂 FID（融资到位后两个月内，媒体口径）",
+     "grade": "C",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta RRF 农村光纤项目全覆盖目标",
+     "grade": "C",
+     "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta CADMOS-2（塞浦路斯—黎巴嫩）海缆预计投运",
+     "grade": "C",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/",
+     "account": "cyta-cy"
+    }
+   ],
+   "excluded": [
+    [
+     "A1、Vivacom、Yettel 与保加利亚消费者保护委员会达成合同条款协议（12-21）",
+     "消费者权益，非网络"
+    ],
+    [
+     "ResearchAndMarkets 希腊托管市场报告（12-22）",
+     "付费市场报告推广稿，无新项目"
+    ],
+    [
+     "Vodafone–PPC 合资科普稿（GizChina 12-21）",
+     "无新事实"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-21",
    "from": "2026-12-18 07:49",
    "to": "2026-12-21 07:48",
@@ -3373,6 +3473,62 @@
  ],
  "items": [
   {
+   "id": "2026-12-10-cyta-2027-budget-passed",
+   "label": "B1",
+   "period": "2026-12-23",
+   "window": "before",
+   "title": "塞浦路斯议会 12-10 通过 Cyta 2027 预算（39:4）：资本开支 €1.158 亿；另批 2026 追加 €4,400 万（储能为主）",
+   "summary": "更正：此前判断 2027 预算要到 2027 年 2 月左右表决，实际已于 12-10 通过。网络分项未披露，需看公报刊登的预算法正文。",
+   "entity": "Cyta（ΑΤΗΚ）· 塞浦路斯议会",
+   "countries": [
+    "CY"
+   ],
+   "accounts": [
+    "cyta-cy"
+   ],
+   "relatedAccounts": [],
+   "topic": "operator",
+   "scenario": "资本开支 / 数据中心 / 海缆",
+   "grades": [
+    "B"
+   ],
+   "gradeNote": "主流媒体报道议会全会表决结果；预算法正文尚未读到",
+   "dates": {
+    "议会全会表决": "2026-12-10",
+    "报道": "2026-12-10",
+    "检索": "2026-12-23"
+   },
+   "stage": 2,
+   "stageNote": "融资：2027 预算（含资本开支）获议会批准；尚未见具体采购",
+   "facts": [
+    "塞浦路斯议会全会 2026-12-10 以 39 票赞成、4 票反对通过 Cyta（ΑΤΗΚ）2027 年预算。",
+    "2027 预算：总支出 €6.274 亿，收入 €4.785 亿；支出中资本开支 €1.158 亿、投资 €7,000 万、为第三方代建项目 €1,660 万、不可预见 €1,260 万。",
+    "报道未列出网络、光纤、海缆或数据中心的分项；ALMA 称预测利润由 2025 年 €7,600 万降至 2027 年 €3,500 万，DIKO 归因于市场份额压力和计划中的能源投资。",
+    "同日议会批准 Cyta 2026 年追加拨款 €4,400 万，用于三个项目：两个储能电池项目（Dhekelia 等发电站）和一个地方政府数字服务项目；不涉及网络。"
+   ],
+   "inferences": [
+    "2027 资本开支额度已获批，Cyta 年初的数据中心扩建和 CADMOS-2 相关传输扩容可以按预算进入采购；分项金额要等预算法正文刊登公报后才能看到。"
+   ],
+   "opportunity": "中。2027 年资本开支盘子已定，年初关注 Cyta 招标门户的传输和数据中心类标书。",
+   "priority": "中",
+   "trigger": "2027 预算法刊登公报；Cyta 2027 年第一季度招标",
+   "nextStep": "预算法刊登后摘出网络、海缆、数据中心分项",
+   "verify": [
+    "预算法正文中网络、海缆、数据中心分项",
+    "预算法公报刊登日期与编号"
+   ],
+   "sources": [
+    {
+     "title": "Βουλή: Εγκρίθηκε ο προϋπολογισμός της ΑΤΗΚ για το 2027 — Politis（2026-12-10 16:51）",
+     "url": "https://www.politis.com.cy/oikonomia/cyprus/1082012/boyli-eghkrithike-o-proypologhismos-tis-athk-ghia-to-2027"
+    },
+    {
+     "title": "Η Βουλή ενέκρινε €44 εκατ. για τη Cyta — CyprusNews.eu（2026-12-10）",
+     "url": "https://cyprusnews.eu/business-news/i-vouli-enekrine-e44-ekat-gia-ti-cyta-dyo-erga-gia-to-revma-kai-ena-gia-tous-dimous/"
+    }
+   ]
+  },
+  {
    "period": "2026-12-21",
    "window": "in",
    "accounts": [],
@@ -3563,14 +3719,16 @@
    "dates": {
     "报道": "2026-12-18",
     "尽调预计完成": "2027-01-31",
-    "检索": "2026-12-21"
+    "检索": "2026-12-21",
+    "媒体会": "2026-12-17"
    },
    "stage": 0,
    "stageNote": "合资仍在规划：框架协议后尽调，最终协议和监管审批均未完成",
    "facts": [
     "Vodafone 希腊 CEO Achilleas Kanaris 在年终媒体会上表示：与 PPC 的光纤合资尽调预计 2027 年 1 月底完成，之后进入下一阶段（这是他的预期）。",
     "Fiber2All 光纤计划总投资 €9.5 亿，目标 2027 年完成，覆盖 70 万户和企业；海缆投资约 €1 亿；门店翻新约 €1,500 万。",
-    "外国客户对经希腊通往非洲和欧洲的海缆路由有需求；5G 覆盖约 97%，SA 已在雅典、塞萨洛尼基、帕特雷上线；频谱拍卖仍是主要监管议题。"
+    "外国客户对经希腊通往非洲和欧洲的海缆路由有需求；5G 覆盖约 97%，SA 已在雅典、塞萨洛尼基、帕特雷上线；频谱拍卖仍是主要监管议题。",
+    "（12-23 补正）媒体会在 12-17 举行（reporter.gr 12-17 14:43 已报道）；ot.gr 另报道 CEO 预告 2027 年在希腊市场有收购，并在已完成项目之外新增海缆投资。"
    ],
    "inferences": [
     "PPC 合资的最终协议很可能推迟到 2027 年 2 月以后，原先“2026 年底签约”的预期落空。",
@@ -3592,6 +3750,10 @@
     {
      "title": "Α. Κανάρης (Vodafone): Οι βολές κατά Starlink… — capital.gr（2026-12-18 07:30）",
      "url": "https://www.capital.gr/epixeiriseis/4036851/a-kanaris-vodafone-oi-boles-kata-starlink-gia-athemito-antagonismo-kai-o-4os-paiktis-stin-kiniti-tilefonia/"
+    },
+    {
+     "title": "Vodafone – ΔΕΗ: Μέχρι τέλος Ιανουαρίου η συμφωνία για τις οπτικές ίνες — reporter.gr（2026-12-17 14:43）",
+     "url": "https://www.reporter.gr/eidhseis/epicheirhseis/telecommunication-equipment-applications/695269-vodafone-dei-mexri-telos-ianouariou-i-symfonia-gia-tis-optikes-ines"
     }
    ]
   },

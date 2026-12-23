@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-21",
+ "asof": "2026-12-23",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -1276,14 +1276,16 @@
     "签署收购": "2026-07-07",
     "扩建首期": "2027 年初",
     "2027 预算陈述": "2026-11-30",
-    "CADMOS-2 登陆": "2026-12（DCD）"
+    "CADMOS-2 登陆": "2026-12（DCD）",
+    "2027 预算议会通过": "2026-12-10"
    },
    "facts": [
     "Cyta 签约收购 RedMax 在 Latsia 的 RedOne 数据中心：1,300 m² 机房、最多 420 机柜、2 MW 变电站。",
     "Cyta 计划扩建，首期 2027 年初上线，完成后将成为塞浦路斯最大的私营数据中心。",
     "Cyta 2025 年已收购拉纳卡 1 MW 的 LCA1。",
     "Cyta 2027 预算资本开支 €1.158 亿、战略投资 €7,000 万，数据中心列为五大优先之一，含新建和升级数据中心的资金（议会财委会，2026-11-30）。",
-    "CADMOS-2（塞浦路斯—黎巴嫩，250 km）已完成 Pentaskhinos 岸端施工，预计 2027 年初投运。"
+    "CADMOS-2（塞浦路斯—黎巴嫩，250 km）已完成 Pentaskhinos 岸端施工，预计 2027 年初投运。",
+    "2027 预算 2026-12-10 议会全会通过（39:4），资本开支 €1.158 亿、投资 €7,000 万；网络和数据中心分项未披露。"
    ],
    "infer": [
     "Cyta 的数据中心分布在尼科西亚、拉纳卡，并连着自己的海缆登陆站，扩建会带来数据中心之间和到登陆站的 DCI 扩容。"
@@ -1312,6 +1314,10 @@
     {
      "title": "CADMOS-2 subsea cable lands in Cyprus — DCD",
      "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/"
+    },
+    {
+     "title": "Βουλή: Εγκρίθηκε ο προϋπολογισμός της ΑΤΗΚ για το 2027 — Politis（2026-12-10 16:51）",
+     "url": "https://www.politis.com.cy/oikonomia/cyprus/1082012/boyli-eghkrithike-o-proypologhismos-tis-athk-ghia-to-2027"
     }
    ]
   },
