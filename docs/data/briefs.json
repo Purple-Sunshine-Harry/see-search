@@ -2143,6 +2143,106 @@
  ],
  "periods": [
   {
+   "id": "2026-12-25",
+   "from": "2026-12-23 07:49",
+   "to": "2026-12-25 07:48",
+   "tz": "Europe/Sofia",
+   "retrieved": "2026-12-25",
+   "report": "https://github.com/Purple-Sunshine-Harry/see-search/blob/main/reports/2026-12-25.md",
+   "note": "无可核实更新。窗口为圣诞假期前后，9 个重点客户、7 国监管机构、交易所公告、Moldtelecom 招标和数据中心/海缆新闻均未发现窗口内可核实的网络类动态。数据中心专题无改动。",
+   "accountStatus": {
+    "ote-gr": "none",
+    "vodafone-gr": "none",
+    "nova-gr": "none",
+    "vivacom-bg": "none",
+    "a1-bg": "none",
+    "ppf-bg": "none",
+    "digi-ro": "none",
+    "mtc-md": "none",
+    "cyta-cy": "none"
+   },
+   "accountNotes": {
+    "ote-gr": "无可核实更新（圣诞假期，雅典交易所窗口内无网络相关公告）",
+    "vodafone-gr": "无可核实更新",
+    "nova-gr": "无可核实更新",
+    "vivacom-bg": "无可核实更新",
+    "a1-bg": "无可核实更新",
+    "ppf-bg": "无可核实更新",
+    "digi-ro": "无可核实更新（布加勒斯特交易所最新仍为 12-11 银团贷款公告）",
+    "mtc-md": "无可核实更新（12-22 PVC/铝结构施工招标属非网络类，且在窗口前）",
+    "cyta-cy": "无可核实更新（2027 预算法尚未见刊登公报）"
+   },
+   "calendar": [
+    {
+     "date": "2027-01-04",
+     "event": "Moldtelecom 4G VoLTE PSTN 设备招标截止 12:00",
+     "grade": "A",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/",
+     "account": "mtc-md"
+    },
+    {
+     "date": "2027-01-31",
+     "dateLabel": "2027 年 1 月底",
+     "event": "PPC–Vodafone 希腊光纤合资尽调预计完成（CEO 表述）",
+     "grade": "B",
+     "url": "https://www.ot.gr/2026/12/18/epixeiriseis/tilepikoinonies/vodafone-dei-eos-to-telos-ianouariou-to-due-diligence-gia-tin-koini-etaireia-optikon-inon",
+     "account": "vodafone-gr"
+    },
+    {
+     "date": "2027-02-15",
+     "dateLabel": "2027 年 2 月",
+     "event": "Spata 居民诉数据中心许可案，最高行政法院开庭",
+     "grade": "C",
+     "url": "https://www.arabnews.pk/world/greeces-data-center-boom-angers-locals-near-athens-3007910"
+    },
+    {
+     "date": "2027-02-26",
+     "dateLabel": "2027 年 2 月前后",
+     "event": "Cyta 2027 年预算议会全会表决（参照 2026 年 2-26 表决）",
+     "grade": "C",
+     "url": "https://cyprus-mail.com/2026/02/27/cyta-budget-passed-as-firm-forecasts-e450m-in-annual-revenue",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-28",
+     "dateLabel": "2027 年初",
+     "event": "拉里萨 792 MW 电厂 FID（融资到位后两个月内，媒体口径）",
+     "grade": "C",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta RRF 农村光纤项目全覆盖目标",
+     "grade": "C",
+     "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta CADMOS-2（塞浦路斯—黎巴嫩）海缆预计投运",
+     "grade": "C",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/",
+     "account": "cyta-cy"
+    }
+   ],
+   "excluded": [
+    [
+     "Moldtelecom PVC 与铝结构施工招标（Logos Press 12-22）",
+     "窗口前，非网络"
+    ],
+    [
+     "DC Atlas 希腊数据中心统计页（12-23 数据）",
+     "数据库页面，无新项目"
+    ],
+    [
+     "DIGI 股价与例行行情",
+     "非事件"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-23",
    "from": "2026-12-21 07:49",
    "to": "2026-12-23 07:48",
