@@ -2143,6 +2143,106 @@
  ],
  "periods": [
   {
+   "id": "2026-12-28",
+   "from": "2026-12-25 07:49",
+   "to": "2026-12-28 07:48",
+   "tz": "Europe/Sofia",
+   "retrieved": "2026-12-28",
+   "report": "https://github.com/Purple-Sunshine-Harry/see-search/blob/main/reports/2026-12-28.md",
+   "note": "无可核实更新。窗口为圣诞假期，9 个重点客户、监管机构、交易所公告、Moldtelecom 招标和数据中心/海缆新闻均未发现窗口内可核实的网络类动态。数据中心专题无改动。",
+   "accountStatus": {
+    "ote-gr": "none",
+    "vodafone-gr": "none",
+    "nova-gr": "none",
+    "vivacom-bg": "none",
+    "a1-bg": "none",
+    "ppf-bg": "none",
+    "digi-ro": "none",
+    "mtc-md": "none",
+    "cyta-cy": "none"
+   },
+   "accountNotes": {
+    "ote-gr": "无可核实更新",
+    "vodafone-gr": "无可核实更新（12-27 网络攻击事件属 VodafoneThree 英国，与希腊无关；CNN.gr 年终综述重复“合资 1 月确认”，无新事实）",
+    "nova-gr": "无可核实更新",
+    "vivacom-bg": "无网络类更新（12-27 消费者保护协议转载，已于 12-23 期排除）",
+    "a1-bg": "无网络类更新",
+    "ppf-bg": "Yettel 与 CETIN 均无网络类更新",
+    "digi-ro": "无可核实更新（交易所最新仍为 12-11 银团贷款公告）",
+    "mtc-md": "无可核实更新",
+    "cyta-cy": "无可核实更新（2027 预算法尚未见刊登公报）"
+   },
+   "calendar": [
+    {
+     "date": "2027-01-04",
+     "event": "Moldtelecom 4G VoLTE PSTN 设备招标截止 12:00",
+     "grade": "A",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/",
+     "account": "mtc-md"
+    },
+    {
+     "date": "2027-01-31",
+     "dateLabel": "2027 年 1 月底",
+     "event": "PPC–Vodafone 希腊光纤合资尽调预计完成（CEO 表述）",
+     "grade": "B",
+     "url": "https://www.ot.gr/2026/12/18/epixeiriseis/tilepikoinonies/vodafone-dei-eos-to-telos-ianouariou-to-due-diligence-gia-tin-koini-etaireia-optikon-inon",
+     "account": "vodafone-gr"
+    },
+    {
+     "date": "2027-02-15",
+     "dateLabel": "2027 年 2 月",
+     "event": "Spata 居民诉数据中心许可案，最高行政法院开庭",
+     "grade": "C",
+     "url": "https://www.arabnews.pk/world/greeces-data-center-boom-angers-locals-near-athens-3007910"
+    },
+    {
+     "date": "2027-02-26",
+     "dateLabel": "2027 年 2 月前后",
+     "event": "Cyta 2027 年预算议会全会表决（参照 2026 年 2-26 表决）",
+     "grade": "C",
+     "url": "https://cyprus-mail.com/2026/02/27/cyta-budget-passed-as-firm-forecasts-e450m-in-annual-revenue",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-28",
+     "dateLabel": "2027 年初",
+     "event": "拉里萨 792 MW 电厂 FID（融资到位后两个月内，媒体口径）",
+     "grade": "C",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta RRF 农村光纤项目全覆盖目标",
+     "grade": "C",
+     "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta CADMOS-2（塞浦路斯—黎巴嫩）海缆预计投运",
+     "grade": "C",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/",
+     "account": "cyta-cy"
+    }
+   ],
+   "excluded": [
+    [
+     "VodafoneThree（英国）网络攻击，约 2.5 万客户数据受影响（12-27）",
+     "英国业务，与希腊无关"
+    ],
+    [
+     "CNN.gr 2026 年科技并购年终综述（12-27）",
+     "综述，PPC–Vodafone 合资“1 月确认”已收录"
+    ],
+    [
+     "保加利亚消费者保护委员会与三家运营商协议的转载（12-27）",
+     "消费者权益，已于 12-23 期排除"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-25",
    "from": "2026-12-23 07:49",
    "to": "2026-12-25 07:48",
