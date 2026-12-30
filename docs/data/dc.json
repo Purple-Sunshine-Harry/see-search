@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-30",
  "title": "DCI / DCA 专题",
  "scope": "希腊、保加利亚、罗马尼亚、塞浦路斯、摩尔多瓦、北马其顿、阿尔巴尼亚七国的数据中心项目与相关网络（DCI、DCA、登陆站回传）线索。",
  "method": {
@@ -125,6 +125,14 @@
    "ref": "bg-kozloduy",
    "title": "科兹洛杜伊 1 GW 数据中心启动规划变更",
    "text": "仅市议会启动规划程序；开发商、融资和电网接入均未确认，P3 观察。"
+  },
+  {
+   "level": "重要",
+   "date": "2026-12-28",
+   "country": "GR",
+   "ref": "gr-ppc-aws",
+   "title": "希腊新法实施约 40 天：5 个数据中心申请合计超 1.8 GW",
+   "text": "申请须按每 MW €20 万交保函，比一般接入请求可信。除 PPC–AWS 300 MW 外，另 4 个项目合计超 1.5 GW、开发商未公开；结合 IPTO 容量地图，大概率落在中希腊和西马其顿，需要到雅典的长途 DCI。"
   }
  ],
  "countries": [
@@ -388,13 +396,15 @@
     "发表": "2026-09-18",
     "计划开工": "2026 年底前",
     "计划投运": "2028 年底（首期 300 MW）",
-    "环评公开": "2026-11-23（DCD 引 OT.gr）"
+    "环评公开": "2026-11-23（DCD 引 OT.gr）",
+    "按新法提交接入申请（报道）": "2026-12-28"
    },
    "facts": [
     "PPC 与 AWS 签署具约束力的合作备忘录；AWS 拟租用 15 年并运营 IT 基础设施。",
     "首期投资约 €12 亿，4 个 75 MW 单元；扩到 1 GW 需另签最终协议。",
     "报道称 PPC 拥有建筑和基础设施，并提供光纤连接与长期购电。",
-    "环评文件显示：300 MW 供电、240 MW IT，4 栋相同建筑共 20 个数据大厅，占地约 45 公顷、建筑面积 77,360 m²。"
+    "环评文件显示：300 MW 供电、240 MW IT，4 栋相同建筑共 20 个数据大厅，占地约 45 公顷、建筑面积 77,360 m²。",
+    "2026-12-28 报道：300 MW 首期已按 5356/2026 新法提交接入申请，是 5 个申请项目之一；PPC 估算首期约 €23 亿，处于设计阶段。"
    ],
    "infer": [
     "科扎尼到塞萨洛尼基约 120 km、到雅典约 500 km，超大规模站点需要至少两条分离的长途路由，是东南欧体量最大的 DCI 线索。",
@@ -421,6 +431,10 @@
     {
      "title": "AWS and PPC Detail a 300 MW Data Center in Kozani — Blackridge Research",
      "url": "https://www.blackridgeresearch.com/news-releases/aws-and-ppc-detail-a-300-mw-data-center-in-kozani-greece-with-potential-to-reach-1-gw"
+    },
+    {
+     "title": "Greek data centre projects seek 1.8 GW of grid capacity as industrial renewables face delays — Serbia Energy（2026-12-28 14:30 CET）",
+     "url": "https://serbia-energy.eu/greek-data-centre-projects-seek-1-8-gw-of-grid-capacity-as-industrial-renewables-face-delays/"
     }
    ]
   },
