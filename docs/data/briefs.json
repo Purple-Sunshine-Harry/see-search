@@ -2143,6 +2143,106 @@
  ],
  "periods": [
   {
+   "id": "2027-01-01",
+   "from": "2026-12-30 07:49",
+   "to": "2027-01-01 07:48",
+   "tz": "Europe/Sofia",
+   "retrieved": "2027-01-01",
+   "report": "https://github.com/Purple-Sunshine-Harry/see-search/blob/main/reports/2027-01-01.md",
+   "note": "窗口内 1 条监管统计：摩尔多瓦 ARCOM 三季度市场报告（移动流量 +19.3%、入境漫游数据 +164%、FTTx 渗透率每百户 89.2）。9 个重点客户均无可核实更新。数据中心专题无改动。",
+   "accountStatus": {
+    "ote-gr": "none",
+    "vodafone-gr": "none",
+    "nova-gr": "none",
+    "vivacom-bg": "none",
+    "a1-bg": "none",
+    "ppf-bg": "none",
+    "digi-ro": "none",
+    "mtc-md": "none",
+    "cyta-cy": "none"
+   },
+   "accountNotes": {
+    "ote-gr": "无可核实更新",
+    "vodafone-gr": "无可核实更新（PPC 合资仍为 1 月底完成尽调；businessdaily 12-30 为回顾稿）",
+    "nova-gr": "无可核实更新",
+    "vivacom-bg": "无网络类更新（保加利亚 1-1 切换欧元，运营商系统更新属计费，非网络）",
+    "a1-bg": "无网络类更新（欧元切换系统更新，非网络）",
+    "ppf-bg": "Yettel 与 CETIN 均无网络类更新",
+    "digi-ro": "无可核实更新（布加勒斯特交易所窗口内无新公告）",
+    "mtc-md": "无可核实更新；监管机构三季度统计见 #1（未披露 Moldtelecom 份额）",
+    "cyta-cy": "无可核实更新（2027 预算法尚未见刊登公报；RedMax 数据中心首期预计 2027 年初商用）"
+   },
+   "calendar": [
+    {
+     "date": "2027-01-04",
+     "event": "Moldtelecom 4G VoLTE PSTN 设备招标截止 12:00",
+     "grade": "A",
+     "url": "https://logos-pres.md/articol/licitatie-deschisa-privind-achizitia-echipamentelor-4g-volte-pstn/",
+     "account": "mtc-md"
+    },
+    {
+     "date": "2027-01-31",
+     "dateLabel": "2027 年 1 月底",
+     "event": "PPC–Vodafone 希腊光纤合资尽调预计完成（CEO 表述）",
+     "grade": "B",
+     "url": "https://www.ot.gr/2026/12/18/epixeiriseis/tilepikoinonies/vodafone-dei-eos-to-telos-ianouariou-to-due-diligence-gia-tin-koini-etaireia-optikon-inon",
+     "account": "vodafone-gr"
+    },
+    {
+     "date": "2027-02-15",
+     "dateLabel": "2027 年 2 月",
+     "event": "Spata 居民诉数据中心许可案，最高行政法院开庭",
+     "grade": "C",
+     "url": "https://www.arabnews.pk/world/greeces-data-center-boom-angers-locals-near-athens-3007910"
+    },
+    {
+     "date": "2027-02-26",
+     "dateLabel": "2027 年 2 月前后",
+     "event": "Cyta 2027 年预算议会全会表决（参照 2026 年 2-26 表决）",
+     "grade": "C",
+     "url": "https://cyprus-mail.com/2026/02/27/cyta-budget-passed-as-firm-forecasts-e450m-in-annual-revenue",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-02-28",
+     "dateLabel": "2027 年初",
+     "event": "拉里萨 792 MW 电厂 FID（融资到位后两个月内，媒体口径）",
+     "grade": "C",
+     "url": "https://balkangreenenergynews.com/deals-signed-for-advanced-gas-power-plant-larissa-thermoelectric-in-greece/"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta RRF 农村光纤项目全覆盖目标",
+     "grade": "C",
+     "url": "https://ink.com/articles/675821/grigoro-internet-kai-sta-pio-apomakrysmena-horia-tis-kyproy",
+     "account": "cyta-cy"
+    },
+    {
+     "date": "2027-03-31",
+     "dateLabel": "2027 年初",
+     "event": "Cyta CADMOS-2（塞浦路斯—黎巴嫩）海缆预计投运",
+     "grade": "C",
+     "url": "https://www.datacenterdynamics.com/en/news/cadmos-2-subsea-cable-lands-in-cyprus/",
+     "account": "cyta-cy"
+    }
+   ],
+   "excluded": [
+    [
+     "Digi Power X（美国）SEC 8-K（12-31）",
+     "与 DIGI Communications 无关"
+    ],
+    [
+     "保加利亚欧元切换期间运营商系统更新",
+     "计费系统，非网络"
+    ],
+    [
+     "businessdaily 12-30 PPC–Vodafone 回顾稿",
+     "无新事实"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-30",
    "from": "2026-12-28 07:49",
    "to": "2026-12-30 07:48",
@@ -3772,6 +3872,59 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-30-md-arcom-q3",
+   "label": "#1",
+   "period": "2027-01-01",
+   "window": "in",
+   "title": "摩尔多瓦 ARCOM 发布 2026 年三季度统计：移动流量 +19.3%，入境漫游数据 +164%，FTTx 渗透率每百户 89.2",
+   "summary": "监管机构一手统计。流量增长会推高到罗马尼亚方向的国际出口和骨干扩容需求；公告未给出 Moldtelecom 份额。",
+   "entity": "ARCOM（摩尔多瓦电子通信监管机构）",
+   "countries": [
+    "MD"
+   ],
+   "accounts": [],
+   "relatedAccounts": [
+    "mtc-md"
+   ],
+   "topic": "market",
+   "scenario": "流量增长 / 国际出口 / 骨干扩容",
+   "grades": [
+    "A"
+   ],
+   "gradeNote": "监管机构官网公告",
+   "dates": {
+    "公告": "2026-12-30",
+    "统计期": "2026 年第三季度",
+    "检索": "2027-01-01"
+   },
+   "stage": 0,
+   "stageNote": "市场统计，不对应具体项目",
+   "facts": [
+    "摩尔多瓦监管机构 ARCOM 12-30 发布 2026 年第三季度电子通信市场统计。",
+    "移动数据总流量约 12.6 万 TB，同比增长 19.3%；每用户月均流量从 11.3 GB 增至 13.6 GB（+20.4%）；入境漫游数据流量同比增长 164.1%，至 2,673 TB，ARCOM 将其归因于 2026-01-01 起对欧盟适用“漫游如在家”。",
+    "固定互联网连接同比增长 5%，至 98.76 万；家庭渗透率每百户 90.1；FTTx 渗透率每百户 89.2，同比提高 6 个百分点（未给出 FTTx 绝对用户数）。",
+    "M2M/IoT 连接增长 20.1%，至 18.94 万；固话连接下降 15.1%，至 57.22 万。",
+    "公告未披露 Moldtelecom 市场份额、国际出口或转接容量。"
+   ],
+   "inferences": [
+    "入境漫游流量翻倍以上、移动流量约 20% 的年增速，会推高 Moldtelecom 到罗马尼亚方向的国际出口和骨干扩容需求；固定宽带几乎全部转为光纤，城域汇聚和 OLT 上联带宽也会持续增长。"
+   ],
+   "opportunity": "低到中。作为 Moldtelecom 骨干和国际出口扩容的背景数据。",
+   "priority": "低",
+   "trigger": "Moldtelecom 发布骨干或国际出口扩容招标",
+   "nextStep": "读 ARCOM 三季度报告全文，查 Moldtelecom 固定宽带和 FTTx 份额",
+   "verify": [
+    "报告全文中 Moldtelecom 份额",
+    "FTTx 绝对用户数"
+   ],
+   "sources": [
+    {
+     "title": "Principalele tendințe de dezvoltare a pieței comunicațiilor electronice în trimestrul III al anului 2026 — ARCOM（2026-12-30）",
+     "url": "https://arcom.md/news_301226"
+    }
+   ]
+  },
   {
    "id": "2026-12-28-gr-dc-applications",
    "label": "#1",
